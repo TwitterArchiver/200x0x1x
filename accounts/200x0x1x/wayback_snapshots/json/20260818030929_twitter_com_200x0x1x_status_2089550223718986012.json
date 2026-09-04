@@ -1,0 +1,218 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2089034620801310833",
+    "created_at": "2026-08-18T03:09:29.000Z",
+    "display_text_range": [
+      17,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-08-18T04:09:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2089550223718986012"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2026328083444473856",
+          "start": 0,
+          "username": "6KXnBxVUaX66185"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2089550223718986012",
+    "in_reply_to_user_id": "2026328083444473856",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2089034620801310833",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@6KXnBxVUaX66185 你们都死了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2089034620801310833",
+        "created_at": "2026-08-18T03:09:29.000Z",
+        "display_text_range": [
+          17,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-18T04:09:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2089550223718986012"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2026328083444473856",
+              "start": 0,
+              "username": "6KXnBxVUaX66185"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2089550223718986012",
+        "in_reply_to_user_id": "2026328083444473856",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2089034620801310833",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@6KXnBxVUaX66185 你们都死了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2026328083444473856",
+        "conversation_id": "2089034620801310833",
+        "created_at": "2026-08-16T17:00:40.000Z",
+        "display_text_range": [
+          0,
+          113
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-16T18:00:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2089034620801310833"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2089034620801310833",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 102,
+          "impression_count": 65702,
+          "like_count": 1865,
+          "quote_count": 45,
+          "reply_count": 181,
+          "retweet_count": 368
+        },
+        "reply_settings": "everyone",
+        "text": "我索取爱的方式，就是闹别扭，好像只有在冲突里，看到对方还在包容我，重视我，为我妥协。我才会心满意足，我会通过折磨彼此来实现这种生活，只有当两个人吵到彼此都崩溃，对方还流着泪说我们不要分开，我才会觉得这就是爱，觉得自己在被爱着。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUPL07"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2089550223718986012",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2089170063798792192/vwzKP7iO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2647,
+          "following_count": 681,
+          "like_count": 29247,
+          "listed_count": 10,
+          "media_count": 2571,
+          "tweet_count": 28395
+        },
+        "url": "https://t.co/OblpvUPL07",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-24T16:07:26.000Z",
+        "description": "某天 我不再需要一个答案",
+        "id": "2026328083444473856",
+        "is_identity_verified": false,
+        "location": "🚪10086",
+        "most_recent_tweet_id": "2089373524020564429",
+        "name": "去买麦当劳错被当成m",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2026328083444473856/1772024564",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2026379014081052672/jTbnZ2t7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 328,
+          "following_count": 109,
+          "like_count": 462,
+          "listed_count": 0,
+          "media_count": 47,
+          "tweet_count": 417
+        },
+        "url": "",
+        "username": "6KXnBxVUaX66185",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2089211299935011306",
+    "created_at": "2026-08-17T11:53:51.000Z",
+    "display_text_range": [
+      12,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-08-17T12:53:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2089319795296768117"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1190192406307602433",
+          "start": 0,
+          "username": "annaqizuyi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2089319795296768117",
+    "in_reply_to_user_id": "1190192406307602433",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2089318286903349656",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@annaqizuyi 那是啥。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2089211299935011306",
+        "created_at": "2026-08-17T11:53:51.000Z",
+        "display_text_range": [
+          12,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-17T12:53:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2089319795296768117"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1190192406307602433",
+              "start": 0,
+              "username": "annaqizuyi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2089319795296768117",
+        "in_reply_to_user_id": "1190192406307602433",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2089318286903349656",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@annaqizuyi 那是啥。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1190192406307602433",
+        "conversation_id": "2089211299935011306",
+        "created_at": "2026-08-17T11:47:51.000Z",
+        "display_text_range": [
+          10,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-17T12:47:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2089318286903349656"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1438420916518539267",
+              "start": 0,
+              "username": "200x0x1x"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2089318286903349656",
+        "in_reply_to_user_id": "1438420916518539267",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2089211299935011306",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@200x0x1x 我小时候喜欢玩一个叫做龙珠大冒险的游戏"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUPL07"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2089319795296768117",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2089170063798792192/vwzKP7iO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2627,
+          "following_count": 681,
+          "like_count": 29239,
+          "listed_count": 9,
+          "media_count": 2570,
+          "tweet_count": 28379
+        },
+        "url": "https://t.co/OblpvUPL07",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-11-01T09:03:16.000Z",
+        "description": "我只希望自由只能更加自由\n警告：我的思想价值观有严重问题（从社会规范上面说确实如此）主要就是情绪词和语言游戏的自说自话为主。有一点要说清楚我并不是在搞“哲学”，我只是在玩一个思维游戏我从这些和自己游戏里面会有神圣感和欣快感。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/annaqizhuyi",
+                "end": 23,
+                "expanded_url": "https://ngl.link/annaqizhuyi",
+                "start": 0,
+                "url": "https://t.co/DcqWU8dcZh"
+              }
+            ]
+          }
+        },
+        "id": "1190192406307602433",
+        "is_identity_verified": false,
+        "location": "上海闵行徐汇交界处",
+        "most_recent_tweet_id": "2089318286903349656",
+        "name": "卡爾思",
+        "pinned_tweet_id": "2077262016499335489",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1190192406307602433/1588900893",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1190192652026830848/6P_aT4uH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 33,
+          "following_count": 137,
+          "like_count": 144,
+          "listed_count": 2,
+          "media_count": 22,
+          "tweet_count": 810
+        },
+        "url": "https://t.co/DcqWU8dcZh",
+        "username": "annaqizuyi",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

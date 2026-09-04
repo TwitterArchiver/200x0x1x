@@ -1,0 +1,122 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2088159627192242441",
+    "created_at": "2026-08-14T07:03:45.000Z",
+    "display_text_range": [
+      0,
+      137
+    ],
+    "edit_controls": {
+      "editable_until": "2026-08-14T08:03:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2088159627192242441"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2088159627192242441",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "你们这些玩网的男大还有春雨女大别他吗的烦我，因为你们就是一群傻逼，明白吗》你们在我眼里连人都不算，然后你们成天嘻嘻哈哈脑袋空空地互相交配生一堆和你们一样蠢的流水线宝宝，啊中国完蛋啦！这个国家就是因为被你们这些傻逼支配着所以才毁了，你们还自以为自己很优越，其实都是传播劣等基因"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2088159627192242441",
+        "created_at": "2026-08-14T07:03:45.000Z",
+        "display_text_range": [
+          0,
+          137
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-14T08:03:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2088159627192242441"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2088159627192242441",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "你们这些玩网的男大还有春雨女大别他吗的烦我，因为你们就是一群傻逼，明白吗》你们在我眼里连人都不算，然后你们成天嘻嘻哈哈脑袋空空地互相交配生一堆和你们一样蠢的流水线宝宝，啊中国完蛋啦！这个国家就是因为被你们这些傻逼支配着所以才毁了，你们还自以为自己很优越，其实都是传播劣等基因"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。🚪50纯绿看我发电",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUPL07"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2088159627192242441",
+        "name": "你们毁了一个萌系的女孩",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2087858003609567232/xaNLLHvw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2535,
+          "following_count": 678,
+          "like_count": 29145,
+          "listed_count": 9,
+          "media_count": 2564,
+          "tweet_count": 28269
+        },
+        "url": "https://t.co/OblpvUPL07",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

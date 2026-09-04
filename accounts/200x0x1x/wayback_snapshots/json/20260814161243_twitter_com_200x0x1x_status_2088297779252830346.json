@@ -1,0 +1,264 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2088297779252830346",
+    "created_at": "2026-08-14T16:12:43.000Z",
+    "display_text_range": [
+      0,
+      5
+    ],
+    "edit_controls": {
+      "editable_until": "2026-08-14T17:12:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2088297779252830346"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/TiandaiTian/st…",
+          "end": 29,
+          "expanded_url": "https://twitter.com/TiandaiTian/status/2088251345245790692",
+          "start": 6,
+          "url": "https://t.co/L4NHzZfjQk"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2088297779252830346",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2088251345245790692",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我妈妈画的 https://t.co/L4NHzZfjQk"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3508,
+        "media_key": "3_2088251282201194496",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HPr1eiVbMAAwieH.jpg",
+        "width": 2480
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2088297779252830346",
+        "created_at": "2026-08-14T16:12:43.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-14T17:12:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2088297779252830346"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/TiandaiTian/st…",
+              "end": 29,
+              "expanded_url": "https://twitter.com/TiandaiTian/status/2088251345245790692",
+              "start": 6,
+              "url": "https://t.co/L4NHzZfjQk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2088297779252830346",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2088251345245790692",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我妈妈画的 https://t.co/L4NHzZfjQk"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2088251282201194496"
+          ]
+        },
+        "author_id": "2073037458099597312",
+        "conversation_id": "2088251345245790692",
+        "created_at": "2026-08-14T13:08:13.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-14T14:08:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2088251345245790692"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 14,
+              "start": 3,
+              "tag": "maimai_art"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/7kpsrMrVSV",
+              "end": 38,
+              "expanded_url": "https://x.com/TiandaiTian/status/2088251345245790692/photo/1",
+              "media_key": "3_2088251282201194496",
+              "start": 15,
+              "url": "https://t.co/7kpsrMrVSV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2088251345245790692",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2088251282201194496"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 399,
+          "like_count": 17,
+          "quote_count": 3,
+          "reply_count": 0,
+          "retweet_count": 4
+        },
+        "reply_settings": "everyone",
+        "text": "ラズ\n#maimai_art https://t.co/7kpsrMrVSV"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUPL07"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2088297779252830346",
+        "name": "你们毁了一个萌系的女孩",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2088192644644278273/_npUso6M_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2547,
+          "following_count": 680,
+          "like_count": 29160,
+          "listed_count": 9,
+          "media_count": 2565,
+          "tweet_count": 28291
+        },
+        "url": "https://t.co/OblpvUPL07",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-03T13:35:07.000Z",
+        "description": "堆图号 全部当练手 画音游最多\n里@Tiandaidaidai",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 17,
+                "username": "Tiandaidaidai"
+              }
+            ]
+          }
+        },
+        "id": "2073037458099597312",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2088251345245790692",
+        "name": "RIFFRAIN",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2073037458099597312/1783085909",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2073038035005140992/w26GVuwv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 35,
+          "following_count": 62,
+          "like_count": 119,
+          "listed_count": 0,
+          "media_count": 12,
+          "tweet_count": 18
+        },
+        "url": "",
+        "username": "TiandaiTian",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

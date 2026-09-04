@@ -1,0 +1,262 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2087903702527156272",
+    "created_at": "2026-08-14T01:41:59.000Z",
+    "display_text_range": [
+      14,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-08-14T02:41:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2088078649987932217"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1994322624131022849",
+          "start": 0,
+          "username": "SHIfoR040228"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2088078649987932217",
+    "in_reply_to_user_id": "1994322624131022849",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2088077446692401373",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@SHIfoR040228 这其实是。。互文"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 274,
+        "media_key": "3_2088077441583759361",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HPpXXrkbQAE1q5n.jpg",
+        "width": 1282
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2087903702527156272",
+        "created_at": "2026-08-14T01:41:59.000Z",
+        "display_text_range": [
+          14,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-14T02:41:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2088078649987932217"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1994322624131022849",
+              "start": 0,
+              "username": "SHIfoR040228"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2088078649987932217",
+        "in_reply_to_user_id": "1994322624131022849",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2088077446692401373",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@SHIfoR040228 这其实是。。互文"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2088077441583759361"
+          ]
+        },
+        "author_id": "1994322624131022849",
+        "conversation_id": "2087903702527156272",
+        "created_at": "2026-08-14T01:37:12.000Z",
+        "display_text_range": [
+          10,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-14T02:37:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2088077446692401373"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1438420916518539267",
+              "start": 0,
+              "username": "200x0x1x"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/94diiG4c3k",
+              "end": 46,
+              "expanded_url": "https://x.com/SHIfoR040228/status/2088077446692401373/photo/1",
+              "media_key": "3_2088077441583759361",
+              "start": 23,
+              "url": "https://t.co/94diiG4c3k"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2088077446692401373",
+        "in_reply_to_user_id": "1438420916518539267",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2088077441583759361"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2087903702527156272",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@200x0x1x 你俩一起进入我的x首页（ https://t.co/94diiG4c3k"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。🚪50纯绿看我发电",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUPL07"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2088078649987932217",
+        "name": "你们毁了一个萌系的女孩",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2087858003609567232/xaNLLHvw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2537,
+          "following_count": 678,
+          "like_count": 29135,
+          "listed_count": 9,
+          "media_count": 2562,
+          "tweet_count": 28244
+        },
+        "url": "https://t.co/OblpvUPL07",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-11-28T08:29:09.000Z",
+        "description": "不过如此",
+        "id": "1994322624131022849",
+        "is_identity_verified": false,
+        "location": "Hong Kong",
+        "most_recent_tweet_id": "2088077446692401373",
+        "name": "Halfpoetry🌙",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1994322624131022849/1785866573",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2084701574216220672/PIYRMMHD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 0,
+          "following_count": 172,
+          "like_count": 42,
+          "listed_count": 0,
+          "media_count": 6,
+          "tweet_count": 51
+        },
+        "url": "",
+        "username": "SHIfoR040228",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

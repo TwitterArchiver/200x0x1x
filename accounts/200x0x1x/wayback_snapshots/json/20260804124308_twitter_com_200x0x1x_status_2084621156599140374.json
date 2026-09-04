@@ -1,0 +1,207 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2084119357513494680",
+    "created_at": "2026-08-04T12:43:08.000Z",
+    "edit_controls": {
+      "editable_until": "2026-08-04T13:43:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2084621156599140374"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1075437536204402688",
+          "start": 0,
+          "username": "eeT65826805"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2084621156599140374",
+    "in_reply_to_user_id": "1075437536204402688",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2084620396981280927",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@eeT65826805 今天活动结束"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2084119357513494680",
+        "created_at": "2026-08-04T12:43:08.000Z",
+        "edit_controls": {
+          "editable_until": "2026-08-04T13:43:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2084621156599140374"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1075437536204402688",
+              "start": 0,
+              "username": "eeT65826805"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2084621156599140374",
+        "in_reply_to_user_id": "1075437536204402688",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2084620396981280927",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@eeT65826805 今天活动结束"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1075437536204402688",
+        "conversation_id": "2084119357513494680",
+        "created_at": "2026-08-04T12:40:07.000Z",
+        "edit_controls": {
+          "editable_until": "2026-08-04T13:40:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2084620396981280927"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1438420916518539267",
+              "start": 0,
+              "username": "200x0x1x"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2084620396981280927",
+        "in_reply_to_user_id": "1075437536204402688",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2084605432132415870",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@200x0x1x 你爹拉皮条你妈卖逼你在旁边记笔记就准备以后自己单飞卖淫攒钱提前给你自己和你全家做寿衣买棺材预备后事你妈当年含辛茹苦靠卖逼给你养大就是让你不步她后尘你倒好现在又靠卖B给她养老你这辈子最大的成就就是把亲妈的下半身开发成家族产业你就是把自己亲妈的下半身当挡箭牌还使出成就感的廉价贱货婊子"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。🚪88纯绿看我发电",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUQiPF"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "location": "UChicago",
+        "name": "你们毁了一个萌系的女孩",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2084101670439723008/hb9aMn2l_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2283,
+          "following_count": 678,
+          "like_count": 28948,
+          "listed_count": 8,
+          "media_count": 2536,
+          "tweet_count": 27875
+        },
+        "url": "https://t.co/OblpvUQiPF",
+        "username": "200x0x1x",
+        "verified": true
+      },
+      {
+        "created_at": "2018-12-19T17:07:44.000Z",
+        "description": "一失足成千古恨，再回頭已百年身，捨棄貪、嗔、痴，來生再做新的人。——《新心靈舍》\n借敵之凌厲，作吾之砥石；借敵之兵鋒，喚吾之脊樑。",
+        "id": "1075437536204402688",
+        "name": "尊者陳桂林",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2083266002738122752/foBgk495_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3,
+          "following_count": 37,
+          "like_count": 11,
+          "listed_count": 0,
+          "media_count": 14,
+          "tweet_count": 67
+        },
+        "url": "",
+        "username": "eeT65826805",
+        "verified": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2088326157892829290",
+    "created_at": "2026-08-15T10:19:47.000Z",
+    "display_text_range": [
+      17,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-08-15T11:19:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2088571348436353055"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1611427229195505684",
+          "start": 0,
+          "username": "5xrw011zb26GBa1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2088571348436353055",
+    "in_reply_to_user_id": "1611427229195505684",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2088569960045965649",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@5xrw011zb26GBa1 宝贝我爱你！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2088326157892829290",
+        "created_at": "2026-08-15T10:19:47.000Z",
+        "display_text_range": [
+          17,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-15T11:19:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2088571348436353055"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1611427229195505684",
+              "start": 0,
+              "username": "5xrw011zb26GBa1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2088571348436353055",
+        "in_reply_to_user_id": "1611427229195505684",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2088569960045965649",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@5xrw011zb26GBa1 宝贝我爱你！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1611427229195505684",
+        "conversation_id": "2088326157892829290",
+        "created_at": "2026-08-15T10:14:16.000Z",
+        "display_text_range": [
+          10,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-15T11:14:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2088569960045965649"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1438420916518539267",
+              "start": 0,
+              "username": "200x0x1x"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2088569960045965649",
+        "in_reply_to_user_id": "1438420916518539267",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2088326157892829290",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@200x0x1x 好可爱！"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUPL07"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2088571348436353055",
+        "name": "你们毁了一个萌系的女孩",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2088192644644278273/_npUso6M_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2567,
+          "following_count": 678,
+          "like_count": 29174,
+          "listed_count": 9,
+          "media_count": 2565,
+          "tweet_count": 28313
+        },
+        "url": "https://t.co/OblpvUPL07",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-01-06T18:24:09.000Z",
+        "description": "我愿奉上所有的真心， 只为得到最真挚的缪斯。\n一个月收三个🚪，一个🚪为随机，我相信缘分以及绝对的金钱，因为这样的喜爱是绝对的，让我们相遇吧，无论如何。\n随机的剧本，但永远坚持原则的我，愿我们轻松，愉快，希望我能为你带来乐趣，我会努力的。*₍^˶ ╸𖥦  ╸˵^₎⟆*",
+        "id": "1611427229195505684",
+        "is_identity_verified": false,
+        "location": "幸福的月光下",
+        "most_recent_tweet_id": "2088570605905825826",
+        "name": "白疥世旯",
+        "pinned_tweet_id": "2087779313722519662",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1611427229195505684/1742562900",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1903072855190896640/Lafuz7at_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3677,
+          "following_count": 72,
+          "like_count": 5416,
+          "listed_count": 7,
+          "media_count": 60,
+          "tweet_count": 3447
+        },
+        "url": "",
+        "username": "5xrw011zb26GBa1",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

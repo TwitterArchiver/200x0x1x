@@ -1,0 +1,246 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2088320216631837000",
+    "created_at": "2026-08-15T10:14:31.000Z",
+    "display_text_range": [
+      15,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-08-15T11:14:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2088570023074046379"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1659423724058349569",
+          "start": 0,
+          "username": "Frozen_crown_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2088570023074046379",
+    "in_reply_to_user_id": "1659423724058349569",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 1,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2088558017847701661",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Frozen_crown_ 有点害怕"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2088320216631837000",
+        "created_at": "2026-08-15T10:14:31.000Z",
+        "display_text_range": [
+          15,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-15T11:14:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2088570023074046379"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1659423724058349569",
+              "start": 0,
+              "username": "Frozen_crown_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2088570023074046379",
+        "in_reply_to_user_id": "1659423724058349569",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2088558017847701661",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Frozen_crown_ 有点害怕"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1659423724058349569",
+        "conversation_id": "2088320216631837000",
+        "created_at": "2026-08-15T09:26:49.000Z",
+        "display_text_range": [
+          10,
+          78
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-15T10:26:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2088558017847701661"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1438420916518539267",
+              "start": 0,
+              "username": "200x0x1x"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2088558017847701661",
+        "in_reply_to_user_id": "1438420916518539267",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2088320216631837000",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@200x0x1x 先撸一管 然后\n哈哈哈哈哈哈哈哈哈哈哈哈哈哈好哈哈哈哈哈哈哈哈哈哈哈哈哈哈好哈还哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈呼呼呼呼呼呼呼呼呼"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUPL07"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2088570023074046379",
+        "name": "你们毁了一个萌系的女孩",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2088192644644278273/_npUso6M_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2567,
+          "following_count": 677,
+          "like_count": 29169,
+          "listed_count": 9,
+          "media_count": 2565,
+          "tweet_count": 28311
+        },
+        "url": "https://t.co/OblpvUPL07",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-05-19T05:00:58.000Z",
+        "description": "收束极光尽头的星云\n自我雕刻自我的形✨",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "91.com",
+                "end": 23,
+                "expanded_url": "http://91.com",
+                "start": 0,
+                "url": "https://t.co/EjVrrB2tOR"
+              }
+            ]
+          }
+        },
+        "id": "1659423724058349569",
+        "is_identity_verified": false,
+        "location": "0.91km",
+        "most_recent_tweet_id": "2088562976253202640",
+        "name": "AAA小米粥电竞店长新津暴徒孙笑川酱",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1659423724058349569/1710454633",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2079413224278278144/-vD5pHn3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 37,
+          "following_count": 129,
+          "like_count": 751,
+          "listed_count": 0,
+          "media_count": 116,
+          "tweet_count": 1580
+        },
+        "url": "https://t.co/EjVrrB2tOR",
+        "username": "Frozen_crown_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

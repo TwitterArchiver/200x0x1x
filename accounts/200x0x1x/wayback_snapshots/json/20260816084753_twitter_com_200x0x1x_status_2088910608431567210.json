@@ -1,0 +1,262 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2088870630792073331",
+    "created_at": "2026-08-16T08:47:53.000Z",
+    "display_text_range": [
+      17,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-08-16T09:47:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2088910608431567210"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2052721795745169410",
+          "start": 0,
+          "username": "sadfatmind70699"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2088910608431567210",
+    "in_reply_to_user_id": "2052721795745169410",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2088905167555219461",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@sadfatmind70699 很形象"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 570,
+        "media_key": "3_2088905161918103552",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HP1ILWGbwAAl0kL.jpg",
+        "width": 551
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2088870630792073331",
+        "created_at": "2026-08-16T08:47:53.000Z",
+        "display_text_range": [
+          17,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-16T09:47:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2088910608431567210"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2052721795745169410",
+              "start": 0,
+              "username": "sadfatmind70699"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2088910608431567210",
+        "in_reply_to_user_id": "2052721795745169410",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2088905167555219461",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@sadfatmind70699 很形象"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2088905161918103552"
+          ]
+        },
+        "author_id": "2052721795745169410",
+        "conversation_id": "2088870630792073331",
+        "created_at": "2026-08-16T08:26:16.000Z",
+        "display_text_range": [
+          10,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-16T09:26:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2088905167555219461"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1438420916518539267",
+              "start": 0,
+              "username": "200x0x1x"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/wlFCquu0zg",
+              "end": 45,
+              "expanded_url": "https://x.com/sadfatmind70699/status/2088905167555219461/photo/1",
+              "media_key": "3_2088905161918103552",
+              "start": 22,
+              "url": "https://t.co/wlFCquu0zg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2088905167555219461",
+        "in_reply_to_user_id": "1438420916518539267",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2088905161918103552"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 16,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2088870630792073331",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@200x0x1x 对面男的be like https://t.co/wlFCquu0zg"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUPL07"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2088910608431567210",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2088192644644278273/_npUso6M_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2584,
+          "following_count": 679,
+          "like_count": 29200,
+          "listed_count": 9,
+          "media_count": 2567,
+          "tweet_count": 28340
+        },
+        "url": "https://t.co/OblpvUPL07",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-08T12:06:47.000Z",
+        "description": "冰自九天落凡尘，不沾淤泥洁自身。正人君子坦荡荡，默默无闻净乾坤。",
+        "id": "2052721795745169410",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2088910462851416299",
+        "name": "sadfatmind",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2052721795745169410/1779458376",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2081167774504927232/yq52ALpK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26,
+          "following_count": 235,
+          "like_count": 232,
+          "listed_count": 0,
+          "media_count": 39,
+          "tweet_count": 271
+        },
+        "url": "",
+        "username": "sadfatmind70699",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

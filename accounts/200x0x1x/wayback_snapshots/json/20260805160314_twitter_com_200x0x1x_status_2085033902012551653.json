@@ -1,0 +1,248 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2084250917097078909",
+    "created_at": "2026-08-05T16:03:14.000Z",
+    "edit_controls": {
+      "editable_until": "2026-08-05T17:03:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2085033902012551653"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1824119613162139648",
+          "start": 0,
+          "username": "void__empress"
+        },
+        {
+          "end": 30,
+          "id": "1995174142535229440",
+          "start": 15,
+          "username": "Waterme1on2026"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2085033902012551653",
+    "in_reply_to_user_id": "1824119613162139648",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2085029143868293452",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@void__empress @Waterme1on2026 了解一些"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2084250917097078909",
+        "created_at": "2026-08-05T16:03:14.000Z",
+        "edit_controls": {
+          "editable_until": "2026-08-05T17:03:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2085033902012551653"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1824119613162139648",
+              "start": 0,
+              "username": "void__empress"
+            },
+            {
+              "end": 30,
+              "id": "1995174142535229440",
+              "start": 15,
+              "username": "Waterme1on2026"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2085033902012551653",
+        "in_reply_to_user_id": "1824119613162139648",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2085029143868293452",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@void__empress @Waterme1on2026 了解一些"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1824119613162139648",
+        "conversation_id": "2084250917097078909",
+        "created_at": "2026-08-05T15:44:20.000Z",
+        "edit_controls": {
+          "editable_until": "2026-08-05T16:44:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2085029143868293452"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1438420916518539267",
+              "start": 0,
+              "username": "200x0x1x"
+            },
+            {
+              "end": 25,
+              "id": "1995174142535229440",
+              "start": 10,
+              "username": "Waterme1on2026"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2085029143868293452",
+        "in_reply_to_user_id": "1438420916518539267",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2084254485564776574",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@200x0x1x @Waterme1on2026 酥酥了解德国浪漫派喵？"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。🚪88纯绿看我发电",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUQiPF"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "location": "UChicago",
+        "name": "你们毁了一个萌系的女孩",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2084101670439723008/hb9aMn2l_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2364,
+          "following_count": 679,
+          "like_count": 28969,
+          "listed_count": 8,
+          "media_count": 2537,
+          "tweet_count": 27926
+        },
+        "url": "https://t.co/OblpvUQiPF",
+        "username": "200x0x1x",
+        "verified": true
+      },
+      {
+        "created_at": "2024-08-15T16:23:09.000Z",
+        "description": "2006/sdu/cs相关专业/备战考研中/半个哲b/自我定位左人/思想混乱/fiche-hegel/",
+        "id": "1824119613162139648",
+        "location": "第七星界",
+        "name": "资本家（恩师罗龙飞，白柳元）",
+        "pinned_tweet_id": "2067293416694923490",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2042842369440272384/PHRXjLTN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 212,
+          "following_count": 711,
+          "like_count": 10281,
+          "listed_count": 1,
+          "media_count": 182,
+          "tweet_count": 4463
+        },
+        "url": "",
+        "username": "void__empress",
+        "verified": false
+      },
+      {
+        "created_at": "2025-11-30T16:52:50.000Z",
+        "description": "“巴比伦的大城倒塌了”",
+        "id": "1995174142535229440",
+        "location": "Hong Kong",
+        "name": "叶衔青",
+        "pinned_tweet_id": "2083437492326613003",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2081676464400084993/73FGVPDW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 19,
+          "following_count": 690,
+          "like_count": 3124,
+          "listed_count": 1,
+          "media_count": 15,
+          "tweet_count": 292
+        },
+        "url": "",
+        "username": "Waterme1on2026",
+        "verified": false
+      }
+    ]
+  }
+}

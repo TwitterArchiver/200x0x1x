@@ -1,0 +1,208 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2085302014658089230",
+    "created_at": "2026-08-06T09:48:37.000Z",
+    "edit_controls": {
+      "editable_until": "2026-08-06T10:48:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2085302014658089230"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/yuan_jue06/sta…",
+          "end": 92,
+          "expanded_url": "https://twitter.com/yuan_jue06/status/2085301127252509107",
+          "start": 69,
+          "url": "https://t.co/0HP1ciTLPO"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2085302014658089230",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2085301127252509107",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "左派同志们可以🚪我50资助我实践，我和你们一起阅读马克思主义，西方马克思主义还有后马克思主义，我还可以教你们啊德勒兹齐泽克拉克劳巴迪欧。 https://t.co/0HP1ciTLPO"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2085302014658089230",
+        "created_at": "2026-08-06T09:48:37.000Z",
+        "edit_controls": {
+          "editable_until": "2026-08-06T10:48:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2085302014658089230"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/yuan_jue06/sta…",
+              "end": 92,
+              "expanded_url": "https://twitter.com/yuan_jue06/status/2085301127252509107",
+              "start": 69,
+              "url": "https://t.co/0HP1ciTLPO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2085302014658089230",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2085301127252509107",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "左派同志们可以🚪我50资助我实践，我和你们一起阅读马克思主义，西方马克思主义还有后马克思主义，我还可以教你们啊德勒兹齐泽克拉克劳巴迪欧。 https://t.co/0HP1ciTLPO"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2000735813144043520",
+        "conversation_id": "2085222525911605308",
+        "created_at": "2026-08-06T09:45:06.000Z",
+        "edit_controls": {
+          "editable_until": "2026-08-06T10:45:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2085301127252509107"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1438420916518539267",
+              "start": 0,
+              "username": "200x0x1x"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2085301127252509107",
+        "in_reply_to_user_id": "1438420916518539267",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2085222525911605308",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@200x0x1x 哈哈，你这个角度真的好新奇呀！我觉得特别有道理，所以还是要继续斗争"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。🚪50纯绿看我发电",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUPL07"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "location": "UChicago",
+        "name": "你们毁了一个萌系的女孩",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2085080805538476032/3vVWmySr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2378,
+          "following_count": 678,
+          "like_count": 28981,
+          "listed_count": 8,
+          "media_count": 2537,
+          "tweet_count": 27959
+        },
+        "url": "https://t.co/OblpvUPL07",
+        "username": "200x0x1x",
+        "verified": true
+      },
+      {
+        "created_at": "2025-12-16T01:13:12.000Z",
+        "description": "06年，福州人，男生，在北京上学。推当成朋友圈，什么都发，碎碎念吧，比较啰嗦一点。平常很无聊，欢迎大家来私信我，找我聊天，谢谢大家了。",
+        "id": "2000735813144043520",
+        "location": "福州",
+        "name": "渊珏",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2006015672221040641/7tN1yoDZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 70,
+          "following_count": 276,
+          "like_count": 995,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 512
+        },
+        "url": "",
+        "username": "Yuan_Jue06",
+        "verified": false
+      }
+    ]
+  }
+}

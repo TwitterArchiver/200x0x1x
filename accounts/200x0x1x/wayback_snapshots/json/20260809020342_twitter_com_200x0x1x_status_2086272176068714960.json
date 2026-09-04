@@ -1,0 +1,240 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2086247065408155821",
+    "created_at": "2026-08-09T02:03:42.000Z",
+    "edit_controls": {
+      "editable_until": "2026-08-09T03:03:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2086272176068714960"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "66629867",
+          "start": 0,
+          "username": "cardaleph1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2086272176068714960",
+    "in_reply_to_user_id": "66629867",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2086255744773730697",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@cardaleph1 这个企鹅。就是我呀"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 480,
+        "media_key": "16_2086255738415185920",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HPPeimbbgAA3z95.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HPPeimbbgAA3z95.mp4"
+          }
+        ],
+        "width": 324
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2086247065408155821",
+        "created_at": "2026-08-09T02:03:42.000Z",
+        "edit_controls": {
+          "editable_until": "2026-08-09T03:03:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2086272176068714960"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "66629867",
+              "start": 0,
+              "username": "cardaleph1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2086272176068714960",
+        "in_reply_to_user_id": "66629867",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2086255744773730697",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@cardaleph1 这个企鹅。就是我呀"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2086255738415185920"
+          ]
+        },
+        "author_id": "66629867",
+        "conversation_id": "2086247065408155821",
+        "created_at": "2026-08-09T00:58:24.000Z",
+        "edit_controls": {
+          "editable_until": "2026-08-09T01:58:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2086255744773730697"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1438420916518539267",
+              "start": 0,
+              "username": "200x0x1x"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/JpuDvooqzF",
+              "end": 33,
+              "expanded_url": "https://x.com/cardaleph1/status/2086255744773730697/photo/1",
+              "media_key": "16_2086255738415185920",
+              "start": 10,
+              "url": "https://t.co/JpuDvooqzF"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2086255744773730697",
+        "in_reply_to_user_id": "1438420916518539267",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 11,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2086247065408155821",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@200x0x1x https://t.co/JpuDvooqzF"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。🚪50纯绿看我发电",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUPL07"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "location": "UChicago",
+        "name": "你们毁了一个萌系的女孩",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2085989910486585345/9TOno4X__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2468,
+          "following_count": 681,
+          "like_count": 29025,
+          "listed_count": 8,
+          "media_count": 2550,
+          "tweet_count": 28072
+        },
+        "url": "https://t.co/OblpvUPL07",
+        "username": "200x0x1x",
+        "verified": true
+      },
+      {
+        "created_at": "2009-08-18T08:15:04.000Z",
+        "description": "软件开发 | 改革宗 | 保守的自由意志主义 | 反智主义 | 友跨(指平等对待) | 🐈 | 🇨🇦公民 | 阿斯伯格+ADHD | 愚蠢的做题家 | INTP | Opinions are my own, RT/Like/Follow ≠ endorsements",
+        "id": "66629867",
+        "location": "Greater Vancouver, British Col",
+        "name": "阿尔克提西亚节度使💙💜💛",
+        "pinned_tweet_id": "1747870745458614737",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1699145414216409088/FP-ZEAm8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 458,
+          "following_count": 289,
+          "like_count": 29246,
+          "listed_count": 6,
+          "media_count": 469,
+          "tweet_count": 4722
+        },
+        "url": "",
+        "username": "cardaleph1",
+        "verified": true
+      }
+    ]
+  }
+}

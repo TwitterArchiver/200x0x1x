@@ -1,0 +1,261 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2087907636436213760"
+      ]
+    },
+    "author_id": "1438420916518539267",
+    "conversation_id": "2087907640370503965",
+    "created_at": "2026-08-13T14:22:27.000Z",
+    "display_text_range": [
+      0,
+      69
+    ],
+    "edit_controls": {
+      "editable_until": "2026-08-13T15:22:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2087907640370503965"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/hFnObEjTbd",
+          "end": 93,
+          "expanded_url": "https://x.com/200x0x1x/status/2087907640370503965/photo/1",
+          "media_key": "3_2087907636436213760",
+          "start": 70,
+          "url": "https://t.co/hFnObEjTbd"
+        },
+        {
+          "display_url": "x.com/cici060611/sta…",
+          "end": 117,
+          "expanded_url": "https://twitter.com/cici060611/status/2087849339653878061",
+          "start": 94,
+          "url": "https://t.co/FfZ3GsWLtB"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2087907640370503965",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2087907636436213760"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2087849339653878061",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "集美我就想问了，顶着这种公狗网图头像跟你聊骚你真的会有信誉吗？这种说要扣我逼逼，我都得马上把我的逼给缝起来，你说的男头男到底是一种什么概念 https://t.co/hFnObEjTbd https://t.co/FfZ3GsWLtB"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 400,
+        "media_key": "3_2087907636436213760",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HPm87uGbIAAzpos.jpg",
+        "width": 400
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2087907636436213760"
+          ]
+        },
+        "author_id": "1438420916518539267",
+        "conversation_id": "2087907640370503965",
+        "created_at": "2026-08-13T14:22:27.000Z",
+        "display_text_range": [
+          0,
+          69
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-13T15:22:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2087907640370503965"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/hFnObEjTbd",
+              "end": 93,
+              "expanded_url": "https://x.com/200x0x1x/status/2087907640370503965/photo/1",
+              "media_key": "3_2087907636436213760",
+              "start": 70,
+              "url": "https://t.co/hFnObEjTbd"
+            },
+            {
+              "display_url": "x.com/cici060611/sta…",
+              "end": 117,
+              "expanded_url": "https://twitter.com/cici060611/status/2087849339653878061",
+              "start": 94,
+              "url": "https://t.co/FfZ3GsWLtB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2087907640370503965",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2087907636436213760"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2087849339653878061",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "集美我就想问了，顶着这种公狗网图头像跟你聊骚你真的会有信誉吗？这种说要扣我逼逼，我都得马上把我的逼给缝起来，你说的男头男到底是一种什么概念 https://t.co/hFnObEjTbd https://t.co/FfZ3GsWLtB"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1775688932203626497",
+        "conversation_id": "2087849339653878061",
+        "created_at": "2026-08-13T10:30:47.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-13T11:30:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2087849339653878061"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2087849339653878061",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 5534,
+          "like_count": 93,
+          "quote_count": 0,
+          "reply_count": 13,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "什么男的我最开始就不想聊：用女头"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。🚪50纯绿看我发电",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUPL07"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2087907640370503965",
+        "name": "你们毁了一个萌系的女孩",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2087858003609567232/xaNLLHvw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2534,
+          "following_count": 682,
+          "like_count": 29124,
+          "listed_count": 9,
+          "media_count": 2559,
+          "tweet_count": 28222
+        },
+        "url": "https://t.co/OblpvUPL07",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-04-04T00:57:03.000Z",
+        "description": "meitiandouhenfan",
+        "id": "1775688932203626497",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2087858893770969233",
+        "name": "ra1ny_",
+        "pinned_tweet_id": "1959928354288587104",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1775688932203626497/1765944041",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2066598886786105344/G3tlFwKB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1221,
+          "following_count": 79,
+          "like_count": 517,
+          "listed_count": 0,
+          "media_count": 36,
+          "tweet_count": 1836
+        },
+        "url": "",
+        "username": "Cici060611",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

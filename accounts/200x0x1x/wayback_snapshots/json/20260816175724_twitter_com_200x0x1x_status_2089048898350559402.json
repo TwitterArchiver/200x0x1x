@@ -1,0 +1,354 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2088866840743489860",
+    "created_at": "2026-08-16T17:57:24.000Z",
+    "display_text_range": [
+      12,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-08-16T18:57:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2089048898350559402"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1764237100491087872",
+          "start": 0,
+          "username": "lin1456910"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "x.com/200x0x1x/statu…",
+          "end": 45,
+          "expanded_url": "https://twitter.com/200x0x1x/status/2088870630792073331",
+          "start": 22,
+          "url": "https://t.co/RiiTGvuZ9U"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2089048898350559402",
+    "in_reply_to_user_id": "1764237100491087872",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2088870630792073331",
+        "type": "quoted"
+      },
+      {
+        "id": "2089047138567135532",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@lin1456910 可以看这个当做示范 https://t.co/RiiTGvuZ9U"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1471,
+        "media_key": "3_2088870623011569664",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HP0ow6pagAAD2u2.jpg",
+        "width": 1138
+      },
+      {
+        "height": 458,
+        "media_key": "3_2088870623003267072",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HP0ow6nb0AAilPj.jpg",
+        "width": 864
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2088866840743489860",
+        "created_at": "2026-08-16T17:57:24.000Z",
+        "display_text_range": [
+          12,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-16T18:57:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2089048898350559402"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1764237100491087872",
+              "start": 0,
+              "username": "lin1456910"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/200x0x1x/statu…",
+              "end": 45,
+              "expanded_url": "https://twitter.com/200x0x1x/status/2088870630792073331",
+              "start": 22,
+              "url": "https://t.co/RiiTGvuZ9U"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2089048898350559402",
+        "in_reply_to_user_id": "1764237100491087872",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2088870630792073331",
+            "type": "quoted"
+          },
+          {
+            "id": "2089047138567135532",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@lin1456910 可以看这个当做示范 https://t.co/RiiTGvuZ9U"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1764237100491087872",
+        "conversation_id": "2088866840743489860",
+        "created_at": "2026-08-16T17:50:25.000Z",
+        "display_text_range": [
+          10,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-16T18:50:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2089047138567135532"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1438420916518539267",
+              "start": 0,
+              "username": "200x0x1x"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2089047138567135532",
+        "in_reply_to_user_id": "1438420916518539267",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2088866840743489860",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@200x0x1x 主播干得好，主播能传授一下吗，真心想学"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2088870623011569664",
+            "3_2088870623003267072"
+          ]
+        },
+        "author_id": "1438420916518539267",
+        "conversation_id": "2088870630792073331",
+        "created_at": "2026-08-16T06:09:02.000Z",
+        "display_text_range": [
+          0,
+          79
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-16T07:09:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2088870630792073331"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 79,
+              "start": 74,
+              "tag": "净网行动"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/F9xxmtAcNL",
+              "end": 103,
+              "expanded_url": "https://x.com/200x0x1x/status/2088870630792073331/photo/1",
+              "media_key": "3_2088870623011569664",
+              "start": 80,
+              "url": "https://t.co/F9xxmtAcNL"
+            },
+            {
+              "display_url": "pic.x.com/F9xxmtAcNL",
+              "end": 103,
+              "expanded_url": "https://x.com/200x0x1x/status/2088870630792073331/photo/1",
+              "media_key": "3_2088870623003267072",
+              "start": 80,
+              "url": "https://t.co/F9xxmtAcNL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2088870630792073331",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2088870623011569664"
+          },
+          {
+            "media_key": "3_2088870623003267072"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 4995,
+          "like_count": 65,
+          "quote_count": 0,
+          "reply_count": 70,
+          "retweet_count": 6
+        },
+        "reply_settings": "everyone",
+        "text": "这个人最开始在推特上刷屏骂我，然后我用两天时间把剧情推进到和他成为男女朋友关系并骗出个人信息，现在对他进行了整治教育。从此推特上又少了一只公狗喷子 #净网行动 https://t.co/F9xxmtAcNL"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUPL07"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2089048898350559402",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2088192644644278273/_npUso6M_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2593,
+          "following_count": 680,
+          "like_count": 29220,
+          "listed_count": 9,
+          "media_count": 2568,
+          "tweet_count": 28360
+        },
+        "url": "https://t.co/OblpvUPL07",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-03-03T10:31:54.000Z",
+        "description": "",
+        "id": "1764237100491087872",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2089048623715651655",
+        "name": "Lawa",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1764237100491087872/1724845716",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2074158278066720768/jWWeHkU3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7,
+          "following_count": 64,
+          "like_count": 86,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 73
+        },
+        "url": "",
+        "username": "lin1456910",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,268 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2086276951858131079",
+    "created_at": "2026-08-11T03:13:32.000Z",
+    "display_text_range": [
+      17,
+      37
+    ],
+    "edit_controls": {
+      "editable_until": "2026-08-11T04:13:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2087014525392535664"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1363778249277382656",
+          "start": 0,
+          "username": "JVltGillEasbaig"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2087014525392535664",
+    "in_reply_to_user_id": "1363778249277382656",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2086276951858131079",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@JVltGillEasbaig 天哪抱抱你😿😿 那你要不要尝一下娘们唧唧"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2086276939296251904",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HPPx0p3XoAAxGJ-.jpg",
+        "width": 921
+      },
+      {
+        "height": 618,
+        "media_key": "3_2086276941372428288",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HPPx0xmXkAAwFms.jpg",
+        "width": 1217
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2086276951858131079",
+        "created_at": "2026-08-11T03:13:32.000Z",
+        "display_text_range": [
+          17,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-11T04:13:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2087014525392535664"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1363778249277382656",
+              "start": 0,
+              "username": "JVltGillEasbaig"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2087014525392535664",
+        "in_reply_to_user_id": "1363778249277382656",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2086276951858131079",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@JVltGillEasbaig 天哪抱抱你😿😿 那你要不要尝一下娘们唧唧"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2086276939296251904",
+            "3_2086276941372428288"
+          ]
+        },
+        "author_id": "1363778249277382656",
+        "conversation_id": "2086276951858131079",
+        "created_at": "2026-08-09T02:22:41.000Z",
+        "display_text_range": [
+          0,
+          114
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-09T03:22:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2086276951858131079"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/u7DmZixf0i",
+              "end": 138,
+              "expanded_url": "https://x.com/JVltGillEasbaig/status/2086276951858131079/photo/1",
+              "media_key": "3_2086276939296251904",
+              "start": 115,
+              "url": "https://t.co/u7DmZixf0i"
+            },
+            {
+              "display_url": "pic.x.com/u7DmZixf0i",
+              "end": 138,
+              "expanded_url": "https://x.com/JVltGillEasbaig/status/2086276951858131079/photo/1",
+              "media_key": "3_2086276941372428288",
+              "start": 115,
+              "url": "https://t.co/u7DmZixf0i"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2086276951858131079",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2086276939296251904"
+          },
+          {
+            "media_key": "3_2086276941372428288"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 254,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "诚心建议张都不张视我一下，在弱智贴下发了两句跨出闹麻了反手给我加表了，哥们儿你一天发10几条推是不知道自己在做什么吗，还是现实里就不是什么好东西想上网体验一把当皇帝的感觉？احرق النار يا ابن الشرموطة🤌😅 https://t.co/u7DmZixf0i"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。🚪50纯绿看我发电",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUPL07"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2087014525392535664",
+        "name": "你们毁了一个萌系的女孩",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2086617090992320512/axgkW42s_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2489,
+          "following_count": 683,
+          "like_count": 29072,
+          "listed_count": 8,
+          "media_count": 2553,
+          "tweet_count": 28134
+        },
+        "url": "https://t.co/OblpvUPL07",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-02-22T09:10:56.000Z",
+        "description": "ᛋᚨᚢᛚ:ᚺᚢᚷᚨᚱ:ᛚᛁᚲᛁᛚᛚᛁᚾᚾ:ᛏᛁᛚ:ᛚᛟᚠᛏᛊ:ᛚᛁᚠᛊ",
+        "id": "1363778249277382656",
+        "is_identity_verified": false,
+        "location": "Silent Hill, Maine, USA",
+        "most_recent_tweet_id": "2086999569477312699",
+        "name": "يوانا أمة الله بنت عبد المسيح",
+        "pinned_tweet_id": "2054057274277302458",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1363778249277382656/1778683984",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054574979145220096/BH8Ellu__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 500,
+          "following_count": 547,
+          "like_count": 16798,
+          "listed_count": 0,
+          "media_count": 275,
+          "tweet_count": 8738
+        },
+        "url": "",
+        "username": "JVltGillEasbaig",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

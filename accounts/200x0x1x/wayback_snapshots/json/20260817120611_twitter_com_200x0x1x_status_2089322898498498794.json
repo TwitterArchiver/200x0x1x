@@ -1,0 +1,263 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2089322898498498794",
+    "created_at": "2026-08-17T12:06:11.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-08-17T13:06:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2089322898498498794"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/naiya1234567/s…",
+          "end": 164,
+          "expanded_url": "https://twitter.com/naiya1234567/status/1957580263426519395",
+          "start": 141,
+          "url": "https://t.co/nQREaScu6Y"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2089322898498498794",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {},
+      "text": "小哥哥，你一个穷屌丝公狗宅宅能不能不要在网上假装自己是泉此方了啊😻😻😻拜托你醒一醒吧，我们家泉此方才不会像你一样是个长着一张满是痘印的猪头大脸，一身三天不洗澡又因为皮肤油脂分泌旺盛发散出来的恶臭老登味，然后每天上网不是当键政喷子就是对着黄片怒撸小蚕蛹的屌丝男。你他妈一个月零花钱二十块顿顿挂逼家里蹲吃你那个糊成结块屎一样的方便面吃个鸡巴生命体征维持餐都加不起荷包蛋，还得拍照留念发到推特上秀穷酸的猪逼臭屌丝脑残低智力唐氏儿真是笑死你爹我了"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "1957580263426519395",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "小哥哥，你一个穷屌丝公狗宅宅能不能不要在网上假装自己是泉此方了啊😻😻😻拜托你醒一醒吧，我们家泉此方才不会像你一样是个长着一张满是痘印的猪头大脸，一身三天不洗澡又因为皮肤油脂分泌旺盛发散出来的恶臭老登味，然后每天上网不是当键政喷子就是对着黄片怒撸小蚕蛹的屌丝男。你他妈一个月零花钱二 https://t.co/nQREaScu6Y"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_1957580250063466496",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/Gyq43aBacAAULg4.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2089322898498498794",
+        "created_at": "2026-08-17T12:06:11.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-17T13:06:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2089322898498498794"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/naiya1234567/s…",
+              "end": 164,
+              "expanded_url": "https://twitter.com/naiya1234567/status/1957580263426519395",
+              "start": 141,
+              "url": "https://t.co/nQREaScu6Y"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2089322898498498794",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "小哥哥，你一个穷屌丝公狗宅宅能不能不要在网上假装自己是泉此方了啊😻😻😻拜托你醒一醒吧，我们家泉此方才不会像你一样是个长着一张满是痘印的猪头大脸，一身三天不洗澡又因为皮肤油脂分泌旺盛发散出来的恶臭老登味，然后每天上网不是当键政喷子就是对着黄片怒撸小蚕蛹的屌丝男。你他妈一个月零花钱二十块顿顿挂逼家里蹲吃你那个糊成结块屎一样的方便面吃个鸡巴生命体征维持餐都加不起荷包蛋，还得拍照留念发到推特上秀穷酸的猪逼臭屌丝脑残低智力唐氏儿真是笑死你爹我了"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1957580263426519395",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "小哥哥，你一个穷屌丝公狗宅宅能不能不要在网上假装自己是泉此方了啊😻😻😻拜托你醒一醒吧，我们家泉此方才不会像你一样是个长着一张满是痘印的猪头大脸，一身三天不洗澡又因为皮肤油脂分泌旺盛发散出来的恶臭老登味，然后每天上网不是当键政喷子就是对着黄片怒撸小蚕蛹的屌丝男。你他妈一个月零花钱二 https://t.co/nQREaScu6Y"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_1957580250063466496"
+          ]
+        },
+        "author_id": "1957576815972950016",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "1957580263426519395",
+        "created_at": "2025-08-18T23:07:59.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2025-08-19T00:07:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1957580263426519395"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/gLb5x0himb",
+              "end": 31,
+              "expanded_url": "https://x.com/naiya1234567/status/1957580263426519395/photo/1",
+              "media_key": "3_1957580250063466496",
+              "start": 8,
+              "url": "https://t.co/gLb5x0himb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1957580263426519395",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_1957580250063466496"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 75,
+          "like_count": 1,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "今天此方吃泡面 https://t.co/gLb5x0himb"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUPL07"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2089322898498498794",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2089170063798792192/vwzKP7iO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2627,
+          "following_count": 681,
+          "like_count": 29239,
+          "listed_count": 9,
+          "media_count": 2570,
+          "tweet_count": 28380
+        },
+        "url": "https://t.co/OblpvUPL07",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-18T22:54:28.000Z",
+        "description": "",
+        "id": "1957576815972950016",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "1992813981321552012",
+        "name": "奈奈奈亚子",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1957576905575788544/BHsowKGK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1,
+          "following_count": 15,
+          "like_count": 13,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 10
+        },
+        "url": "",
+        "username": "naiya1234567",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

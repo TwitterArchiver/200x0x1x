@@ -1,0 +1,207 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2074474216418840902",
+    "created_at": "2026-08-06T08:30:39.000Z",
+    "edit_controls": {
+      "editable_until": "2026-08-06T09:30:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2085282390549967327"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "2063597183732211712",
+          "start": 0,
+          "username": "lbqml6"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2085282390549967327",
+    "in_reply_to_user_id": "2063597183732211712",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2085281509771211182",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@lbqml6 小哥哥疯狂回复我八条评论，然后，说我无能狂怒，"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2074474216418840902",
+        "created_at": "2026-08-06T08:30:39.000Z",
+        "edit_controls": {
+          "editable_until": "2026-08-06T09:30:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2085282390549967327"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2063597183732211712",
+              "start": 0,
+              "username": "lbqml6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2085282390549967327",
+        "in_reply_to_user_id": "2063597183732211712",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2085281509771211182",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@lbqml6 小哥哥疯狂回复我八条评论，然后，说我无能狂怒，"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2063597183732211712",
+        "conversation_id": "2074474216418840902",
+        "created_at": "2026-08-06T08:27:09.000Z",
+        "edit_controls": {
+          "editable_until": "2026-08-06T09:27:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2085281509771211182"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1438420916518539267",
+              "start": 0,
+              "username": "200x0x1x"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2085281509771211182",
+        "in_reply_to_user_id": "1438420916518539267",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2084879398222868551",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@200x0x1x 我承认我们黄帖女爱无能狂怒呢"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。🚪50纯绿看我发电",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUPL07"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "location": "UChicago",
+        "name": "你们毁了一个萌系的女孩",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2085080805538476032/3vVWmySr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2372,
+          "following_count": 678,
+          "like_count": 28981,
+          "listed_count": 8,
+          "media_count": 2537,
+          "tweet_count": 27950
+        },
+        "url": "https://t.co/OblpvUPL07",
+        "username": "200x0x1x",
+        "verified": true
+      },
+      {
+        "created_at": "2026-06-07T12:22:02.000Z",
+        "description": "",
+        "id": "2063597183732211712",
+        "name": "预先准备",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2073809210824134656/rvD0DAbz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1,
+          "following_count": 6,
+          "like_count": 28,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 67
+        },
+        "url": "",
+        "username": "lbqml6",
+        "verified": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,209 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2085583936093376784",
+    "created_at": "2026-08-07T04:28:53.000Z",
+    "edit_controls": {
+      "editable_until": "2026-08-07T05:28:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2085583936093376784"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/mengde984/stat…",
+          "end": 54,
+          "expanded_url": "https://twitter.com/mengde984/status/2085554977343422957",
+          "start": 31,
+          "url": "https://t.co/X6JQZTU0SP"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2085583936093376784",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2085554977343422957",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "你有人格分裂嘛，如果有就太棒了，法一个人，有好几种不同的反应 https://t.co/X6JQZTU0SP"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2085583936093376784",
+        "created_at": "2026-08-07T04:28:53.000Z",
+        "edit_controls": {
+          "editable_until": "2026-08-07T05:28:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2085583936093376784"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/mengde984/stat…",
+              "end": 54,
+              "expanded_url": "https://twitter.com/mengde984/status/2085554977343422957",
+              "start": 31,
+              "url": "https://t.co/X6JQZTU0SP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2085583936093376784",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2085554977343422957",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "你有人格分裂嘛，如果有就太棒了，法一个人，有好几种不同的反应 https://t.co/X6JQZTU0SP"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1954072396828487683",
+        "conversation_id": "2085247088909312412",
+        "created_at": "2026-08-07T02:33:48.000Z",
+        "edit_controls": {
+          "editable_until": "2026-08-07T03:33:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2085554977343422957"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1438420916518539267",
+              "start": 0,
+              "username": "200x0x1x"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2085554977343422957",
+        "in_reply_to_user_id": "1438420916518539267",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 22,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2085247088909312412",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@200x0x1x 你有人格分裂嘛，如果有就太棒了，法一个人，有好几种不同的反应"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。🚪50纯绿看我发电",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUPL07"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "location": "UChicago",
+        "name": "你们毁了一个萌系的女孩",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2085580859588087808/wsGHHbA3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2440,
+          "following_count": 677,
+          "like_count": 28976,
+          "listed_count": 8,
+          "media_count": 2538,
+          "tweet_count": 27986
+        },
+        "url": "https://t.co/OblpvUPL07",
+        "username": "200x0x1x",
+        "verified": false
+      },
+      {
+        "created_at": "2025-08-09T06:49:06.000Z",
+        "description": "来自m77星的战士\n             黑长粗\n        直接私我好吧\n（颜控身材控大屁屁控）",
+        "id": "1954072396828487683",
+        "location": "Look around. The world is so b",
+        "name": "mengde",
+        "pinned_tweet_id": "1984611769936200063",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2084347812402343936/NoFSxwIJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 126,
+          "following_count": 109,
+          "like_count": 2796,
+          "listed_count": 0,
+          "media_count": 17,
+          "tweet_count": 2889
+        },
+        "url": "",
+        "username": "mengde984",
+        "verified": false
+      }
+    ]
+  }
+}

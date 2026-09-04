@@ -1,0 +1,208 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2085347301477032134",
+    "created_at": "2026-08-06T14:38:09.000Z",
+    "edit_controls": {
+      "editable_until": "2026-08-06T15:38:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2085374876161077362"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1712419106182606848",
+          "start": 0,
+          "username": "treetree_de"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2085374876161077362",
+    "in_reply_to_user_id": "1712419106182606848",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2085358007219589167",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@treetree_de 妈妈"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2085347301477032134",
+        "created_at": "2026-08-06T14:38:09.000Z",
+        "edit_controls": {
+          "editable_until": "2026-08-06T15:38:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2085374876161077362"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1712419106182606848",
+              "start": 0,
+              "username": "treetree_de"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2085374876161077362",
+        "in_reply_to_user_id": "1712419106182606848",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2085358007219589167",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@treetree_de 妈妈"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1712419106182606848",
+        "conversation_id": "2085347301477032134",
+        "created_at": "2026-08-06T13:31:07.000Z",
+        "edit_controls": {
+          "editable_until": "2026-08-06T14:31:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2085358007219589167"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1438420916518539267",
+              "start": 0,
+              "username": "200x0x1x"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2085358007219589167",
+        "in_reply_to_user_id": "1712419106182606848",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2085357885249196218",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@200x0x1x 重庆够死妈喽"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。🚪50纯绿看我发电",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUPL07"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "location": "UChicago",
+        "name": "你们毁了一个萌系的女孩",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2085080805538476032/3vVWmySr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2405,
+          "following_count": 679,
+          "like_count": 28987,
+          "listed_count": 8,
+          "media_count": 2538,
+          "tweet_count": 27971
+        },
+        "url": "https://t.co/OblpvUPL07",
+        "username": "200x0x1x",
+        "verified": true
+      },
+      {
+        "created_at": "2023-10-12T10:45:20.000Z",
+        "description": "",
+        "id": "1712419106182606848",
+        "location": "东区, 新加坡",
+        "name": "m3 bro",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2077051539064045568/L7RryITy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4,
+          "following_count": 63,
+          "like_count": 46,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 58
+        },
+        "url": "",
+        "username": "treetree_de",
+        "verified": false
+      }
+    ]
+  }
+}

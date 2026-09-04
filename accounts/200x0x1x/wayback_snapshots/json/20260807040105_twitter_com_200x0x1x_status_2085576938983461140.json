@@ -1,0 +1,207 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2085302014658089230",
+    "created_at": "2026-08-07T04:01:05.000Z",
+    "edit_controls": {
+      "editable_until": "2026-08-07T05:01:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2085576938983461140"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "1612769223612461057",
+          "start": 0,
+          "username": "onjeva"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2085576938983461140",
+    "in_reply_to_user_id": "1612769223612461057",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2085576566311104794",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@onjeva 与此同时确实是在耍潮酷骚"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2085302014658089230",
+        "created_at": "2026-08-07T04:01:05.000Z",
+        "edit_controls": {
+          "editable_until": "2026-08-07T05:01:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2085576938983461140"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "1612769223612461057",
+              "start": 0,
+              "username": "onjeva"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2085576938983461140",
+        "in_reply_to_user_id": "1612769223612461057",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2085576566311104794",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@onjeva 与此同时确实是在耍潮酷骚"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1612769223612461057",
+        "conversation_id": "2085302014658089230",
+        "created_at": "2026-08-07T03:59:36.000Z",
+        "edit_controls": {
+          "editable_until": "2026-08-07T04:59:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2085576566311104794"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1438420916518539267",
+              "start": 0,
+              "username": "200x0x1x"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2085576566311104794",
+        "in_reply_to_user_id": "1438420916518539267",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2085575391079764329",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@200x0x1x 哦这样。我以为在耍潮酷骚。"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。🚪50纯绿看我发电",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUPL07"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "location": "UChicago",
+        "name": "你们毁了一个萌系的女孩",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2085080805538476032/3vVWmySr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2438,
+          "following_count": 677,
+          "like_count": 28976,
+          "listed_count": 8,
+          "media_count": 2538,
+          "tweet_count": 27983
+        },
+        "url": "https://t.co/OblpvUPL07",
+        "username": "200x0x1x",
+        "verified": true
+      },
+      {
+        "created_at": "2023-01-10T11:12:45.000Z",
+        "description": "我不知道。",
+        "id": "1612769223612461057",
+        "name": "花滓qwq",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056939184456339456/pGooJsOu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 40,
+          "following_count": 113,
+          "like_count": 1011,
+          "listed_count": 0,
+          "media_count": 17,
+          "tweet_count": 420
+        },
+        "url": "",
+        "username": "onjeva",
+        "verified": false
+      }
+    ]
+  }
+}

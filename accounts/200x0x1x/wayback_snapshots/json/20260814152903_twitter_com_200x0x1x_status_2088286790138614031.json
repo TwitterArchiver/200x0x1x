@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2087827987668574532",
+    "created_at": "2026-08-14T15:29:03.000Z",
+    "display_text_range": [
+      12,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-08-14T16:29:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2088286790138614031"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1634922653961297921",
+          "start": 0,
+          "username": "miko_zeros"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2088286790138614031",
+    "in_reply_to_user_id": "1634922653961297921",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2087827987668574532",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@miko_zeros 毒瘾发作都来了，狗屁不懂就爱瞎鸡巴乱说的典范"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2087827987668574532",
+        "created_at": "2026-08-14T15:29:03.000Z",
+        "display_text_range": [
+          12,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-14T16:29:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2088286790138614031"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1634922653961297921",
+              "start": 0,
+              "username": "miko_zeros"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2088286790138614031",
+        "in_reply_to_user_id": "1634922653961297921",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2087827987668574532",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@miko_zeros 毒瘾发作都来了，狗屁不懂就爱瞎鸡巴乱说的典范"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1634922653961297921",
+        "conversation_id": "2087827987668574532",
+        "created_at": "2026-08-13T09:05:56.000Z",
+        "display_text_range": [
+          0,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-13T10:05:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2087827987668574532"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/sui_aini/statu…",
+              "end": 52,
+              "expanded_url": "https://twitter.com/sui_aini/status/2087774908239814724",
+              "start": 29,
+              "url": "https://t.co/RXVqTixQMU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2087827987668574532",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 11672,
+          "like_count": 31,
+          "quote_count": 3,
+          "reply_count": 93,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2087774908239814724",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "目前没有任何证据表明是偷拍被捅，更多的是毒瘾发作随意伤人 https://t.co/RXVqTixQMU"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUPL07"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2088286790138614031",
+        "name": "你们毁了一个萌系的女孩",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2088192644644278273/_npUso6M_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2546,
+          "following_count": 680,
+          "like_count": 29158,
+          "listed_count": 9,
+          "media_count": 2565,
+          "tweet_count": 28288
+        },
+        "url": "https://t.co/OblpvUPL07",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-03-12T14:21:59.000Z",
+        "description": "男娘/妊娠终止……/喜欢cosplay/不混圈/163cm58kg🚪88/188/线下请先过门，感谢理解。颜值默认高P",
+        "id": "1634922653961297921",
+        "is_identity_verified": false,
+        "location": "南极",
+        "most_recent_tweet_id": "2088206266602803379",
+        "name": "NaNa",
+        "pinned_tweet_id": "2062133003741220926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1634922653961297921/1766868910",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2002015977589153794/GKVQM4wK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3242,
+          "following_count": 218,
+          "like_count": 12749,
+          "listed_count": 12,
+          "media_count": 108,
+          "tweet_count": 452
+        },
+        "url": "",
+        "username": "miko_zeros",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

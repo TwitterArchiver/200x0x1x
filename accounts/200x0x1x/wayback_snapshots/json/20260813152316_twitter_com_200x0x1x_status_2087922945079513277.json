@@ -1,0 +1,306 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2087922945079513277",
+    "created_at": "2026-08-13T15:23:16.000Z",
+    "display_text_range": [
+      0,
+      50
+    ],
+    "edit_controls": {
+      "editable_until": "2026-08-13T16:23:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2087922945079513277"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2058917478038962176",
+          "start": 3,
+          "username": "Zyycsy1314"
+        },
+        {
+          "end": 25,
+          "id": "1438420916518539267",
+          "start": 16,
+          "username": "200x0x1x"
+        },
+        {
+          "end": 42,
+          "id": "1238452916660269056",
+          "start": 26,
+          "username": "nerossa19171107"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2087922945079513277",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2087921857379139699",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Zyycsy1314: @200x0x1x @nerossa19171107 我把你全家操了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2087922945079513277",
+        "created_at": "2026-08-13T15:23:16.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-13T16:23:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2087922945079513277"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2058917478038962176",
+              "start": 3,
+              "username": "Zyycsy1314"
+            },
+            {
+              "end": 25,
+              "id": "1438420916518539267",
+              "start": 16,
+              "username": "200x0x1x"
+            },
+            {
+              "end": 42,
+              "id": "1238452916660269056",
+              "start": 26,
+              "username": "nerossa19171107"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2087922945079513277",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2087921857379139699",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Zyycsy1314: @200x0x1x @nerossa19171107 我把你全家操了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2058917478038962176",
+        "conversation_id": "2087907640370503965",
+        "created_at": "2026-08-13T15:18:57.000Z",
+        "display_text_range": [
+          27,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-13T16:18:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2087921857379139699"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1438420916518539267",
+              "start": 0,
+              "username": "200x0x1x"
+            },
+            {
+              "end": 26,
+              "id": "1238452916660269056",
+              "start": 10,
+              "username": "nerossa19171107"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2087921857379139699",
+        "in_reply_to_user_id": "1438420916518539267",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2087916982851326454",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@200x0x1x @nerossa19171107 我把你全家操了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。🚪50纯绿看我发电",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUPL07"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2087922945079513277",
+        "name": "你们毁了一个萌系的女孩",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2087858003609567232/xaNLLHvw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2534,
+          "following_count": 681,
+          "like_count": 29125,
+          "listed_count": 9,
+          "media_count": 2560,
+          "tweet_count": 28227
+        },
+        "url": "https://t.co/OblpvUPL07",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-25T14:26:35.000Z",
+        "description": "时间是一把戳穿虚伪的刀 它验证了谎言 揭露了现实 淡化了承诺",
+        "id": "2058917478038962176",
+        "is_identity_verified": false,
+        "location": "Hino-shi, Tokyo",
+        "most_recent_tweet_id": "2087921857379139699",
+        "name": "神",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2058917478038962176/1786556844",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2087753521823109120/fLz6Qy2Z_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 0,
+          "following_count": 0,
+          "like_count": 1,
+          "listed_count": 0,
+          "media_count": 6,
+          "tweet_count": 10
+        },
+        "url": "",
+        "username": "Zyycsy1314",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-03-13T13:12:50.000Z",
+        "description": "Fiamme dalla rosa. 玫瑰的火焰。｜ Vae victis！ ｜ mia amore- @hongjunlv ｜ 里账   @elyse200010",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 62,
+                "start": 52,
+                "username": "hongjunlv"
+              },
+              {
+                "end": 82,
+                "start": 70,
+                "username": "elyse200010"
+              }
+            ]
+          }
+        },
+        "id": "1238452916660269056",
+        "is_identity_verified": false,
+        "location": "Turin, Piedmont",
+        "most_recent_tweet_id": "2087916582345294254",
+        "name": "Nerossa",
+        "pinned_tweet_id": "1977588542080794954",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1238452916660269056/1738111524",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1632901489114116096/8GO7_9SU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1691,
+          "following_count": 1360,
+          "like_count": 23343,
+          "listed_count": 7,
+          "media_count": 749,
+          "tweet_count": 22315
+        },
+        "url": "",
+        "username": "nerossa19171107",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

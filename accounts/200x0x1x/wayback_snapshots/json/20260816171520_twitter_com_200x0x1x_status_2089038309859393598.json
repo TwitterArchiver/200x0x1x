@@ -1,0 +1,272 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "1558142232628285440",
+    "created_at": "2026-08-16T17:15:20.000Z",
+    "display_text_range": [
+      16,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-08-16T18:15:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2089038309859393598"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1558065645350273025",
+          "start": 0,
+          "username": "jiangzhenhai03"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2089038309859393598",
+    "in_reply_to_user_id": "1558065645350273025",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "1558142232628285440",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@jiangzhenhai03 怎么下雨刮风没刮死你妈"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 9099,
+        "height": 720,
+        "media_key": "7_1558142167444590593",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1558142167444590593/pu/img/EWt6odyqUqAPIfrl.jpg",
+        "public_metrics": {
+          "view_count": 1413
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1558142167444590593/pu/vid/480x270/LOloKGRTfq33PRKf.mp4?tag=12"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1558142167444590593/pu/vid/640x360/ScflH2iZ_XnPiS4T.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1558142167444590593/pu/vid/1280x720/BB5SnWigUGwna5Ky.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1558142167444590593/pu/pl/WeJQ8mfRFAVVxOd8.m3u8?tag=12"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "1558142232628285440",
+        "created_at": "2026-08-16T17:15:20.000Z",
+        "display_text_range": [
+          16,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-16T18:15:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2089038309859393598"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1558065645350273025",
+              "start": 0,
+              "username": "jiangzhenhai03"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2089038309859393598",
+        "in_reply_to_user_id": "1558065645350273025",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1558142232628285440",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@jiangzhenhai03 怎么下雨刮风没刮死你妈"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_1558142167444590593"
+          ]
+        },
+        "author_id": "1558065645350273025",
+        "conversation_id": "1558142232628285440",
+        "created_at": "2022-08-12T17:23:51.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2022-08-12T17:53:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1558142232628285440"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/uSq46lHH9X",
+              "end": 47,
+              "expanded_url": "https://x.com/jiangzhenhai03/status/1558142232628285440/video/1",
+              "media_key": "7_1558142167444590593",
+              "start": 24,
+              "url": "https://t.co/uSq46lHH9X"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1558142232628285440",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "7_1558142167444590593"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 11,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "每当出现这样的天气总觉得莫名的舒适 大伙觉得呢 https://t.co/uSq46lHH9X"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUPL07"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2089038309859393598",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2088192644644278273/_npUso6M_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2596,
+          "following_count": 680,
+          "like_count": 29221,
+          "listed_count": 9,
+          "media_count": 2568,
+          "tweet_count": 28359
+        },
+        "url": "https://t.co/OblpvUPL07",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-08-12T12:19:55.000Z",
+        "description": "",
+        "id": "1558065645350273025",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2089033300438630544",
+        "name": "江振海",
+        "pinned_tweet_id": "2042041726152667277",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1558065645350273025/1660307162",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039970849323937792/XLOKLd3q_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 768,
+          "following_count": 84,
+          "like_count": 660,
+          "listed_count": 4,
+          "media_count": 14,
+          "tweet_count": 77
+        },
+        "url": "",
+        "username": "jiangzhenhai03",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,325 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2088151823286751617",
+    "created_at": "2026-08-14T20:55:52.000Z",
+    "display_text_range": [
+      44,
+      78
+    ],
+    "edit_controls": {
+      "editable_until": "2026-08-14T21:55:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2088369032647074270"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1925639519677616128",
+          "start": 0,
+          "username": "claudio_ig61026"
+        },
+        {
+          "end": 28,
+          "id": "1914163250519777280",
+          "start": 17,
+          "username": "poorhottie"
+        },
+        {
+          "end": 43,
+          "id": "2039090054027517952",
+          "start": 29,
+          "username": "leyley_veivei"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2088369032647074270",
+    "in_reply_to_user_id": "1925639519677616128",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2088363857634828674",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@claudio_ig61026 @poorhottie @leyley_veivei 我最喜欢的就是带着我生来就有的大鸡巴在房间里走来走去，就像猛犸象一样"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2088151823286751617",
+        "created_at": "2026-08-14T20:55:52.000Z",
+        "display_text_range": [
+          44,
+          78
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-14T21:55:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2088369032647074270"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1925639519677616128",
+              "start": 0,
+              "username": "claudio_ig61026"
+            },
+            {
+              "end": 28,
+              "id": "1914163250519777280",
+              "start": 17,
+              "username": "poorhottie"
+            },
+            {
+              "end": 43,
+              "id": "2039090054027517952",
+              "start": 29,
+              "username": "leyley_veivei"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2088369032647074270",
+        "in_reply_to_user_id": "1925639519677616128",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2088363857634828674",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@claudio_ig61026 @poorhottie @leyley_veivei 我最喜欢的就是带着我生来就有的大鸡巴在房间里走来走去，就像猛犸象一样"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1925639519677616128",
+        "conversation_id": "2088151823286751617",
+        "created_at": "2026-08-14T20:35:18.000Z",
+        "display_text_range": [
+          27,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-14T21:35:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2088363857634828674"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1914163250519777280",
+              "start": 0,
+              "username": "poorhottie"
+            },
+            {
+              "end": 26,
+              "id": "2039090054027517952",
+              "start": 12,
+              "username": "leyley_veivei"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2088363857634828674",
+        "in_reply_to_user_id": "1914163250519777280",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 84,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2088270959572652354",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@poorhottie @leyley_veivei Also with a cock"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUPL07"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2088369032647074270",
+        "name": "你们毁了一个萌系的女孩",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2088192644644278273/_npUso6M_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2556,
+          "following_count": 681,
+          "like_count": 29163,
+          "listed_count": 10,
+          "media_count": 2568,
+          "tweet_count": 28307
+        },
+        "url": "https://t.co/OblpvUPL07",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-05-22T19:47:03.000Z",
+        "description": "dev fullstack até onde me consta",
+        "id": "1925639519677616128",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2088365475700920521",
+        "name": "itskindahard",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1925639519677616128/1785627692",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1925639566439985153/KRbZY7bi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1,
+          "following_count": 5,
+          "like_count": 738,
+          "listed_count": 0,
+          "media_count": 21,
+          "tweet_count": 544
+        },
+        "url": "",
+        "username": "claudio_ig61026",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-21T03:44:27.000Z",
+        "description": "just a girl heheh 😏",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "link.me/poorhottie",
+                "end": 23,
+                "expanded_url": "http://link.me/poorhottie",
+                "start": 0,
+                "url": "https://t.co/vyeLSYlnRf"
+              }
+            ]
+          }
+        },
+        "id": "1914163250519777280",
+        "is_identity_verified": false,
+        "location": "New York, NY",
+        "most_recent_tweet_id": "2088270959572652354",
+        "name": "Mina",
+        "pinned_tweet_id": "2076867373940773259",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1914163250519777280/1756172887",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1967104900887691265/PotIcMTP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8672,
+          "following_count": 6,
+          "like_count": 159,
+          "listed_count": 11,
+          "media_count": 57,
+          "tweet_count": 133
+        },
+        "url": "https://t.co/vyeLSYlnRf",
+        "username": "poorhottie",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-31T21:19:17.000Z",
+        "description": "",
+        "id": "2039090054027517952",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2088243136174645631",
+        "name": "leyleyandandrew",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2078600933336928256/ogldA4BP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3,
+          "following_count": 21,
+          "like_count": 24,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 24
+        },
+        "url": "",
+        "username": "leyley_veivei",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

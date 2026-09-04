@@ -1,0 +1,291 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2086764506974498832",
+    "created_at": "2026-08-12T09:57:06.000Z",
+    "display_text_range": [
+      22,
+      53
+    ],
+    "edit_controls": {
+      "editable_until": "2026-08-12T10:57:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2087478473841619241"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1887391023976038400",
+          "start": 0,
+          "username": "xiey57828"
+        },
+        {
+          "end": 21,
+          "id": "1654873506994339840",
+          "start": 11,
+          "username": "_VerenOwO"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2087478473841619241",
+    "in_reply_to_user_id": "1887391023976038400",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2087030901565743349",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@xiey57828 @_VerenOwO 说白了本双性恋就想一鸡巴操死你爸爸妈妈好像那个自动追踪鱼雷一样"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2086764506974498832",
+        "created_at": "2026-08-12T09:57:06.000Z",
+        "display_text_range": [
+          22,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-12T10:57:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2087478473841619241"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1887391023976038400",
+              "start": 0,
+              "username": "xiey57828"
+            },
+            {
+              "end": 21,
+              "id": "1654873506994339840",
+              "start": 11,
+              "username": "_VerenOwO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2087478473841619241",
+        "in_reply_to_user_id": "1887391023976038400",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2087030901565743349",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xiey57828 @_VerenOwO 说白了本双性恋就想一鸡巴操死你爸爸妈妈好像那个自动追踪鱼雷一样"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1887391023976038400",
+        "conversation_id": "2086764506974498832",
+        "created_at": "2026-08-11T04:18:36.000Z",
+        "display_text_range": [
+          11,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-11T05:18:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2087030901565743349"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1654873506994339840",
+              "start": 0,
+              "username": "_VerenOwO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2087030901565743349",
+        "in_reply_to_user_id": "1654873506994339840",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1683,
+          "like_count": 7,
+          "quote_count": 4,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2086764506974498832",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@_VerenOwO 跨女同说白了就是想操逼，和那些男的一样用下体代替大脑。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。🚪50纯绿看我发电",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUPL07"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2087478473841619241",
+        "name": "你们毁了一个萌系的女孩",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2087373765953064960/RAGLQKKU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2519,
+          "following_count": 682,
+          "like_count": 29097,
+          "listed_count": 9,
+          "media_count": 2553,
+          "tweet_count": 28170
+        },
+        "url": "https://t.co/OblpvUPL07",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-06T06:41:19.000Z",
+        "description": "一颗带刺的毛桃，要怎么洗才能洗干净呢？\n算了，不洗了，也不吃了，留着观赏。\n\n反对一切药物滥用、自伤。或许还反跨性别。\n\n恋人@ABC13067637 & @a2517337359\n逃生舱@520xiey57828",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 75,
+                "start": 63,
+                "username": "ABC13067637"
+              },
+              {
+                "end": 90,
+                "start": 78,
+                "username": "a2517337359"
+              },
+              {
+                "end": 107,
+                "start": 94,
+                "username": "520xiey57828"
+              }
+            ]
+          }
+        },
+        "id": "1887391023976038400",
+        "is_identity_verified": false,
+        "location": "温柔乡",
+        "most_recent_tweet_id": "2087339447868412154",
+        "name": "沐桃",
+        "pinned_tweet_id": "2077037874361553375",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1887391023976038400/1784021049",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2064234686868791296/okgBiTiX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1435,
+          "following_count": 514,
+          "like_count": 14023,
+          "listed_count": 4,
+          "media_count": 304,
+          "tweet_count": 5217
+        },
+        "url": "",
+        "username": "xiey57828",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-05-06T15:39:46.000Z",
+        "description": "INFP ｜🏳️‍⚧️ She/Her 深柜xyn｜🇭🇰｜les 枕头公主 | 喜欢萌物 | 女性主义 | AuDHD | 疑似是一只小猫! | 同类互fo喵 背景照是本人",
+        "id": "1654873506994339840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2087269971604930670",
+        "name": "_VerenQwQ🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1654873506994339840/1783793327",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061015335252414464/Dn0cI__i_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 524,
+          "following_count": 827,
+          "like_count": 1450,
+          "listed_count": 4,
+          "media_count": 10,
+          "tweet_count": 282
+        },
+        "url": "",
+        "username": "_VerenOwO",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

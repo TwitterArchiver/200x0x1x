@@ -1,0 +1,172 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2086455957148848128"
+      ]
+    },
+    "author_id": "1438420916518539267",
+    "conversation_id": "2086455969551446526",
+    "created_at": "2026-08-09T14:14:02.000Z",
+    "display_text_range": [
+      0,
+      7
+    ],
+    "edit_controls": {
+      "editable_until": "2026-08-09T15:14:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2086455969551446526"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/d9WYO7PA6O",
+          "end": 31,
+          "expanded_url": "https://x.com/200x0x1x/status/2086455969551446526/photo/1",
+          "media_key": "3_2086455957148848128",
+          "start": 8,
+          "url": "https://t.co/d9WYO7PA6O"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2086455969551446526",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2086455957148848128"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "日本人素质高啊 https://t.co/d9WYO7PA6O"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1536,
+        "media_key": "3_2086455957148848128",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HPSUo3Va0AA4Y8x.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2086455957148848128"
+          ]
+        },
+        "author_id": "1438420916518539267",
+        "conversation_id": "2086455969551446526",
+        "created_at": "2026-08-09T14:14:02.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-09T15:14:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2086455969551446526"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/d9WYO7PA6O",
+              "end": 31,
+              "expanded_url": "https://x.com/200x0x1x/status/2086455969551446526/photo/1",
+              "media_key": "3_2086455957148848128",
+              "start": 8,
+              "url": "https://t.co/d9WYO7PA6O"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2086455969551446526",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2086455957148848128"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "日本人素质高啊 https://t.co/d9WYO7PA6O"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。🚪50纯绿看我发电",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUPL07"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2086455969551446526",
+        "name": "你们毁了一个萌系的女孩",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2086450607288995841/6I7ZOdBa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2464,
+          "following_count": 680,
+          "like_count": 29040,
+          "listed_count": 8,
+          "media_count": 2552,
+          "tweet_count": 28085
+        },
+        "url": "https://t.co/OblpvUPL07",
+        "username": "200x0x1x",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,246 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2086038553507897583",
+    "created_at": "2026-08-08T14:18:08.000Z",
+    "edit_controls": {
+      "editable_until": "2026-08-08T15:18:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2086094612968730961"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2035399760765698048",
+          "start": 0,
+          "username": "BiGuan7704"
+        },
+        {
+          "end": 24,
+          "id": "1762101843243745280",
+          "start": 12,
+          "username": "DaoyouF2000"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2086094612968730961",
+    "in_reply_to_user_id": "2035399760765698048",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2086090535039811989",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@BiGuan7704 @DaoyouF2000 对"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2086038553507897583",
+        "created_at": "2026-08-08T14:18:08.000Z",
+        "edit_controls": {
+          "editable_until": "2026-08-08T15:18:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2086094612968730961"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2035399760765698048",
+              "start": 0,
+              "username": "BiGuan7704"
+            },
+            {
+              "end": 24,
+              "id": "1762101843243745280",
+              "start": 12,
+              "username": "DaoyouF2000"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2086094612968730961",
+        "in_reply_to_user_id": "2035399760765698048",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2086090535039811989",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@BiGuan7704 @DaoyouF2000 对"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2035399760765698048",
+        "conversation_id": "2086038553507897583",
+        "created_at": "2026-08-08T14:01:55.000Z",
+        "edit_controls": {
+          "editable_until": "2026-08-08T15:01:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2086090535039811989"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1438420916518539267",
+              "start": 0,
+              "username": "200x0x1x"
+            },
+            {
+              "end": 22,
+              "id": "1762101843243745280",
+              "start": 10,
+              "username": "DaoyouF2000"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2086090535039811989",
+        "in_reply_to_user_id": "1438420916518539267",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2086038553507897583",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@200x0x1x @DaoyouF2000 这人到墙外了还打防屏蔽词，笑死个人，正常说话能力都没有的臭蛆一条"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。🚪50纯绿看我发电",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUPL07"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "location": "UChicago",
+        "name": "你们毁了一个萌系的女孩",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2085989910486585345/9TOno4X__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2458,
+          "following_count": 678,
+          "like_count": 29005,
+          "listed_count": 8,
+          "media_count": 2547,
+          "tweet_count": 28039
+        },
+        "url": "https://t.co/OblpvUPL07",
+        "username": "200x0x1x",
+        "verified": true
+      },
+      {
+        "created_at": "2026-03-21T16:55:01.000Z",
+        "description": "抽个大回笼",
+        "id": "2035399760765698048",
+        "location": "地下",
+        "name": "过江七事",
+        "pinned_tweet_id": "2062530286232142334",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2035417691432103936/3n1iH5gS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 37,
+          "following_count": 146,
+          "like_count": 4142,
+          "listed_count": 0,
+          "media_count": 20,
+          "tweet_count": 1344
+        },
+        "url": "",
+        "username": "BiGuan7704",
+        "verified": false
+      },
+      {
+        "created_at": "2024-02-26T13:07:01.000Z",
+        "description": "",
+        "id": "1762101843243745280",
+        "name": "Daoyou Von",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058990562527916032/ONLEg_3W_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1,
+          "following_count": 31,
+          "like_count": 184,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 37
+        },
+        "url": "",
+        "username": "DaoyouF2000",
+        "verified": false
+      }
+    ]
+  }
+}
