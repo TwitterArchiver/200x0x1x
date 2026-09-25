@@ -1,0 +1,193 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2088609734060376365",
+    "created_at": "2026-08-15T13:41:12.000Z",
+    "display_text_range": [
+      13,
+      31
+    ],
+    "edit_controls": {
+      "editable_until": "2026-08-15T14:41:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2088622034578469354"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1842976751380496384",
+          "start": 0,
+          "username": "Elyse200010"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2088622034578469354",
+    "in_reply_to_user_id": "1842976751380496384",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2088618629940023765",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Elyse200010 我抑郁症暴饮暴食的时候也上到过这个数"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2088618629940023765].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2088618629940023765",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2088618629940023765"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2088609734060376365",
+        "created_at": "2026-08-15T13:41:12.000Z",
+        "display_text_range": [
+          13,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-15T14:41:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2088622034578469354"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1842976751380496384",
+              "start": 0,
+              "username": "Elyse200010"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2088622034578469354",
+        "in_reply_to_user_id": "1842976751380496384",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2088618629940023765",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Elyse200010 我抑郁症暴饮暴食的时候也上到过这个数"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUPL07"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2088622034578469354",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2088192644644278273/_npUso6M_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2566,
+          "following_count": 679,
+          "like_count": 29179,
+          "listed_count": 9,
+          "media_count": 2565,
+          "tweet_count": 28320
+        },
+        "url": "https://t.co/OblpvUPL07",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-10-06T17:14:41.000Z",
+        "description": "我看见你也看见",
+        "id": "1842976751380496384",
+        "is_identity_verified": false,
+        "location": "luogo di nascita ",
+        "most_recent_tweet_id": "2006798759561461912",
+        "name": "Elyse en Saint Anne",
+        "pinned_tweet_id": "1907513601432105145",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1842976751380496384/1776809156",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1842977041274040320/SWEN_UWl_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 112,
+          "following_count": 96,
+          "like_count": 1029,
+          "listed_count": 2,
+          "media_count": 100,
+          "tweet_count": 1252
+        },
+        "url": "",
+        "username": "Elyse200010",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
