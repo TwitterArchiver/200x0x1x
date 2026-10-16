@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2106408940674429265",
+    "created_at": "2026-10-03T17:22:13.000Z",
+    "display_text_range": [
+      10,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-03T18:22:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106434660440097059"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2104998556901994496",
+          "start": 0,
+          "username": "Yui17496"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106434660440097059",
+    "in_reply_to_user_id": "2104998556901994496",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106428717698601039",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Yui17496 神你会拯救我吗"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2106408940674429265",
+        "created_at": "2026-10-03T17:22:13.000Z",
+        "display_text_range": [
+          10,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T18:22:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106434660440097059"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2104998556901994496",
+              "start": 0,
+              "username": "Yui17496"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106434660440097059",
+        "in_reply_to_user_id": "2104998556901994496",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106428717698601039",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Yui17496 神你会拯救我吗"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2104998556901994496",
+        "conversation_id": "2106408940674429265",
+        "created_at": "2026-10-03T16:58:36.000Z",
+        "display_text_range": [
+          10,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T17:58:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106428717698601039"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1438420916518539267",
+              "start": 0,
+              "username": "200x0x1x"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106428717698601039",
+        "in_reply_to_user_id": "1438420916518539267",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106408940674429265",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@200x0x1x 神啊救救这婊子吧？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUPL07"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2106434660440097059",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106232635173597184/yO3EkLFZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2617,
+          "following_count": 677,
+          "like_count": 29147,
+          "listed_count": 10,
+          "media_count": 2576,
+          "tweet_count": 28469
+        },
+        "url": "https://t.co/OblpvUPL07",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-29T18:16:54.000Z",
+        "description": "翻译器对话请见谅/翻訳器対話/Sorry about the translator conversation",
+        "id": "2104998556901994496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2106433268359012404",
+        "name": "Yui",
+        "pinned_tweet_id": "2105002165395657051",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2104998556901994496/1790751459",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104999114870333440/s_cHVll-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 35,
+          "following_count": 74,
+          "like_count": 76,
+          "listed_count": 0,
+          "media_count": 14,
+          "tweet_count": 369
+        },
+        "url": "",
+        "username": "Yui17496",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

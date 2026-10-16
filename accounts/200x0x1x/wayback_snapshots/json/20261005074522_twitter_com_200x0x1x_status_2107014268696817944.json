@@ -1,0 +1,277 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2106650024642060374",
+    "created_at": "2026-10-05T07:45:22.000Z",
+    "display_text_range": [
+      13,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-05T08:45:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107014268696817944"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "996556236404346880",
+          "start": 0,
+          "username": "crypto_daha"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107014268696817944",
+    "in_reply_to_user_id": "996556236404346880",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106650024642060374",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@crypto_daha 喜欢这种真实的男孩子"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 5133,
+        "height": 1440,
+        "media_key": "13_2106554751076978688",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2106554751076978688/img/IWItXhY2HlnGf0K_.jpg",
+        "public_metrics": {
+          "view_count": 134775
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2106554751076978688/vid/avc1/720x960/GAsQ-b8rp66kKPNw.mp4"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2106554751076978688/vid/avc1/320x426/1rAi7vqppcvn-Naf.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2106554751076978688/vid/avc1/480x640/vqXQGE-0dAqo0RDk.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2106554751076978688/vid/avc1/1080x1440/_hAILatjURPTtcUr.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2106554751076978688/pl/iXyFZIxjDAgBNZvc.m3u8"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2106650024642060374",
+        "created_at": "2026-10-05T07:45:22.000Z",
+        "display_text_range": [
+          13,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T08:45:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107014268696817944"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "996556236404346880",
+              "start": 0,
+              "username": "crypto_daha"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107014268696817944",
+        "in_reply_to_user_id": "996556236404346880",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106650024642060374",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@crypto_daha 喜欢这种真实的男孩子"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2106554751076978688"
+          ]
+        },
+        "author_id": "996556236404346880",
+        "conversation_id": "2106650024642060374",
+        "created_at": "2026-10-04T07:38:00.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T08:38:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106650024642060374"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/mpmygf3LW5",
+              "end": 44,
+              "expanded_url": "https://x.com/crypto_daha/status/2106650024642060374/video/1",
+              "media_key": "13_2106554751076978688",
+              "start": 21,
+              "url": "https://t.co/mpmygf3LW5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106650024642060374",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2106554751076978688"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 339,
+          "impression_count": 232448,
+          "like_count": 2579,
+          "quote_count": 13,
+          "reply_count": 166,
+          "retweet_count": 168
+        },
+        "reply_settings": "everyone",
+        "text": "这些才是真实的你，其他那些只是零件和外壳 https://t.co/mpmygf3LW5"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUPL07"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2107014268696817944",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106232635173597184/yO3EkLFZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2618,
+          "following_count": 677,
+          "like_count": 29167,
+          "listed_count": 10,
+          "media_count": 2577,
+          "tweet_count": 28490
+        },
+        "url": "https://t.co/OblpvUPL07",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-05-16T01:01:36.000Z",
+        "description": "哈哈哥 | 分享有趣人生、历史趣闻、生活meme、实用干货 | 每天一笑一悟",
+        "id": "996556236404346880",
+        "is_identity_verified": false,
+        "location": "宇宙",
+        "most_recent_tweet_id": "2107013670790459674",
+        "name": "哈哈哥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/996556236404346880/1701871937",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1996826608326660102/Mnc9uuzg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 35629,
+          "following_count": 7626,
+          "like_count": 7812,
+          "listed_count": 210,
+          "media_count": 1912,
+          "tweet_count": 10894
+        },
+        "url": "",
+        "username": "crypto_daha",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
