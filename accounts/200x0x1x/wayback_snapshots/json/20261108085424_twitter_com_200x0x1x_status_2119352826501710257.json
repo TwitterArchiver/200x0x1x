@@ -1,0 +1,123 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2119352826501710257",
+    "created_at": "2026-11-08T08:54:24.000Z",
+    "display_text_range": [
+      0,
+      132
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T09:54:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2119352826501710257"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2119352826501710257",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "利奥塔：“一个线条能够开放为图形，也能够封闭为字母。”绘画的技艺在于“带着线条散步”，它的任务是将图形性因素重新引入封闭的话语的包围圈。它将创造一种新的语-图关系，一种双重的侵越关系；唯独在话语和图形的差异中，真理的呈现才能够得到期备，并获得使其发生的真正可能性。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2119352826501710257",
+        "created_at": "2026-11-08T08:54:24.000Z",
+        "display_text_range": [
+          0,
+          132
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T09:54:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119352826501710257"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2119352826501710257",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "利奥塔：“一个线条能够开放为图形，也能够封闭为字母。”绘画的技艺在于“带着线条散步”，它的任务是将图形性因素重新引入封闭的话语的包围圈。它将创造一种新的语-图关系，一种双重的侵越关系；唯独在话语和图形的差异中，真理的呈现才能够得到期备，并获得使其发生的真正可能性。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUPL07"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2119352826501710257",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119125486718816256/uJ9e1GgE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2913,
+          "following_count": 688,
+          "like_count": 29757,
+          "listed_count": 11,
+          "media_count": 2597,
+          "tweet_count": 29005
+        },
+        "url": "https://t.co/OblpvUPL07",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

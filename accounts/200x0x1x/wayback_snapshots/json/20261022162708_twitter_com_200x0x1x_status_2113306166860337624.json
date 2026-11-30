@@ -1,0 +1,247 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2113220049460945328",
+    "created_at": "2026-10-22T16:27:08.000Z",
+    "display_text_range": [
+      16,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T17:27:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113306166860337624"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "93482172",
+          "start": 0,
+          "username": "honolulumidget"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113306166860337624",
+    "in_reply_to_user_id": "93482172",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113302979969159512",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@honolulumidget 真正的爱国主义者啊"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2113220049460945328",
+        "created_at": "2026-10-22T16:27:08.000Z",
+        "display_text_range": [
+          16,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T17:27:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113306166860337624"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "93482172",
+              "start": 0,
+              "username": "honolulumidget"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113306166860337624",
+        "in_reply_to_user_id": "93482172",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113302979969159512",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@honolulumidget 真正的爱国主义者啊"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "93482172",
+        "conversation_id": "2113220049460945328",
+        "created_at": "2026-10-22T16:14:28.000Z",
+        "display_text_range": [
+          10,
+          138
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T17:14:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113302979969159512"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1438420916518539267",
+              "start": 0,
+              "username": "200x0x1x"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113302979969159512",
+        "in_reply_to_user_id": "1438420916518539267",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 34,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113220049460945328",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@200x0x1x Quão patriota! Parabéns, amigo chinês. Você inspira nós brasileiros a nos masturbarmos para resolvermos nossos problemas também!"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUPL07"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2113306166860337624",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112141919413547008/3tEx3YUL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2738,
+          "following_count": 680,
+          "like_count": 29368,
+          "listed_count": 10,
+          "media_count": 2585,
+          "tweet_count": 28735
+        },
+        "url": "https://t.co/OblpvUPL07",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2009-11-29T21:25:39.000Z",
+        "description": "🍉🧰🏖️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/hollywoodpanda",
+                "end": 23,
+                "expanded_url": "https://github.com/hollywoodpanda",
+                "start": 0,
+                "url": "https://t.co/SjmdoPxR7b"
+              }
+            ]
+          }
+        },
+        "id": "93482172",
+        "is_identity_verified": false,
+        "location": "São José do Rio Preto, Brazil",
+        "most_recent_tweet_id": "2113302979969159512",
+        "name": "Lil' Gerry",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/93482172/1764243573",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101666646284742656/0jnTXFZo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 60,
+          "following_count": 844,
+          "like_count": 13771,
+          "listed_count": 0,
+          "media_count": 292,
+          "tweet_count": 2977
+        },
+        "url": "https://t.co/SjmdoPxR7b",
+        "username": "honolulumidget",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,235 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2126710763071193556",
+    "created_at": "2026-11-29T10:52:28.000Z",
+    "display_text_range": [
+      17,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T11:52:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126992686226055173"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1611427229195505684",
+          "start": 0,
+          "username": "5xrw011zb26GBa1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126992686226055173",
+    "in_reply_to_user_id": "1611427229195505684",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126992240706810205",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@5xrw011zb26GBa1 应该的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2126710763071193556",
+        "created_at": "2026-11-29T10:52:28.000Z",
+        "display_text_range": [
+          17,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T11:52:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126992686226055173"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1611427229195505684",
+              "start": 0,
+              "username": "5xrw011zb26GBa1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126992686226055173",
+        "in_reply_to_user_id": "1611427229195505684",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126992240706810205",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@5xrw011zb26GBa1 应该的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1611427229195505684",
+        "conversation_id": "2126710763071193556",
+        "created_at": "2026-11-29T10:50:42.000Z",
+        "display_text_range": [
+          10,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T11:50:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126992240706810205"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1438420916518539267",
+              "start": 0,
+              "username": "200x0x1x"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126992240706810205",
+        "in_reply_to_user_id": "1438420916518539267",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126710763071193556",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@200x0x1x 现在也很想杀掉一群贱人。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "原来是一个可爱的玉米症BPD女孩啊，就像纱世里一样努力活着呢。好棒好棒",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUQiPF"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2126992686226055173",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126211609320456192/V6eMxmvF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3083,
+          "following_count": 722,
+          "like_count": 30380,
+          "listed_count": 13,
+          "media_count": 2610,
+          "tweet_count": 29436
+        },
+        "url": "https://t.co/OblpvUQiPF",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-01-06T18:24:09.000Z",
+        "description": "我愿奉上所有的真心， 只为得到最真挚的缪斯。",
+        "id": "1611427229195505684",
+        "is_identity_verified": false,
+        "location": "幸福的月光下   🚪288/520/1314",
+        "most_recent_tweet_id": "2126992251779723503",
+        "name": "白疥世旯",
+        "pinned_tweet_id": "2107829616555573399",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1611427229195505684/1742562900",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1903072855190896640/Lafuz7at_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9776,
+          "following_count": 54,
+          "like_count": 17016,
+          "listed_count": 26,
+          "media_count": 98,
+          "tweet_count": 19504
+        },
+        "url": "",
+        "username": "5xrw011zb26GBa1",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

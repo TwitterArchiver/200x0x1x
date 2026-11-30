@@ -1,0 +1,173 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2124055850092531712"
+      ]
+    },
+    "author_id": "1438420916518539267",
+    "conversation_id": "2124055855087964377",
+    "created_at": "2026-11-21T08:22:33.000Z",
+    "display_text_range": [
+      0,
+      8
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T09:22:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124055855087964377"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/T6DsE5QUWe",
+          "end": 32,
+          "expanded_url": "https://x.com/200x0x1x/status/2124055855087964377/photo/1",
+          "media_key": "3_2124055850092531712",
+          "start": 9,
+          "url": "https://t.co/T6DsE5QUWe"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124055855087964377",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2124055850092531712"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "屌丝们，羡慕吗？ https://t.co/T6DsE5QUWe"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 292,
+        "media_key": "3_2124055850092531712",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXopirvbEAA-E8b.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124055850092531712"
+          ]
+        },
+        "author_id": "1438420916518539267",
+        "conversation_id": "2124055855087964377",
+        "created_at": "2026-11-21T08:22:33.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T09:22:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124055855087964377"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/T6DsE5QUWe",
+              "end": 32,
+              "expanded_url": "https://x.com/200x0x1x/status/2124055855087964377/photo/1",
+              "media_key": "3_2124055850092531712",
+              "start": 9,
+              "url": "https://t.co/T6DsE5QUWe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124055855087964377",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124055850092531712"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "屌丝们，羡慕吗？ https://t.co/T6DsE5QUWe"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUPL07"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2124055855087964377",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123044107547561985/m924ktU3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3053,
+          "following_count": 710,
+          "like_count": 30082,
+          "listed_count": 12,
+          "media_count": 2603,
+          "tweet_count": 29219
+        },
+        "url": "https://t.co/OblpvUPL07",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

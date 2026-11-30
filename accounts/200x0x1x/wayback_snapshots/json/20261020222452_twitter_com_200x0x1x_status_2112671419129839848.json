@@ -1,0 +1,217 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2111880652434079886",
+    "created_at": "2026-10-20T22:24:52.000Z",
+    "display_text_range": [
+      12,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T23:24:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112671419129839848"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2092513625357660160",
+          "start": 0,
+          "username": "Defellx9qj"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112671419129839848",
+    "in_reply_to_user_id": "2092513625357660160",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111880652434079886",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Defellx9qj 会说出这种话的人，和你谈上恋爱也是福报吧。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2111880652434079886",
+        "created_at": "2026-10-20T22:24:52.000Z",
+        "display_text_range": [
+          12,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T23:24:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112671419129839848"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2092513625357660160",
+              "start": 0,
+              "username": "Defellx9qj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112671419129839848",
+        "in_reply_to_user_id": "2092513625357660160",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111880652434079886",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Defellx9qj 会说出这种话的人，和你谈上恋爱也是福报吧。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2092513625357660160",
+        "conversation_id": "2111880652434079886",
+        "created_at": "2026-10-18T18:02:39.000Z",
+        "display_text_range": [
+          0,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T19:02:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111880652434079886"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2111880652434079886",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 31,
+          "impression_count": 226448,
+          "like_count": 1536,
+          "quote_count": 57,
+          "reply_count": 241,
+          "retweet_count": 54
+        },
+        "reply_settings": "everyone",
+        "text": "我令令令申申申申申不要跟原生家庭不好的谈恋爱"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUPL07"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2112671419129839848",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112141919413547008/3tEx3YUL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2699,
+          "following_count": 680,
+          "like_count": 29356,
+          "listed_count": 10,
+          "media_count": 2586,
+          "tweet_count": 28711
+        },
+        "url": "https://t.co/OblpvUPL07",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-26T07:25:48.000Z",
+        "description": "丑的不准私信我谢谢",
+        "id": "2092513625357660160",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112619195565539588",
+        "name": "Defell",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092514525509799936/Zvn3AAzy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 177,
+          "following_count": 7,
+          "like_count": 64,
+          "listed_count": 0,
+          "media_count": 11,
+          "tweet_count": 133
+        },
+        "url": "",
+        "username": "Defellx9qj",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

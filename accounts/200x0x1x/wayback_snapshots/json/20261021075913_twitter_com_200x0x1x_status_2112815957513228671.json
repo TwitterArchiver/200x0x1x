@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2112499242275414294",
+    "created_at": "2026-10-21T07:59:13.000Z",
+    "display_text_range": [
+      16,
+      144
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-21T08:59:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112815957513228671"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2059249764730834944",
+          "start": 0,
+          "username": "SeptimusWaoxti"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112815957513228671",
+    "in_reply_to_user_id": "2059249764730834944",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112814994232680713",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@SeptimusWaoxti 我就是想要这样，每一种评价体系都要被我批判一顿呢，至于其他人怎么看怎么想那并不重要，我又不需要群氓理解我。你想想看啊，如果你是一个很有智慧的不受评价体系奴役的人，你会被我批判到吗，不会吧？有智慧的人就不会被我触动，没有智慧的人就会恼羞成怒，议论纷纷，多好啊"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2112499242275414294",
+        "created_at": "2026-10-21T07:59:13.000Z",
+        "display_text_range": [
+          16,
+          144
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T08:59:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112815957513228671"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2059249764730834944",
+              "start": 0,
+              "username": "SeptimusWaoxti"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112815957513228671",
+        "in_reply_to_user_id": "2059249764730834944",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112814994232680713",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@SeptimusWaoxti 我就是想要这样，每一种评价体系都要被我批判一顿呢，至于其他人怎么看怎么想那并不重要，我又不需要群氓理解我。你想想看啊，如果你是一个很有智慧的不受评价体系奴役的人，你会被我批判到吗，不会吧？有智慧的人就不会被我触动，没有智慧的人就会恼羞成怒，议论纷纷，多好啊"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2059249764730834944",
+        "conversation_id": "2112499242275414294",
+        "created_at": "2026-10-21T07:55:23.000Z",
+        "display_text_range": [
+          10,
+          150
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T08:55:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112814994232680713"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1438420916518539267",
+              "start": 0,
+              "username": "200x0x1x"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112814994232680713",
+        "in_reply_to_user_id": "1438420916518539267",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112811708930748901",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@200x0x1x 多视角可以更全面了解事物并使自己不只用单一思维标准看待事物，这是很好。但许多批评的指向性偏向性过于严重以至于更偏向对垢秽的指摘。有时评价者虽意不在于把批评当作对事物的全面评价，但所做苛责本身对于其他观者来讲就是对某一事物的全部评价。然而这种评价势必是对单一印象的苛责而无法代表全部"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUPL07"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2112815957513228671",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112141919413547008/3tEx3YUL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2702,
+          "following_count": 680,
+          "like_count": 29361,
+          "listed_count": 10,
+          "media_count": 2586,
+          "tweet_count": 28720
+        },
+        "url": "https://t.co/OblpvUPL07",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-26T12:29:57.000Z",
+        "description": "每个人都被困在一个小笼子里，而即使有的人突破了一个笼子，ta所将面对的无非是面对另一个笼子而已。只不过有的人的笼子恰当，有的人笼子丑陋不堪。所以，笼子中的人啊，因为，笼子的不同而隔着笼子互骂吧。",
+        "id": "2059249764730834944",
+        "is_identity_verified": false,
+        "location": "中国",
+        "most_recent_tweet_id": "2112815704223441009",
+        "name": "虚幻也是一种真实",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2059249764730834944/1779981662",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2062339830030209024/HkE8vsWq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 71,
+          "following_count": 119,
+          "like_count": 6662,
+          "listed_count": 3,
+          "media_count": 58,
+          "tweet_count": 4676
+        },
+        "url": "",
+        "username": "SeptimusWaoxti",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

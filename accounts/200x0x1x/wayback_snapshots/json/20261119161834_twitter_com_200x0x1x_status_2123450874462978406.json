@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2123446673754222693",
+    "created_at": "2026-11-19T16:18:34.000Z",
+    "display_text_range": [
+      14,
+      40
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T17:18:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123450874462978406"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1954189739441160192",
+          "start": 0,
+          "username": "Maomaozi5753"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123450874462978406",
+    "in_reply_to_user_id": "1954189739441160192",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123450001842205133",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Maomaozi5753 有没有可能不是不重要，而是谈崩了，搞砸了，伤害太多了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2123446673754222693",
+        "created_at": "2026-11-19T16:18:34.000Z",
+        "display_text_range": [
+          14,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T17:18:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123450874462978406"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1954189739441160192",
+              "start": 0,
+              "username": "Maomaozi5753"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123450874462978406",
+        "in_reply_to_user_id": "1954189739441160192",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123450001842205133",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Maomaozi5753 有没有可能不是不重要，而是谈崩了，搞砸了，伤害太多了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1954189739441160192",
+        "conversation_id": "2123446673754222693",
+        "created_at": "2026-11-19T16:15:06.000Z",
+        "display_text_range": [
+          10,
+          62
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T17:15:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123450001842205133"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1438420916518539267",
+              "start": 0,
+              "username": "200x0x1x"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123450001842205133",
+        "in_reply_to_user_id": "1438420916518539267",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123446673754222693",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@200x0x1x 能结束的关系那就说明还不够重要。我们一直是独处荒原孤狼，享受孤傲的自己，然后找到下一只同类接着结伴同行。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUPL07"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2123450874462978406",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123044107547561985/m924ktU3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2999,
+          "following_count": 707,
+          "like_count": 30106,
+          "listed_count": 12,
+          "media_count": 2602,
+          "tweet_count": 29204
+        },
+        "url": "https://t.co/OblpvUPL07",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-09T14:35:27.000Z",
+        "description": "08年11月生，一个愿意以生理男性被社会认同的心理男性。q：180876768\n不忍见人郁郁而终，支付力所能及地陪伴和回应，买孤独欲绝之人在我的见证下额外硬撑过活几天的时间。\n或者你单纯闲的没事想友善聊两句也可以加我",
+        "id": "1954189739441160192",
+        "is_identity_verified": false,
+        "location": "海南，中国",
+        "most_recent_tweet_id": "2123450873401815323",
+        "name": "毛毛子",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1954189739441160192/1794737747",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121909847679545344/x2YxuyJ1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1,
+          "following_count": 2,
+          "like_count": 37,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 18
+        },
+        "url": "",
+        "username": "Maomaozi5753",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

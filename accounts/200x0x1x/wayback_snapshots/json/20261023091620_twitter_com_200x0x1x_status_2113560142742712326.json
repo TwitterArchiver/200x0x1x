@@ -1,0 +1,225 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2113560133951520768"
+      ]
+    },
+    "author_id": "1438420916518539267",
+    "conversation_id": "2113560142742712326",
+    "created_at": "2026-10-23T09:16:20.000Z",
+    "display_text_range": [
+      0,
+      136
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T10:16:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2113560142742712326"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 136,
+          "start": 128,
+          "tag": "终究还是错付了"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/972dxBa0JE",
+          "end": 160,
+          "expanded_url": "https://x.com/200x0x1x/status/2113560142742712326/photo/1",
+          "media_key": "3_2113560133951520768",
+          "start": 137,
+          "url": "https://t.co/972dxBa0JE"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113560142742712326",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2113560133951520768"
+      }
+    ],
+    "note_tweet": {
+      "entities": {
+        "hashtags": [
+          {
+            "end": 136,
+            "start": 128,
+            "tag": "终究还是错付了"
+          },
+          {
+            "end": 148,
+            "start": 137,
+            "tag": "有时候爱恨就在一瞬间"
+          },
+          {
+            "end": 156,
+            "start": 149,
+            "tag": "情绪逐渐失控"
+          }
+        ]
+      },
+      "text": "终究是感情淡了吗？宝宝，妈妈一个人含辛茹苦地把你养大，默默撑起这个家。今天你骂妈妈的时候，妈妈心都碎了。我一个人为这个家付出这么多，你从来都不感恩啊。你要是觉得妈妈烦，你可以去外面看看，看看社会上的猫谁会对你好？外面的猫都不能相信，会你好的只有你的家里人。#终究还是错付了 #有时候爱恨就在一瞬间 #情绪逐渐失控"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "终究是感情淡了吗？宝宝，妈妈一个人含辛茹苦地把你养大，默默撑起这个家。今天你骂妈妈的时候，妈妈心都碎了。我一个人为这个家付出这么多，你从来都不感恩啊。你要是觉得妈妈烦，你可以去外面看看，看看社会上的猫谁会对你好？外面的猫都不能相信，会你好的只有你的家里人。#终究还是错付了 https://t.co/972dxBa0JE"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1214,
+        "media_key": "3_2113560133951520768",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVTfvmObgAA2xMt.jpg",
+        "width": 1440
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113560133951520768"
+          ]
+        },
+        "author_id": "1438420916518539267",
+        "conversation_id": "2113560142742712326",
+        "created_at": "2026-10-23T09:16:20.000Z",
+        "display_text_range": [
+          0,
+          136
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T10:16:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113560142742712326"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 136,
+              "start": 128,
+              "tag": "终究还是错付了"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/972dxBa0JE",
+              "end": 160,
+              "expanded_url": "https://x.com/200x0x1x/status/2113560142742712326/photo/1",
+              "media_key": "3_2113560133951520768",
+              "start": 137,
+              "url": "https://t.co/972dxBa0JE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113560142742712326",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2113560133951520768"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "hashtags": [
+              {
+                "end": 136,
+                "start": 128,
+                "tag": "终究还是错付了"
+              },
+              {
+                "end": 148,
+                "start": 137,
+                "tag": "有时候爱恨就在一瞬间"
+              },
+              {
+                "end": 156,
+                "start": 149,
+                "tag": "情绪逐渐失控"
+              }
+            ]
+          },
+          "text": "终究是感情淡了吗？宝宝，妈妈一个人含辛茹苦地把你养大，默默撑起这个家。今天你骂妈妈的时候，妈妈心都碎了。我一个人为这个家付出这么多，你从来都不感恩啊。你要是觉得妈妈烦，你可以去外面看看，看看社会上的猫谁会对你好？外面的猫都不能相信，会你好的只有你的家里人。#终究还是错付了 #有时候爱恨就在一瞬间 #情绪逐渐失控"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "终究是感情淡了吗？宝宝，妈妈一个人含辛茹苦地把你养大，默默撑起这个家。今天你骂妈妈的时候，妈妈心都碎了。我一个人为这个家付出这么多，你从来都不感恩啊。你要是觉得妈妈烦，你可以去外面看看，看看社会上的猫谁会对你好？外面的猫都不能相信，会你好的只有你的家里人。#终究还是错付了 https://t.co/972dxBa0JE"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUPL07"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2113560142742712326",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112141919413547008/3tEx3YUL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2777,
+          "following_count": 680,
+          "like_count": 29402,
+          "listed_count": 10,
+          "media_count": 2587,
+          "tweet_count": 28752
+        },
+        "url": "https://t.co/OblpvUPL07",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2113626765700759552"
+      ]
+    },
+    "author_id": "1438420916518539267",
+    "conversation_id": "2113626773791670330",
+    "created_at": "2026-10-23T13:41:06.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T14:41:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2113626773791670330"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/SlIOetTkbd",
+          "end": 164,
+          "expanded_url": "https://x.com/200x0x1x/status/2113626773791670330/photo/1",
+          "media_key": "3_2113626765700759552",
+          "start": 141,
+          "url": "https://t.co/SlIOetTkbd"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113626773791670330",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2113626765700759552"
+      }
+    ],
+    "note_tweet": {
+      "entities": {},
+      "text": "这让我再一次置身于喀泰戎山的场景。一条脊髓状的岩石坡道通向山底，更远处是七座城门的底比斯城。这是唯一的通路，四下里全是些带刺的深色灌木。狮身人面的斯芬克斯就盘着双腿，用双手托着它的狮子下巴，坐在一块被磨得平整的裸石灰岩上，显露出一丝娇媚的神态。一位饶有兴致的心理学家。当我拖着一具疲倦而迟缓的身体，推门走进那个纯白色小房间的时候，心理学家正坐在办公桌前，仿佛他已经等候多时。据说在美国看病的情形大都是这样，那些精通心理学技术的人性博士们总是已经“等候多时”了，但我们却必须在他们门前坐上一个钟头，才被获准进入那个白色房间。春光明媚而病态，一些红雀聚集在窗边的悬挂式喂食器附近。它们死命地鸣叫着，并按照某种忐忑不安的多边形节奏，持之以恒地撞击这间房子的玻璃窗。在那一片绿一片白的大山深处，斯芬克斯向我说出缪斯传授给它的著名谜语：“什么动物早上用四条腿走路，中午用两条腿走路，晚上用三条腿走路？”在它炯炯有神的狮子眼睛里，俄狄浦斯看到一种隐隐的、不详的闪烁。我们可怜的俄狄浦斯答道：”人？“狮子听完哈哈大笑起来，用利爪撕碎了俄狄浦斯，把他吞进了肚子里。在那一天，心理学家眨巴着他的蓝色芝加哥眼睛，向我抛出了相同的问题。那时黄昏已经逼近，在那张半弧形的橡木办公桌下面，我看到他的三条腿正焦躁不安地晃动着。"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "这让我再一次置身于喀泰戎山的场景。一条脊髓状的岩石坡道通向山底，更远处是七座城门的底比斯城。这是唯一的通路，四下里全是些带刺的深色灌木。狮身人面的斯芬克斯就盘着双腿，用双手托着它的狮子下巴，坐在一块被磨得平整的裸石灰岩上，显露出一丝娇媚的神态。一位饶有兴致的心理学家。当我拖着一具 https://t.co/SlIOetTkbd"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 628,
+        "media_key": "3_2113626765700759552",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVUcWE1aAAAW8Rj.jpg",
+        "width": 847
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113626765700759552"
+          ]
+        },
+        "author_id": "1438420916518539267",
+        "conversation_id": "2113626773791670330",
+        "created_at": "2026-10-23T13:41:06.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T14:41:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113626773791670330"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/SlIOetTkbd",
+              "end": 164,
+              "expanded_url": "https://x.com/200x0x1x/status/2113626773791670330/photo/1",
+              "media_key": "3_2113626765700759552",
+              "start": 141,
+              "url": "https://t.co/SlIOetTkbd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113626773791670330",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2113626765700759552"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "这让我再一次置身于喀泰戎山的场景。一条脊髓状的岩石坡道通向山底，更远处是七座城门的底比斯城。这是唯一的通路，四下里全是些带刺的深色灌木。狮身人面的斯芬克斯就盘着双腿，用双手托着它的狮子下巴，坐在一块被磨得平整的裸石灰岩上，显露出一丝娇媚的神态。一位饶有兴致的心理学家。当我拖着一具疲倦而迟缓的身体，推门走进那个纯白色小房间的时候，心理学家正坐在办公桌前，仿佛他已经等候多时。据说在美国看病的情形大都是这样，那些精通心理学技术的人性博士们总是已经“等候多时”了，但我们却必须在他们门前坐上一个钟头，才被获准进入那个白色房间。春光明媚而病态，一些红雀聚集在窗边的悬挂式喂食器附近。它们死命地鸣叫着，并按照某种忐忑不安的多边形节奏，持之以恒地撞击这间房子的玻璃窗。在那一片绿一片白的大山深处，斯芬克斯向我说出缪斯传授给它的著名谜语：“什么动物早上用四条腿走路，中午用两条腿走路，晚上用三条腿走路？”在它炯炯有神的狮子眼睛里，俄狄浦斯看到一种隐隐的、不详的闪烁。我们可怜的俄狄浦斯答道：”人？“狮子听完哈哈大笑起来，用利爪撕碎了俄狄浦斯，把他吞进了肚子里。在那一天，心理学家眨巴着他的蓝色芝加哥眼睛，向我抛出了相同的问题。那时黄昏已经逼近，在那张半弧形的橡木办公桌下面，我看到他的三条腿正焦躁不安地晃动着。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "这让我再一次置身于喀泰戎山的场景。一条脊髓状的岩石坡道通向山底，更远处是七座城门的底比斯城。这是唯一的通路，四下里全是些带刺的深色灌木。狮身人面的斯芬克斯就盘着双腿，用双手托着它的狮子下巴，坐在一块被磨得平整的裸石灰岩上，显露出一丝娇媚的神态。一位饶有兴致的心理学家。当我拖着一具 https://t.co/SlIOetTkbd"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUPL07"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2113626773791670330",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112141919413547008/3tEx3YUL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2782,
+          "following_count": 681,
+          "like_count": 29420,
+          "listed_count": 10,
+          "media_count": 2590,
+          "tweet_count": 28764
+        },
+        "url": "https://t.co/OblpvUPL07",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

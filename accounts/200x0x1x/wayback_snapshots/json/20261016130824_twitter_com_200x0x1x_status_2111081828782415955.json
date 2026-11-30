@@ -1,0 +1,226 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2110806303794962471",
+    "created_at": "2026-10-16T13:08:24.000Z",
+    "display_text_range": [
+      17,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T14:08:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111081828782415955"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1744460678432169984",
+          "start": 0,
+          "username": "sabrinarampeira"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111081828782415955",
+    "in_reply_to_user_id": "1744460678432169984",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110806308249018735",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@sabrinarampeira 哈哈哈你是个白痴"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2110806303794962471",
+        "created_at": "2026-10-16T13:08:24.000Z",
+        "display_text_range": [
+          17,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T14:08:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111081828782415955"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1744460678432169984",
+              "start": 0,
+              "username": "sabrinarampeira"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111081828782415955",
+        "in_reply_to_user_id": "1744460678432169984",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110806308249018735",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@sabrinarampeira 哈哈哈你是个白痴"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1744460678432169984",
+        "conversation_id": "2110806303794962471",
+        "created_at": "2026-10-15T18:53:35.000Z",
+        "display_text_range": [
+          0,
+          252
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T19:53:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110806308249018735"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2110806308249018735",
+        "in_reply_to_user_id": "1744460678432169984",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 21,
+          "impression_count": 250663,
+          "like_count": 2326,
+          "quote_count": 14,
+          "reply_count": 13,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110806303794962471",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "disse que ia ser carne de hambúrguer com arroz. eu só sorri e pedi pros meus amigos me ligarem dizendo alguma coisa trágica pra eu ir embora dali sem ser rude. \n\neles me ligaram e eu fui embora correndo, nunca mais respondi ele de tanta raiva kkkkkkkkk"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUPL07"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2111081828782415955",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110991119513538560/Oc_2atgw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2683,
+          "following_count": 681,
+          "like_count": 29264,
+          "listed_count": 10,
+          "media_count": 2581,
+          "tweet_count": 28571
+        },
+        "url": "https://t.co/OblpvUPL07",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-01-08T20:46:58.000Z",
+        "description": "",
+        "id": "1744460678432169984",
+        "is_identity_verified": false,
+        "location": "♡ ༘˚⋆𐙚｡⋆𖦹.✧˚ ꕤ",
+        "most_recent_tweet_id": "2111073335480066318",
+        "name": "doutora isa carpenter DA SILVA ⭐️",
+        "pinned_tweet_id": "2108918162959774126",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1744460678432169984/1790020040",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108769111140339712/5RNNmxr9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 605,
+          "following_count": 600,
+          "like_count": 120254,
+          "listed_count": 3,
+          "media_count": 2511,
+          "tweet_count": 37853
+        },
+        "url": "",
+        "username": "sabrinarampeira",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

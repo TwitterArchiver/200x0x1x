@@ -1,0 +1,229 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2122242281940131843",
+    "created_at": "2026-11-16T08:16:04.000Z",
+    "display_text_range": [
+      0,
+      80
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T09:16:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122242281940131843"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "95465279",
+          "start": 3,
+          "username": "marijamia"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122242281940131843",
+    "lang": "pt",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 4118
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122024565333225556",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @marijamia: é horrível você ir se deitar e não ter o básico (um homem pelado)"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2122242281940131843",
+        "created_at": "2026-11-16T08:16:04.000Z",
+        "display_text_range": [
+          0,
+          80
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T09:16:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122242281940131843"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "95465279",
+              "start": 3,
+              "username": "marijamia"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122242281940131843",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 4118
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122024565333225556",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @marijamia: é horrível você ir se deitar e não ter o básico (um homem pelado)"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "95465279",
+        "conversation_id": "2122024565333225556",
+        "created_at": "2026-11-15T17:50:56.000Z",
+        "display_text_range": [
+          0,
+          65
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T18:50:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122024565333225556"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2122024565333225556",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 692,
+          "impression_count": 218498,
+          "like_count": 25669,
+          "quote_count": 168,
+          "reply_count": 30,
+          "retweet_count": 4118
+        },
+        "reply_settings": "everyone",
+        "text": "é horrível você ir se deitar e não ter o básico (um homem pelado)"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUPL07"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2122242281940131843",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119643993877499904/ZqH0AqY__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2986,
+          "following_count": 708,
+          "like_count": 29974,
+          "listed_count": 12,
+          "media_count": 2600,
+          "tweet_count": 29152
+        },
+        "url": "https://t.co/OblpvUPL07",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2009-12-08T17:40:51.000Z",
+        "description": "mimada e tchonga",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+ckPxMeXpeStmM…",
+                "end": 23,
+                "expanded_url": "https://t.me/+ckPxMeXpeStmMjUx",
+                "start": 0,
+                "url": "https://t.co/KmQKHWAEnM"
+              }
+            ]
+          }
+        },
+        "id": "95465279",
+        "is_identity_verified": false,
+        "location": "2 KM de você",
+        "most_recent_tweet_id": "2122095782610477289",
+        "name": "Miamari",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/95465279/1763745940",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1991920957045243904/XHYdi8sW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11463,
+          "following_count": 6,
+          "like_count": 569,
+          "listed_count": 6,
+          "media_count": 29,
+          "tweet_count": 415
+        },
+        "url": "https://t.co/KmQKHWAEnM",
+        "username": "marijamia",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

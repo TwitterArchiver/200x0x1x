@@ -1,0 +1,125 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2126899330418413961",
+    "created_at": "2026-11-29T04:41:30.000Z",
+    "display_text_range": [
+      0,
+      141
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T05:41:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2126899330418413961"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2126899330418413961",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {},
+      "text": "我比较偏向海德格尔关于诗-神关系的讨论，即诗歌艺术作为神圣道说的“贮存”而存在，神圣者通过诗歌来道说自身。但是我发现很多人思考神圣问题的时候总是返回到中世纪艺术、古希腊艺术，认为古代艺术更切近本源；但我觉得现代艺术有其自身的言说神秘的方式，就比如说保罗克利的作品，另一个既恰当也不恰当的例子是Johann Knüpfer，他们的总体特征是童稚化、反传统主义、嬉戏，等。所以我觉得对神圣的思并不意味着“返回古代”。神性在现代世界也有安置自身的方式，又或者说，它也会以某种现代主义的方式使自身被安置在历史中..."
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "我比较偏向海德格尔关于诗-神关系的讨论，即诗歌艺术作为神圣道说的“贮存”而存在，神圣者通过诗歌来道说自身。但是我发现很多人思考神圣问题的时候总是返回到中世纪艺术、古希腊艺术，认为古代艺术更切近本源；但我觉得现代艺术有其自身的言说神秘的方式，就比如说保罗克利的作品，另一个既恰当也不恰"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2126899330418413961",
+        "created_at": "2026-11-29T04:41:30.000Z",
+        "display_text_range": [
+          0,
+          141
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T05:41:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126899330418413961"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2126899330418413961",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "我比较偏向海德格尔关于诗-神关系的讨论，即诗歌艺术作为神圣道说的“贮存”而存在，神圣者通过诗歌来道说自身。但是我发现很多人思考神圣问题的时候总是返回到中世纪艺术、古希腊艺术，认为古代艺术更切近本源；但我觉得现代艺术有其自身的言说神秘的方式，就比如说保罗克利的作品，另一个既恰当也不恰当的例子是Johann Knüpfer，他们的总体特征是童稚化、反传统主义、嬉戏，等。所以我觉得对神圣的思并不意味着“返回古代”。神性在现代世界也有安置自身的方式，又或者说，它也会以某种现代主义的方式使自身被安置在历史中..."
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我比较偏向海德格尔关于诗-神关系的讨论，即诗歌艺术作为神圣道说的“贮存”而存在，神圣者通过诗歌来道说自身。但是我发现很多人思考神圣问题的时候总是返回到中世纪艺术、古希腊艺术，认为古代艺术更切近本源；但我觉得现代艺术有其自身的言说神秘的方式，就比如说保罗克利的作品，另一个既恰当也不恰"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "原来是一个可爱的玉米症BPD女孩啊，就像纱世里一样努力活着呢。好棒好棒",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUQiPF"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2126899330418413961",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126211609320456192/V6eMxmvF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3081,
+          "following_count": 720,
+          "like_count": 30372,
+          "listed_count": 13,
+          "media_count": 2610,
+          "tweet_count": 29426
+        },
+        "url": "https://t.co/OblpvUQiPF",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

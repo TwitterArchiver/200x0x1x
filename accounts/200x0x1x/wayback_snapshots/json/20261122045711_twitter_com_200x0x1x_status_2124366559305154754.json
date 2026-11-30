@@ -1,0 +1,380 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2124366537830412288"
+      ]
+    },
+    "author_id": "1438420916518539267",
+    "conversation_id": "2124366559305154754",
+    "created_at": "2026-11-22T04:57:11.000Z",
+    "display_text_range": [
+      0,
+      53
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T05:57:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124366559305154754"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/1VOXjWXKj1",
+          "end": 77,
+          "expanded_url": "https://x.com/200x0x1x/status/2124366559305154754/video/1",
+          "media_key": "13_2124366537830412288",
+          "start": 54,
+          "url": "https://t.co/1VOXjWXKj1"
+        },
+        {
+          "display_url": "x.com/mayanderex/sta…",
+          "end": 101,
+          "expanded_url": "https://twitter.com/mayanderex/status/2124091708094726574",
+          "start": 78,
+          "url": "https://t.co/G5t9FwSUhd"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124366559305154754",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2124366537830412288"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124091708094726574",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "- 我是哲学系学生\n- 有人和我讨论形而上学问题\n- 我说那只是你的观点，每个人都有不同的观点\n- 我走了 https://t.co/1VOXjWXKj1 https://t.co/G5t9FwSUhd"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 9264,
+        "height": 576,
+        "media_key": "13_2124366537830412288",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2124366537830412288/img/T6BwMMKbli8khEOT.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 432000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124366537830412288/vid/avc1/320x320/wdh_XKsNp6rHEa_K.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124366537830412288/vid/avc1/576x576/P6l6W7q5bK2Ytboz.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2124366537830412288/pl/zQnUdL4n8Vlli63B.m3u8"
+          }
+        ],
+        "width": 576
+      },
+      {
+        "duration_ms": 9196,
+        "height": 576,
+        "media_key": "13_2092036622514581504",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2092036622514581504/img/iz7wFunLVx2ub43t.jpg",
+        "public_metrics": {
+          "view_count": 11253634
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 432000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2092036622514581504/vid/avc1/320x320/7KMVgneLkGdy590S.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2092036622514581504/vid/avc1/576x576/byIuJRQRM9fKCGf2.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2092036622514581504/pl/5_4Q77fq3MkfdGP6.m3u8"
+          }
+        ],
+        "width": 576
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2124366537830412288"
+          ]
+        },
+        "author_id": "1438420916518539267",
+        "conversation_id": "2124366559305154754",
+        "created_at": "2026-11-22T04:57:11.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T05:57:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124366559305154754"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/1VOXjWXKj1",
+              "end": 77,
+              "expanded_url": "https://x.com/200x0x1x/status/2124366559305154754/video/1",
+              "media_key": "13_2124366537830412288",
+              "start": 54,
+              "url": "https://t.co/1VOXjWXKj1"
+            },
+            {
+              "display_url": "x.com/mayanderex/sta…",
+              "end": 101,
+              "expanded_url": "https://twitter.com/mayanderex/status/2124091708094726574",
+              "start": 78,
+              "url": "https://t.co/G5t9FwSUhd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124366559305154754",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2124366537830412288"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124091708094726574",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "- 我是哲学系学生\n- 有人和我讨论形而上学问题\n- 我说那只是你的观点，每个人都有不同的观点\n- 我走了 https://t.co/1VOXjWXKj1 https://t.co/G5t9FwSUhd"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2092036622514581504"
+          ],
+          "media_source_tweet_id": [
+            "2092036635965698275"
+          ]
+        },
+        "author_id": "1705973774376456192",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "1129090662622588930",
+              "name": "Psychology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1129090662622588930",
+              "name": "Psychology"
+            }
+          },
+          {
+            "domain": {
+              "description": "for all fields of study, e.g., futurology, microbiology ",
+              "id": "164",
+              "name": "Fields of study"
+            },
+            "entity": {
+              "id": "1129090662622588930",
+              "name": "Psychology"
+            }
+          }
+        ],
+        "conversation_id": "2124091708094726574",
+        "created_at": "2026-11-21T10:45:01.000Z",
+        "display_text_range": [
+          0,
+          115
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T11:45:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124091708094726574"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/FqbrS7BhXl",
+              "end": 115,
+              "expanded_url": "https://x.com/eat5G/status/2092036635965698275/video/1",
+              "media_key": "13_2092036622514581504",
+              "start": 92,
+              "url": "https://t.co/FqbrS7BhXl"
+            },
+            {
+              "display_url": "x.com/eatsomevoid/st…",
+              "end": 139,
+              "expanded_url": "https://twitter.com/eatsomevoid/status/2123912744197837303",
+              "start": 116,
+              "url": "https://t.co/68x2ZFYLpt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124091708094726574",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "13_2092036622514581504"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 650,
+          "impression_count": 264756,
+          "like_count": 21826,
+          "quote_count": 302,
+          "reply_count": 67,
+          "retweet_count": 1693
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123912744197837303",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "- soy estudiante de economía\n- me preguntan sobre la economía\n- digo que depende \n- me voy\n\nhttps://t.co/FqbrS7BhXl https://t.co/68x2ZFYLpt"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUPL07"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2124366559305154754",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123044107547561985/m924ktU3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3059,
+          "following_count": 712,
+          "like_count": 30124,
+          "listed_count": 12,
+          "media_count": 2604,
+          "tweet_count": 29253
+        },
+        "url": "https://t.co/OblpvUPL07",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-09-24T15:53:45.000Z",
+        "description": "Vampira Transexual || Economista || Misándrica\n21 Virgo INFP 5w6 SX/SO",
+        "id": "1705973774376456192",
+        "is_identity_verified": false,
+        "location": "Nomada Mexicana",
+        "most_recent_tweet_id": "2124334173250871489",
+        "name": "mayanderex 🏳️‍⚧️",
+        "pinned_tweet_id": "2124091708094726574",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1705973774376456192/1769259501",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122154480300912640/ErUowamw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 306,
+          "following_count": 419,
+          "like_count": 255445,
+          "listed_count": 3,
+          "media_count": 595,
+          "tweet_count": 9135
+        },
+        "url": "",
+        "username": "mayanderex",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

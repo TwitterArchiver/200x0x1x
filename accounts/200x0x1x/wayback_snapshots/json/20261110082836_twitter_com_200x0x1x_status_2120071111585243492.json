@@ -1,0 +1,349 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2119788036703793442",
+    "created_at": "2026-11-10T08:28:36.000Z",
+    "display_text_range": [
+      12,
+      56
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T09:28:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120071111585243492"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 56,
+          "start": 51,
+          "tag": "培养女心"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2053769520968527872",
+          "start": 0,
+          "username": "Tomatoubto"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120071111585243492",
+    "in_reply_to_user_id": "2053769520968527872",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119788036703793442",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Tomatoubto 集美我教你，你现在写小作文用最恶毒的语言给这傻逼痛骂一顿，然后把他挂上小红书。#培养女心"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1687,
+        "media_key": "3_2119788025110745088",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWr_-kvaUAA7xJA.jpg",
+        "width": 1290
+      },
+      {
+        "height": 1971,
+        "media_key": "3_2119788025031094272",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWr_-kca8AAcnpp.jpg",
+        "width": 1290
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2119788025106632704",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWr_-kubkAAGNo4.jpg",
+        "width": 1198
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2119788025085652992",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWr_-kpbcAAvi7-.jpg",
+        "width": 1193
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2119788036703793442",
+        "created_at": "2026-11-10T08:28:36.000Z",
+        "display_text_range": [
+          12,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T09:28:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120071111585243492"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 56,
+              "start": 51,
+              "tag": "培养女心"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2053769520968527872",
+              "start": 0,
+              "username": "Tomatoubto"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120071111585243492",
+        "in_reply_to_user_id": "2053769520968527872",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119788036703793442",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Tomatoubto 集美我教你，你现在写小作文用最恶毒的语言给这傻逼痛骂一顿，然后把他挂上小红书。#培养女心"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119788025110745088",
+            "3_2119788025031094272",
+            "3_2119788025106632704",
+            "3_2119788025085652992"
+          ]
+        },
+        "author_id": "2053769520968527872",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2119788036703793442",
+        "created_at": "2026-11-09T13:43:46.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T14:43:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119788036703793442"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/iAw2NJNX8f",
+              "end": 41,
+              "expanded_url": "https://x.com/Tomatoubto/status/2119788036703793442/photo/1",
+              "media_key": "3_2119788025110745088",
+              "start": 18,
+              "url": "https://t.co/iAw2NJNX8f"
+            },
+            {
+              "display_url": "pic.x.com/iAw2NJNX8f",
+              "end": 41,
+              "expanded_url": "https://x.com/Tomatoubto/status/2119788036703793442/photo/1",
+              "media_key": "3_2119788025031094272",
+              "start": 18,
+              "url": "https://t.co/iAw2NJNX8f"
+            },
+            {
+              "display_url": "pic.x.com/iAw2NJNX8f",
+              "end": 41,
+              "expanded_url": "https://x.com/Tomatoubto/status/2119788036703793442/photo/1",
+              "media_key": "3_2119788025106632704",
+              "start": 18,
+              "url": "https://t.co/iAw2NJNX8f"
+            },
+            {
+              "display_url": "pic.x.com/iAw2NJNX8f",
+              "end": 41,
+              "expanded_url": "https://x.com/Tomatoubto/status/2119788036703793442/photo/1",
+              "media_key": "3_2119788025085652992",
+              "start": 18,
+              "url": "https://t.co/iAw2NJNX8f"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119788036703793442",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119788025110745088"
+          },
+          {
+            "media_key": "3_2119788025031094272"
+          },
+          {
+            "media_key": "3_2119788025106632704"
+          },
+          {
+            "media_key": "3_2119788025085652992"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7,
+          "impression_count": 6270,
+          "like_count": 30,
+          "quote_count": 1,
+          "reply_count": 14,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "这是真的吗，我是不是是时候放弃了… https://t.co/iAw2NJNX8f"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUPL07"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2120071111585243492",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119643993877499904/ZqH0AqY__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2947,
+          "following_count": 696,
+          "like_count": 29825,
+          "listed_count": 11,
+          "media_count": 2597,
+          "tweet_count": 29069
+        },
+        "url": "https://t.co/OblpvUPL07",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-11T09:30:15.000Z",
+        "description": "香港🇭🇰小男娘一个，臭男娘群https://t.co/gQaIpZ2fNL\n求互fo",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/+3eiJDkM7D3ZkO…",
+                "end": 37,
+                "expanded_url": "https://t.me/+3eiJDkM7D3ZkOWM1",
+                "start": 14,
+                "url": "https://t.co/gQaIpZ2fNL"
+              }
+            ]
+          }
+        },
+        "id": "2053769520968527872",
+        "is_identity_verified": false,
+        "location": "香港🇭🇰",
+        "most_recent_tweet_id": "2119931070456230380",
+        "name": "𝐏𝐨𝐭𝐚𝐭𝐨.ポテトノコ（一里）",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2053769520968527872/1794266367",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119931883257782272/bZJ_s9Nd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 909,
+          "following_count": 890,
+          "like_count": 1417,
+          "listed_count": 6,
+          "media_count": 62,
+          "tweet_count": 204
+        },
+        "url": "",
+        "username": "Tomatoubto",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

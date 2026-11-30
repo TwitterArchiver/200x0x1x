@@ -1,0 +1,370 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2111480645226840241",
+    "created_at": "2026-10-17T15:33:09.000Z",
+    "display_text_range": [
+      0,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T16:33:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2111480645226840241"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/jasonrowstron/…",
+          "end": 41,
+          "expanded_url": "https://twitter.com/jasonrowstron/status/2111260899302330605",
+          "start": 18,
+          "url": "https://t.co/hg0WnYg1Lc"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111480645226840241",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111260899302330605",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "你现在不好好学习将来就变成叔叔这样 https://t.co/hg0WnYg1Lc"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2111260883494088704",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUy0lmzXsAAwC58.jpg",
+        "width": 945
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2111260883515011072",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUy0lm4W8AAgrqU.jpg",
+        "width": 945
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2111260883493998592",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUy0lmzWUAAHcW1.jpg",
+        "width": 945
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2111260883129188352",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUy0llcXwAAthjt.jpg",
+        "width": 945
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2111480645226840241",
+        "created_at": "2026-10-17T15:33:09.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T16:33:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111480645226840241"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/jasonrowstron/…",
+              "end": 41,
+              "expanded_url": "https://twitter.com/jasonrowstron/status/2111260899302330605",
+              "start": 18,
+              "url": "https://t.co/hg0WnYg1Lc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111480645226840241",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111260899302330605",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "你现在不好好学习将来就变成叔叔这样 https://t.co/hg0WnYg1Lc"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111260883494088704",
+            "3_2111260883515011072",
+            "3_2111260883493998592",
+            "3_2111260883129188352"
+          ]
+        },
+        "author_id": "190728694",
+        "conversation_id": "2111260899302330605",
+        "created_at": "2026-10-17T00:59:58.000Z",
+        "display_text_range": [
+          0,
+          145
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T01:59:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111260899302330605"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 97,
+              "start": 94,
+              "tag": "母狗"
+            },
+            {
+              "end": 101,
+              "start": 98,
+              "tag": "发情"
+            },
+            {
+              "end": 105,
+              "start": 102,
+              "tag": "反差"
+            },
+            {
+              "end": 109,
+              "start": 106,
+              "tag": "母猪"
+            },
+            {
+              "end": 113,
+              "start": 110,
+              "tag": "羞辱"
+            },
+            {
+              "end": 117,
+              "start": 114,
+              "tag": "辱骂"
+            },
+            {
+              "end": 122,
+              "start": 118,
+              "tag": "肉便器"
+            },
+            {
+              "end": 126,
+              "start": 123,
+              "tag": "贱货"
+            },
+            {
+              "end": 130,
+              "start": 127,
+              "tag": "调教"
+            },
+            {
+              "end": 135,
+              "start": 131,
+              "tag": "反差婊"
+            },
+            {
+              "end": 139,
+              "start": 136,
+              "tag": "射屏"
+            },
+            {
+              "end": 145,
+              "start": 140,
+              "tag": "男尊女卑"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/wafd7bAh5i",
+              "end": 169,
+              "expanded_url": "https://x.com/jasonrowstron/status/2111260899302330605/photo/1",
+              "media_key": "3_2111260883494088704",
+              "start": 146,
+              "url": "https://t.co/wafd7bAh5i"
+            },
+            {
+              "display_url": "pic.x.com/wafd7bAh5i",
+              "end": 169,
+              "expanded_url": "https://x.com/jasonrowstron/status/2111260899302330605/photo/1",
+              "media_key": "3_2111260883515011072",
+              "start": 146,
+              "url": "https://t.co/wafd7bAh5i"
+            },
+            {
+              "display_url": "pic.x.com/wafd7bAh5i",
+              "end": 169,
+              "expanded_url": "https://x.com/jasonrowstron/status/2111260899302330605/photo/1",
+              "media_key": "3_2111260883493998592",
+              "start": 146,
+              "url": "https://t.co/wafd7bAh5i"
+            },
+            {
+              "display_url": "pic.x.com/wafd7bAh5i",
+              "end": 169,
+              "expanded_url": "https://x.com/jasonrowstron/status/2111260899302330605/photo/1",
+              "media_key": "3_2111260883129188352",
+              "start": 146,
+              "url": "https://t.co/wafd7bAh5i"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111260899302330605",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111260883494088704"
+          },
+          {
+            "media_key": "3_2111260883515011072"
+          },
+          {
+            "media_key": "3_2111260883493998592"
+          },
+          {
+            "media_key": "3_2111260883129188352"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 30,
+          "impression_count": 46820,
+          "like_count": 90,
+          "quote_count": 41,
+          "reply_count": 271,
+          "retweet_count": 6
+        },
+        "reply_settings": "everyone",
+        "text": "下贱的母畜婊子，被骂的时候只想倒贴送逼，满脑子被野爹大鸡巴操，翻着白眼拱逼讨好祖宗的傻逼母畜，被骂骚逼 贱货 婊子 母猪的时候就是忍不住收缩白浆猪逼，一边流逼水，一边求虐的主动加我主页q #母狗 #发情 #反差 #母猪 #羞辱 #辱骂 #肉便器 #贱货 #调教 #反差婊 #射屏 #男尊女卑 https://t.co/wafd7bAh5i"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUPL07"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2111480645226840241",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110991119513538560/Oc_2atgw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2676,
+          "following_count": 681,
+          "like_count": 29288,
+          "listed_count": 10,
+          "media_count": 2582,
+          "tweet_count": 28609
+        },
+        "url": "https://t.co/OblpvUPL07",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-09-14T17:58:34.000Z",
+        "description": "傻逼母猪的亲爹 擅长让傻逼母人喷卵高潮 越贱的母畜在我这里越爽 q 2205715166",
+        "id": "190728694",
+        "is_identity_verified": false,
+        "location": "waslgrave",
+        "most_recent_tweet_id": "2111263321840398413",
+        "name": "落尘",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/190728694/1791864144",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109857209706217473/tiNb0ifw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 592,
+          "following_count": 82,
+          "like_count": 9,
+          "listed_count": 0,
+          "media_count": 11,
+          "tweet_count": 14
+        },
+        "url": "",
+        "username": "jasonrowstron",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

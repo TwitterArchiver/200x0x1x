@@ -1,0 +1,217 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2118730613155078624",
+    "created_at": "2026-11-06T15:41:56.000Z",
+    "display_text_range": [
+      0,
+      82
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T16:41:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118730613155078624"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2110169943450722305",
+          "start": 3,
+          "username": "yumidollet"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118730613155078624",
+    "lang": "pt",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 11
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118452581508710692",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @yumidollet: sou tão viciada em porno ^^ \nnão consigo ficar um dia sem gozar..."
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2118730613155078624",
+        "created_at": "2026-11-06T15:41:56.000Z",
+        "display_text_range": [
+          0,
+          82
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T16:41:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118730613155078624"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2110169943450722305",
+              "start": 3,
+              "username": "yumidollet"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118730613155078624",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 11
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118452581508710692",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @yumidollet: sou tão viciada em porno ^^ \nnão consigo ficar um dia sem gozar..."
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2110169943450722305",
+        "conversation_id": "2118452581508710692",
+        "created_at": "2026-11-05T21:17:09.000Z",
+        "display_text_range": [
+          0,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T22:17:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118452581508710692"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2118452581508710692",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7,
+          "impression_count": 2282,
+          "like_count": 114,
+          "quote_count": 3,
+          "reply_count": 5,
+          "retweet_count": 11
+        },
+        "reply_settings": "everyone",
+        "text": "sou tão viciada em porno ^^ \nnão consigo ficar um dia sem gozar..."
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUPL07"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2118730613155078624",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112141919413547008/3tEx3YUL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2910,
+          "following_count": 686,
+          "like_count": 29733,
+          "listed_count": 11,
+          "media_count": 2597,
+          "tweet_count": 28973
+        },
+        "url": "https://t.co/OblpvUPL07",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-14T00:47:45.000Z",
+        "description": "fragile little doll \n18y\n$10 to chat with baby ^^",
+        "id": "2110169943450722305",
+        "is_identity_verified": false,
+        "location": "cnc",
+        "most_recent_tweet_id": "2118452581508710692",
+        "name": "yumi :p",
+        "pinned_tweet_id": "2110186486431621368",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2110169943450722305/1791939424",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110180549033607168/ejxGhwj2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 124,
+          "following_count": 0,
+          "like_count": 382,
+          "listed_count": 0,
+          "media_count": 7,
+          "tweet_count": 148
+        },
+        "url": "",
+        "username": "yumidollet",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

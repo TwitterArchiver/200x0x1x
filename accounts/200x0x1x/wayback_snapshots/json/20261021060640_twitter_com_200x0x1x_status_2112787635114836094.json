@@ -1,0 +1,248 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2112780279572209747",
+    "created_at": "2026-10-21T06:06:40.000Z",
+    "display_text_range": [
+      12,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-21T07:06:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112787635114836094"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2005165218570403840",
+          "start": 0,
+          "username": "ayanamiOv0"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112787635114836094",
+    "in_reply_to_user_id": "2005165218570403840",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112780279572209747",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ayanamiOv0 这大脸"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1536,
+        "media_key": "3_2112780262417612800",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVIadGXbwAAtfA4.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2112780279572209747",
+        "created_at": "2026-10-21T06:06:40.000Z",
+        "display_text_range": [
+          12,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T07:06:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112787635114836094"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2005165218570403840",
+              "start": 0,
+              "username": "ayanamiOv0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112787635114836094",
+        "in_reply_to_user_id": "2005165218570403840",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112780279572209747",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ayanamiOv0 这大脸"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112780262417612800"
+          ]
+        },
+        "author_id": "2005165218570403840",
+        "conversation_id": "2112780279572209747",
+        "created_at": "2026-10-21T05:37:26.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T06:37:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112780279572209747"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/2DkPi79GLb",
+              "end": 32,
+              "expanded_url": "https://x.com/ayanamiOv0/status/2112780279572209747/photo/1",
+              "media_key": "3_2112780262417612800",
+              "start": 9,
+              "url": "https://t.co/2DkPi79GLb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112780279572209747",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112780262417612800"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 17,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "什么也不想干口牙 https://t.co/2DkPi79GLb"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUPL07"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2112787635114836094",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112141919413547008/3tEx3YUL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2700,
+          "following_count": 680,
+          "like_count": 29359,
+          "listed_count": 10,
+          "media_count": 2586,
+          "tweet_count": 28715
+        },
+        "url": "https://t.co/OblpvUPL07",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-12-28T06:33:54.000Z",
+        "description": "选择性回关🙇\n酷儿友好，炫压抑会被我拉黑🫶",
+        "id": "2005165218570403840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112780279572209747",
+        "name": "ovo",
+        "pinned_tweet_id": "2007814994575180058",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2005165218570403840/1770618043",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108522330674651136/kq2xcvCB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 111,
+          "following_count": 72,
+          "like_count": 961,
+          "listed_count": 3,
+          "media_count": 26,
+          "tweet_count": 201
+        },
+        "url": "",
+        "username": "ayanamiOv0",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

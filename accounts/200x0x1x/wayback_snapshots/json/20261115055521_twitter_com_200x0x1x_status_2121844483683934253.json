@@ -1,0 +1,123 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2121844483683934253",
+    "created_at": "2026-11-15T05:55:21.000Z",
+    "display_text_range": [
+      0,
+      126
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T06:55:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2121844483683934253"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2121844483683934253",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "连隔壁班女生都在传的超帅转学生二话不说就跟我表白了因为转学生长得太帅被女朋友甩掉的主角对成绩运动能力甚至连身高都和自己不相上下的转学生燃起了竞争意识就在这时毫无预警地被转学生突袭告白的主角收到告白的主角这时莫名有种赢了转学生的感觉于是提出了更过分的提议"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2121844483683934253",
+        "created_at": "2026-11-15T05:55:21.000Z",
+        "display_text_range": [
+          0,
+          126
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T06:55:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121844483683934253"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2121844483683934253",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "连隔壁班女生都在传的超帅转学生二话不说就跟我表白了因为转学生长得太帅被女朋友甩掉的主角对成绩运动能力甚至连身高都和自己不相上下的转学生燃起了竞争意识就在这时毫无预警地被转学生突袭告白的主角收到告白的主角这时莫名有种赢了转学生的感觉于是提出了更过分的提议"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUPL07"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2121844483683934253",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119643993877499904/ZqH0AqY__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2981,
+          "following_count": 705,
+          "like_count": 29939,
+          "listed_count": 12,
+          "media_count": 2599,
+          "tweet_count": 29131
+        },
+        "url": "https://t.co/OblpvUPL07",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

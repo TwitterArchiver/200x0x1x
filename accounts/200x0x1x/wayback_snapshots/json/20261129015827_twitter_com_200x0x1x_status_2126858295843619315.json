@@ -1,0 +1,300 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2126705457960198519",
+    "created_at": "2026-11-29T01:58:27.000Z",
+    "display_text_range": [
+      26,
+      29
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T02:58:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126858295843619315"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2116904035467022336",
+          "start": 0,
+          "username": "whiteyvbp"
+        },
+        {
+          "end": 25,
+          "id": "1598169492928225281",
+          "start": 11,
+          "username": "suzuna_shiina"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126858295843619315",
+    "in_reply_to_user_id": "2116904035467022336",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126747618667827685",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@whiteyvbp @suzuna_shiina 都可行"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2126705457960198519",
+        "created_at": "2026-11-29T01:58:27.000Z",
+        "display_text_range": [
+          26,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T02:58:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126858295843619315"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2116904035467022336",
+              "start": 0,
+              "username": "whiteyvbp"
+            },
+            {
+              "end": 25,
+              "id": "1598169492928225281",
+              "start": 11,
+              "username": "suzuna_shiina"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126858295843619315",
+        "in_reply_to_user_id": "2116904035467022336",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126747618667827685",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@whiteyvbp @suzuna_shiina 都可行"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2116904035467022336",
+        "conversation_id": "2126705457960198519",
+        "created_at": "2026-11-28T18:38:40.000Z",
+        "display_text_range": [
+          25,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T19:38:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126747618667827685"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1438420916518539267",
+              "start": 0,
+              "username": "200x0x1x"
+            },
+            {
+              "end": 24,
+              "id": "1598169492928225281",
+              "start": 10,
+              "username": "suzuna_shiina"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126747618667827685",
+        "in_reply_to_user_id": "1438420916518539267",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 14,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126710099767071178",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@200x0x1x @suzuna_shiina 纯天然不可行吗"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "原来是一个可爱的玉米症BPD女孩啊，就像纱世里一样努力活着呢。好棒好棒",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUQiPF"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2126858295843619315",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126211609320456192/V6eMxmvF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3078,
+          "following_count": 720,
+          "like_count": 30365,
+          "listed_count": 13,
+          "media_count": 2610,
+          "tweet_count": 29421
+        },
+        "url": "https://t.co/OblpvUQiPF",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-01T14:44:40.000Z",
+        "description": "皇汉\n法西斯主义者\n国家社会主义者\n程朱理学，儒教，法西斯三位一体\n孔夫子，顾炎武，黑格尔，克劳塞维茨，卡尔施密特\n\n@Nostraman6000好兄弟",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 73,
+                "start": 59,
+                "username": "Nostraman6000"
+              }
+            ]
+          }
+        },
+        "id": "2116904035467022336",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126750502637719725",
+        "name": "传奇指挥官乔治林肯洛克威尔",
+        "pinned_tweet_id": "2120142739136475623",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2116904035467022336/1795050550",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123222017214234625/2qVoIm4k_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 179,
+          "following_count": 510,
+          "like_count": 5686,
+          "listed_count": 0,
+          "media_count": 199,
+          "tweet_count": 5088
+        },
+        "url": "",
+        "username": "whiteyvbp",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-12-01T04:18:14.000Z",
+        "description": "我要长一根能鈤到我自己的屌/厌实在界，勿扰！我有爱人了  @YinChiMTX",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 39,
+                "start": 29,
+                "username": "YinChiMTX"
+              }
+            ]
+          }
+        },
+        "id": "1598169492928225281",
+        "is_identity_verified": false,
+        "location": "Kumamoto-ken, Japan",
+        "most_recent_tweet_id": "2126721105088126980",
+        "name": "椎名鈴奈",
+        "pinned_tweet_id": "1836680910227542342",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1598169492928225281/1669868643",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1632064361778008064/FhNO7H1r_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 571,
+          "following_count": 1939,
+          "like_count": 30975,
+          "listed_count": 7,
+          "media_count": 649,
+          "tweet_count": 7825
+        },
+        "url": "",
+        "username": "suzuna_shiina",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

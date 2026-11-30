@@ -1,0 +1,235 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2124817599653724264",
+    "created_at": "2026-11-23T11:42:59.000Z",
+    "display_text_range": [
+      14,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T12:42:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124831073272238568"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1913652342664384512",
+          "start": 0,
+          "username": "hoshiwomitai"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124831073272238568",
+    "in_reply_to_user_id": "1913652342664384512",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124830603564695890",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@hoshiwomitai 齐泽克"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2124817599653724264",
+        "created_at": "2026-11-23T11:42:59.000Z",
+        "display_text_range": [
+          14,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T12:42:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124831073272238568"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1913652342664384512",
+              "start": 0,
+              "username": "hoshiwomitai"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124831073272238568",
+        "in_reply_to_user_id": "1913652342664384512",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124830603564695890",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hoshiwomitai 齐泽克"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1913652342664384512",
+        "conversation_id": "2124817599653724264",
+        "created_at": "2026-11-23T11:41:07.000Z",
+        "display_text_range": [
+          10,
+          147
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T12:41:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124830603564695890"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1438420916518539267",
+              "start": 0,
+              "username": "200x0x1x"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124830603564695890",
+        "in_reply_to_user_id": "1438420916518539267",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124817599653724264",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@200x0x1x 一個人小說的品味土不土，就看他喜不喜歡劉慈欣；一個人電影的品味土不土，就看他喜不喜歡教父；一個人音樂的品味土不土，就看他喜不喜歡告五人；一個人動漫的品味土不土，就看他喜不喜歡緣之空；一個人遊戲的品味土不土，就看他喜不喜歡米哈遊；一個人哲學的品味土不土，就看他喜不喜歡尼克蘭德"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUPL07"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2124831073272238568",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124751410634080256/X2CpeT6A_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3058,
+          "following_count": 714,
+          "like_count": 30172,
+          "listed_count": 12,
+          "media_count": 2605,
+          "tweet_count": 29293
+        },
+        "url": "https://t.co/OblpvUPL07",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-19T17:54:16.000Z",
+        "description": "願所有的邊緣人都能被世界溫柔以待",
+        "id": "1913652342664384512",
+        "is_identity_verified": false,
+        "location": "Tokyo-to, Japan",
+        "most_recent_tweet_id": "2124830603564695890",
+        "name": "星を見たい",
+        "pinned_tweet_id": "1917040259432632574",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1913652342664384512/1745088566",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1913652875160666112/PtrWgsZL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 38,
+          "following_count": 163,
+          "like_count": 275,
+          "listed_count": 1,
+          "media_count": 171,
+          "tweet_count": 1253
+        },
+        "url": "",
+        "username": "hoshiwomitai",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

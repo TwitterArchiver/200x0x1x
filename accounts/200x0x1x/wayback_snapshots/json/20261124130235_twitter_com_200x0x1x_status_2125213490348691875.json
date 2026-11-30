@@ -1,0 +1,223 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to  marketing and advertiser agencies, publishers of magazines, newspapers, blogs, books",
+          "id": "1557697121477832705",
+          "name": "Publisher & News Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "id": "1280550787207147521",
+          "name": "Arts & culture"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Books and literature",
+          "id": "847519659179954178",
+          "name": "Books"
+        }
+      },
+      {
+        "domain": {
+          "description": "A product taxonomy for labeling categories of products. ",
+          "id": "173",
+          "name": "Product Taxonomy"
+        },
+        "entity": {
+          "description": "Books and literature",
+          "id": "847519659179954178",
+          "name": "Books"
+        }
+      }
+    ],
+    "conversation_id": "2125213490348691875",
+    "created_at": "2026-11-24T13:02:35.000Z",
+    "display_text_range": [
+      0,
+      145
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T14:02:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2125213490348691875"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2125213490348691875",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {},
+      "text": "大家好！这边是尼采/弗里德里希/小弗，请多指教～\n坐标德国 直男微双（？） 1844/intj 5w4/天秤男\n属性：厕妹/双相/精分/三期梅毒🦠/碎碎念/非典型蕾蕾💊/唯意志主义/敌基督/精英主义/瓦格纳激推\n目前在巴塞尔大学教授古典语文学www\n🖤每一个不曾起舞的日子，都是对生命的辜负\n非同类勿扰，仅互关扩列！"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "大家好！这边是尼采/弗里德里希/小弗，请多指教～\n坐标德国 直男微双（？） 1844/intj 5w4/天秤男\n属性：厕妹/双相/精分/三期梅毒🦠/碎碎念/非典型蕾蕾💊/唯意志主义/敌基督/精英主义/瓦格纳激推\n目前在巴塞尔大学教授古典语文学www\n🖤每一个不曾起舞的日子，都是对生命的辜负"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to  marketing and advertiser agencies, publishers of magazines, newspapers, blogs, books",
+              "id": "1557697121477832705",
+              "name": "Publisher & News Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Books and literature",
+              "id": "847519659179954178",
+              "name": "Books"
+            }
+          },
+          {
+            "domain": {
+              "description": "A product taxonomy for labeling categories of products. ",
+              "id": "173",
+              "name": "Product Taxonomy"
+            },
+            "entity": {
+              "description": "Books and literature",
+              "id": "847519659179954178",
+              "name": "Books"
+            }
+          }
+        ],
+        "conversation_id": "2125213490348691875",
+        "created_at": "2026-11-24T13:02:35.000Z",
+        "display_text_range": [
+          0,
+          145
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T14:02:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125213490348691875"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2125213490348691875",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "大家好！这边是尼采/弗里德里希/小弗，请多指教～\n坐标德国 直男微双（？） 1844/intj 5w4/天秤男\n属性：厕妹/双相/精分/三期梅毒🦠/碎碎念/非典型蕾蕾💊/唯意志主义/敌基督/精英主义/瓦格纳激推\n目前在巴塞尔大学教授古典语文学www\n🖤每一个不曾起舞的日子，都是对生命的辜负\n非同类勿扰，仅互关扩列！"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "大家好！这边是尼采/弗里德里希/小弗，请多指教～\n坐标德国 直男微双（？） 1844/intj 5w4/天秤男\n属性：厕妹/双相/精分/三期梅毒🦠/碎碎念/非典型蕾蕾💊/唯意志主义/敌基督/精英主义/瓦格纳激推\n目前在巴塞尔大学教授古典语文学www\n🖤每一个不曾起舞的日子，都是对生命的辜负"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "有一丝血色的缭乱",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUQiPF"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2125213490348691875",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124751410634080256/X2CpeT6A_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3068,
+          "following_count": 715,
+          "like_count": 30210,
+          "listed_count": 13,
+          "media_count": 2608,
+          "tweet_count": 29325
+        },
+        "url": "https://t.co/OblpvUQiPF",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

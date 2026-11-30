@@ -1,0 +1,336 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "16_2118617843604312064"
+      ],
+      "media_source_tweet_id": [
+        "2118617859186147747"
+      ]
+    },
+    "author_id": "1438420916518539267",
+    "conversation_id": "2118767918670594260",
+    "created_at": "2026-11-06T18:10:11.000Z",
+    "display_text_range": [
+      0,
+      137
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T19:10:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118767918670594260"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "2063477601297993728",
+          "start": 3,
+          "username": "K4nnibaldollie"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/CYj10Kh5Va",
+          "end": 137,
+          "expanded_url": "https://x.com/K4nnibaldollie/status/2118617859186147747/photo/1",
+          "media_key": "16_2118617843604312064",
+          "start": 114,
+          "url": "https://t.co/CYj10Kh5Va"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118767918670594260",
+    "lang": "es",
+    "media_metadata": [
+      {
+        "media_key": "16_2118617843604312064"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 78
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118617859186147747",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @K4nnibaldollie: Frotando mi coñito contra la almohada imaginándome que es mi papi\n ໒꒰ྀི⁄ ⁄&gt;⁄ ⁄ &lt;⁄ ⁄꒱ྀི১ https://t.co/CYj10Kh5Va"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 280,
+        "media_key": "16_2118617843604312064",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HWbXtC7W0AArrOd.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HWbXtC7W0AArrOd.mp4"
+          }
+        ],
+        "width": 500
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2118617843604312064"
+          ],
+          "media_source_tweet_id": [
+            "2118617859186147747"
+          ]
+        },
+        "author_id": "1438420916518539267",
+        "conversation_id": "2118767918670594260",
+        "created_at": "2026-11-06T18:10:11.000Z",
+        "display_text_range": [
+          0,
+          137
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T19:10:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118767918670594260"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "2063477601297993728",
+              "start": 3,
+              "username": "K4nnibaldollie"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/CYj10Kh5Va",
+              "end": 137,
+              "expanded_url": "https://x.com/K4nnibaldollie/status/2118617859186147747/photo/1",
+              "media_key": "16_2118617843604312064",
+              "start": 114,
+              "url": "https://t.co/CYj10Kh5Va"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118767918670594260",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "16_2118617843604312064"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 78
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118617859186147747",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @K4nnibaldollie: Frotando mi coñito contra la almohada imaginándome que es mi papi\n ໒꒰ྀི⁄ ⁄&gt;⁄ ⁄ &lt;⁄ ⁄꒱ྀི১ https://t.co/CYj10Kh5Va"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2118617843604312064"
+          ]
+        },
+        "author_id": "2063477601297993728",
+        "conversation_id": "2118617859186147747",
+        "created_at": "2026-11-06T08:13:54.000Z",
+        "display_text_range": [
+          0,
+          93
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T09:13:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118617859186147747"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/CYj10Kh5Va",
+              "end": 117,
+              "expanded_url": "https://x.com/K4nnibaldollie/status/2118617859186147747/photo/1",
+              "media_key": "16_2118617843604312064",
+              "start": 94,
+              "url": "https://t.co/CYj10Kh5Va"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118617859186147747",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "16_2118617843604312064"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 93,
+          "impression_count": 9779,
+          "like_count": 681,
+          "quote_count": 3,
+          "reply_count": 7,
+          "retweet_count": 78
+        },
+        "reply_settings": "everyone",
+        "text": "Frotando mi coñito contra la almohada imaginándome que es mi papi\n ໒꒰ྀི⁄ ⁄&gt;⁄ ⁄ &lt;⁄ ⁄꒱ྀི১ https://t.co/CYj10Kh5Va"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUPL07"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2118767918670594260",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112141919413547008/3tEx3YUL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2911,
+          "following_count": 687,
+          "like_count": 29737,
+          "listed_count": 11,
+          "media_count": 2597,
+          "tweet_count": 28974
+        },
+        "url": "https://t.co/OblpvUPL07",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-07T04:27:32.000Z",
+        "description": "ℐ🩷ℳ𝓎 ℋ𝓊𝓈𝒷𝒶𝓃𝒹 @01rayUwu\nℛℯ𝒶𝓁 𝓁𝒾𝒻ℯ 𝒾𝓃𝓉ℯ𝓇𝓃ℯ𝓉 𝒷𝓊𝓃𝓃𝓎 𝒶𝓃𝓰ℯ𝓁🐰🪽◞ ̑̑ೃ࿔\n#cutecore #softcore #obslovetwt #nekotwt #ilovemybf\n🍬🧁🍨🍧🍦🍡🎀💕",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 71,
+                "start": 62,
+                "tag": "cutecore"
+              },
+              {
+                "end": 81,
+                "start": 72,
+                "tag": "softcore"
+              },
+              {
+                "end": 93,
+                "start": 82,
+                "tag": "obslovetwt"
+              },
+              {
+                "end": 102,
+                "start": 94,
+                "tag": "nekotwt"
+              },
+              {
+                "end": 113,
+                "start": 103,
+                "tag": "ilovemybf"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 22,
+                "start": 13,
+                "username": "01rayUwu"
+              }
+            ]
+          }
+        },
+        "id": "2063477601297993728",
+        "is_identity_verified": false,
+        "location": "𝐶𝑎𝑛𝑑𝑦 𝑠𝑡𝑜𝑟𝑒🍬 ⋆｡˚",
+        "most_recent_tweet_id": "2118716129287831933",
+        "name": "°ʚƙׁׅꪱׁׁׁׅׅׅtׁׅtׁׅᨮׁׅ֮ɞ°",
+        "pinned_tweet_id": "2101764396024578283",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2063477601297993728/1793411269",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116346370512556032/pIyIyzGF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 517,
+          "following_count": 113,
+          "like_count": 7649,
+          "listed_count": 2,
+          "media_count": 181,
+          "tweet_count": 2513
+        },
+        "url": "",
+        "username": "K4nnibaldollie",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

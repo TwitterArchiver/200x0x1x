@@ -1,0 +1,248 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2120070045061861664",
+    "created_at": "2026-11-10T08:24:22.000Z",
+    "display_text_range": [
+      0,
+      9
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T09:24:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2120070045061861664"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/yilmaz_klvn/st…",
+          "end": 33,
+          "expanded_url": "https://twitter.com/yilmaz_klvn/status/2119558172117795010",
+          "start": 10,
+          "url": "https://t.co/8deJwMHRZ1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120070045061861664",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119558172117795010",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "妈的，德勒兹说得对 https://t.co/8deJwMHRZ1"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2120070045061861664",
+        "created_at": "2026-11-10T08:24:22.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T09:24:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120070045061861664"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/yilmaz_klvn/st…",
+              "end": 33,
+              "expanded_url": "https://twitter.com/yilmaz_klvn/status/2119558172117795010",
+              "start": 10,
+              "url": "https://t.co/8deJwMHRZ1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120070045061861664",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119558172117795010",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "妈的，德勒兹说得对 https://t.co/8deJwMHRZ1"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1803423816443428864",
+        "conversation_id": "2119558172117795010",
+        "created_at": "2026-11-08T22:30:22.000Z",
+        "display_text_range": [
+          0,
+          175
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T23:30:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119558172117795010"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/emreucarinx/st…",
+              "end": 199,
+              "expanded_url": "https://twitter.com/emreucarinx/status/2119206209634947217",
+              "start": 176,
+              "url": "https://t.co/dcNiEsFDU9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119558172117795010",
+        "lang": "tr",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1182,
+          "impression_count": 75994,
+          "like_count": 4821,
+          "quote_count": 37,
+          "reply_count": 5,
+          "retweet_count": 667
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119206209634947217",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "“ Bir insana aşık olmak ” diyor Gilles Deleuze “ onu kalabalığın içinden çekip çıkarmak, çokluğun içinde tek kılmak ve sonra aynı hızla teklik içindeki çokluğu keşfetmektir. ” https://t.co/dcNiEsFDU9"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUPL07"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2120070045061861664",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119643993877499904/ZqH0AqY__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2946,
+          "following_count": 696,
+          "like_count": 29825,
+          "listed_count": 11,
+          "media_count": 2597,
+          "tweet_count": 29068
+        },
+        "url": "https://t.co/OblpvUPL07",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-19T13:46:07.000Z",
+        "description": "Göçe-B- imajlar\n\nmetinlerarasılık",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/yilmaz.kilvan?…",
+                "end": 23,
+                "expanded_url": "https://www.instagram.com/yilmaz.kilvan?xtok=MWw4Y2xjMjF0NGVnYg==",
+                "start": 0,
+                "url": "https://t.co/iVToASQ7P3"
+              }
+            ]
+          }
+        },
+        "id": "1803423816443428864",
+        "is_identity_verified": false,
+        "location": "İstanbul, Türkiye",
+        "most_recent_tweet_id": "2120023089899553263",
+        "name": "la vida es linda hermano",
+        "pinned_tweet_id": "2116510785123840022",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1803423816443428864/1790620517",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118808512205664257/1ylIRKGZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1403,
+          "following_count": 1255,
+          "like_count": 30532,
+          "listed_count": 0,
+          "media_count": 496,
+          "tweet_count": 2756
+        },
+        "url": "https://t.co/iVToASQ7P3",
+        "username": "yilmaz_klvn",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

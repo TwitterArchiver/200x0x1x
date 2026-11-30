@@ -1,0 +1,242 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2121953664839651538",
+    "created_at": "2026-11-15T13:09:12.000Z",
+    "display_text_range": [
+      0,
+      88
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T14:09:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121953664839651538"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2089048432530923520",
+          "start": 3,
+          "username": "eterrrlune"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121953664839651538",
+    "lang": "es",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 704
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121620757398908987",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @eterrrlune: la primera semana “awww mi celosita” al mes  “loca kla déjame tranquilo”"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2121953664839651538",
+        "created_at": "2026-11-15T13:09:12.000Z",
+        "display_text_range": [
+          0,
+          88
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T14:09:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121953664839651538"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2089048432530923520",
+              "start": 3,
+              "username": "eterrrlune"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121953664839651538",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 704
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121620757398908987",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @eterrrlune: la primera semana “awww mi celosita” al mes  “loca kla déjame tranquilo”"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2089048432530923520",
+        "conversation_id": "2121620757398908987",
+        "created_at": "2026-11-14T15:06:21.000Z",
+        "display_text_range": [
+          0,
+          72
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T16:06:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121620757398908987"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2121620757398908987",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 141,
+          "impression_count": 24541,
+          "like_count": 2816,
+          "quote_count": 43,
+          "reply_count": 29,
+          "retweet_count": 704
+        },
+        "reply_settings": "everyone",
+        "text": "la primera semana “awww mi celosita” al mes  “loca kla déjame tranquilo”"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUPL07"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2121953664839651538",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119643993877499904/ZqH0AqY__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2983,
+          "following_count": 707,
+          "like_count": 29960,
+          "listed_count": 12,
+          "media_count": 2599,
+          "tweet_count": 29144
+        },
+        "url": "https://t.co/OblpvUPL07",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-16T17:56:13.000Z",
+        "description": "cmo kieres ke te kiers si tú no kieres ke te kiera komo yo kiero kererte #edtwtt #obstwt #wlw #wlm",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 80,
+                "start": 73,
+                "tag": "edtwtt"
+              },
+              {
+                "end": 88,
+                "start": 81,
+                "tag": "obstwt"
+              },
+              {
+                "end": 93,
+                "start": 89,
+                "tag": "wlw"
+              },
+              {
+                "end": 98,
+                "start": 94,
+                "tag": "wlm"
+              }
+            ]
+          }
+        },
+        "id": "2089048432530923520",
+        "is_identity_verified": false,
+        "location": "weona",
+        "most_recent_tweet_id": "2121840621304660338",
+        "name": "eterdie",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2089048432530923520/1793244264",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112296990146969600/Vw_bqOnj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 241,
+          "following_count": 201,
+          "like_count": 1697,
+          "listed_count": 0,
+          "media_count": 31,
+          "tweet_count": 703
+        },
+        "url": "",
+        "username": "eterrrlune",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

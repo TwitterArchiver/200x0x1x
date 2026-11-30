@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2126216591302172710",
+    "created_at": "2026-11-27T08:39:09.000Z",
+    "display_text_range": [
+      8,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T09:39:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126234361435664415"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "2123972759143473152",
+          "start": 0,
+          "username": "2wfmm2"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126234361435664415",
+    "in_reply_to_user_id": "2123972759143473152",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126225431783420262",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@2wfmm2 哦，那不就是我吗，咋了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2126216591302172710",
+        "created_at": "2026-11-27T08:39:09.000Z",
+        "display_text_range": [
+          8,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T09:39:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126234361435664415"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2123972759143473152",
+              "start": 0,
+              "username": "2wfmm2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126234361435664415",
+        "in_reply_to_user_id": "2123972759143473152",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126225431783420262",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@2wfmm2 哦，那不就是我吗，咋了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2123972759143473152",
+        "conversation_id": "2126216591302172710",
+        "created_at": "2026-11-27T08:03:40.000Z",
+        "display_text_range": [
+          10,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T09:03:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126225431783420262"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1438420916518539267",
+              "start": 0,
+              "username": "200x0x1x"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126225431783420262",
+        "in_reply_to_user_id": "1438420916518539267",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126216591302172710",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@200x0x1x 长得不好看依然吸引不到人。\n长得好看人美声甜才能当左翼妲己。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "有一丝血色的缭乱",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUQiPF"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2126234361435664415",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126211609320456192/V6eMxmvF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3072,
+          "following_count": 717,
+          "like_count": 30303,
+          "listed_count": 13,
+          "media_count": 2608,
+          "tweet_count": 29371
+        },
+        "url": "https://t.co/OblpvUQiPF",
+        "username": "200x0x1x",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-21T02:53:03.000Z",
+        "description": "热爱文学和音乐，爱好读书，什么都看一点。\n支持民主法治，反对一切极端意识形态和仇恨。\n坚持用理性沟通而非情绪和立场。\n抑郁，有时可能会不回消息。\n主要涉略有中国古代历史、中外文学、哲学、流行音乐，欢迎交流。",
+        "id": "2123972759143473152",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126234227675160727",
+        "name": "雲穹",
+        "pinned_tweet_id": "2125584444849537312",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2123972759143473152/1795229853",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123973904691765248/HlWJi9Zx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3,
+          "following_count": 2,
+          "like_count": 20,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 437
+        },
+        "url": "",
+        "username": "2wfmm2",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

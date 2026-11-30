@@ -1,0 +1,372 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2116560522673885368",
+    "created_at": "2026-10-31T18:52:57.000Z",
+    "display_text_range": [
+      16,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T19:52:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116604354476351858"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1674573295797129217",
+          "start": 0,
+          "username": "Nacionalista43"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116604354476351858",
+    "in_reply_to_user_id": "1674573295797129217",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116560522673885368",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Nacionalista43 反过来，谢谢你"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1291,
+        "media_key": "3_2116560470890971136",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV-IiMUXAAAikF0.jpg",
+        "width": 750
+      },
+      {
+        "duration_ms": 60456,
+        "height": 960,
+        "media_key": "13_2116560483020836865",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2116560483020836865/img/zdjskpT5kuJpYkvW.jpg",
+        "public_metrics": {
+          "view_count": 276295
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116560483020836865/vid/avc1/320x568/gjte97JtVPqDUe--.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116560483020836865/vid/avc1/480x852/zePae9pnIRrqP_K8.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116560483020836865/vid/avc1/540x960/wrxX2YYLN1MjxYo_.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2116560483020836865/pl/2Y28Amd4x0yS5vj1.m3u8?v=e39"
+          }
+        ],
+        "width": 540
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2116560522673885368",
+        "created_at": "2026-10-31T18:52:57.000Z",
+        "display_text_range": [
+          16,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T19:52:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116604354476351858"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1674573295797129217",
+              "start": 0,
+              "username": "Nacionalista43"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116604354476351858",
+        "in_reply_to_user_id": "1674573295797129217",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116560522673885368",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Nacionalista43 反过来，谢谢你"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116560470890971136",
+            "13_2116560483020836865"
+          ]
+        },
+        "author_id": "1674573295797129217",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "1296394094009151488",
+              "name": "Halloween"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "This entity includes all conversations for Halloween for all years",
+              "id": "1301463450099482625",
+              "name": "Halloween "
+            }
+          },
+          {
+            "domain": {
+              "description": "Holidays like Christmas or Halloween",
+              "id": "119",
+              "name": "Holiday"
+            },
+            "entity": {
+              "id": "1296394094009151488",
+              "name": "Halloween"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1291095284756357120",
+              "name": "Cultural events"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1296394094009151488",
+              "name": "Halloween"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1436053202835689485",
+              "name": "Events"
+            }
+          }
+        ],
+        "conversation_id": "2116560522673885368",
+        "created_at": "2026-10-31T15:58:47.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T16:58:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116560522673885368"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/4yvGP6eNyS",
+              "end": 77,
+              "expanded_url": "https://x.com/Nacionalista43/status/2116560522673885368/video/1",
+              "media_key": "3_2116560470890971136",
+              "start": 54,
+              "url": "https://t.co/4yvGP6eNyS"
+            },
+            {
+              "display_url": "pic.x.com/4yvGP6eNyS",
+              "end": 77,
+              "expanded_url": "https://x.com/Nacionalista43/status/2116560522673885368/video/1",
+              "media_key": "13_2116560483020836865",
+              "start": 54,
+              "url": "https://t.co/4yvGP6eNyS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116560522673885368",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "3_2116560470890971136"
+          },
+          {
+            "media_key": "13_2116560483020836865"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3232,
+          "impression_count": 712229,
+          "like_count": 23306,
+          "quote_count": 89,
+          "reply_count": 166,
+          "retweet_count": 988
+        },
+        "reply_settings": "everyone",
+        "text": "Halloween:\n\nEl disfraz de la pibas // El de los pibes https://t.co/4yvGP6eNyS"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUPL07"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2116604354476351858",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112141919413547008/3tEx3YUL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2850,
+          "following_count": 687,
+          "like_count": 29571,
+          "listed_count": 10,
+          "media_count": 2594,
+          "tweet_count": 28885
+        },
+        "url": "https://t.co/OblpvUPL07",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-06-30T00:19:42.000Z",
+        "description": "𝐂𝐑𝐄𝐄𝐑, 𝐎𝐁𝐄𝐃𝐄𝐂𝐄𝐑, 𝐂𝐎𝐌𝐁𝐀𝐓𝐈𝐑 🪖🇦🇷🇪🇸 \n\nRespaldo: @NacionalS98",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 56,
+                "start": 44,
+                "username": "NacionalS98"
+              }
+            ]
+          }
+        },
+        "id": "1674573295797129217",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116567043478544789",
+        "name": "𝐕𝐨𝐧",
+        "pinned_tweet_id": "1949867333335261444",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1674573295797129217/1792420414",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1901765138459348992/JniNGOW7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3528,
+          "following_count": 2817,
+          "like_count": 51647,
+          "listed_count": 8,
+          "media_count": 1572,
+          "tweet_count": 8547
+        },
+        "url": "",
+        "username": "Nacionalista43",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

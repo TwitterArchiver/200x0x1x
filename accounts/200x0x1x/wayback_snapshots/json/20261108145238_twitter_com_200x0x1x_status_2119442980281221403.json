@@ -1,0 +1,270 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2119412566707331257",
+    "created_at": "2026-11-08T14:52:38.000Z",
+    "display_text_range": [
+      29,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T15:52:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119442980281221403"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1663923642852610049",
+          "start": 0,
+          "username": "yyddjuebudantei"
+        },
+        {
+          "end": 28,
+          "id": "2078096806974517248",
+          "start": 17,
+          "username": "LIlisazshi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119442980281221403",
+    "in_reply_to_user_id": "1663923642852610049",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119441266463400415",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yyddjuebudantei @LIlisazshi 你天天还骂别人是吧"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2119412566707331257",
+        "created_at": "2026-11-08T14:52:38.000Z",
+        "display_text_range": [
+          29,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T15:52:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119442980281221403"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1663923642852610049",
+              "start": 0,
+              "username": "yyddjuebudantei"
+            },
+            {
+              "end": 28,
+              "id": "2078096806974517248",
+              "start": 17,
+              "username": "LIlisazshi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119442980281221403",
+        "in_reply_to_user_id": "1663923642852610049",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119441266463400415",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yyddjuebudantei @LIlisazshi 你天天还骂别人是吧"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1663923642852610049",
+        "conversation_id": "2119412566707331257",
+        "created_at": "2026-11-08T14:45:49.000Z",
+        "display_text_range": [
+          12,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T15:45:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119441266463400415"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2078096806974517248",
+              "start": 0,
+              "username": "LIlisazshi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119441266463400415",
+        "in_reply_to_user_id": "2078096806974517248",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119412566707331257",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LIlisazshi 这么弱鸡   那给我钱   不然骂你了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUPL07"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2119442980281221403",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119125486718816256/uJ9e1GgE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2921,
+          "following_count": 690,
+          "like_count": 29778,
+          "listed_count": 11,
+          "media_count": 2597,
+          "tweet_count": 29025
+        },
+        "url": "https://t.co/OblpvUPL07",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-05-31T15:02:25.000Z",
+        "description": "能谤讥于市朝 闻寡人之耳者  受宫刑",
+        "id": "1663923642852610049",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119441266463400415",
+        "name": "彭博",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1663923897203408896/bunZoRSg_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 62,
+          "following_count": 1,
+          "like_count": 4,
+          "listed_count": 2,
+          "media_count": 0,
+          "tweet_count": 2936
+        },
+        "url": "",
+        "username": "yyddjuebudantei",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-17T12:38:28.000Z",
+        "description": "pan /双相 / ftmtf/\naudhd /👧🏻跨男娘/\noder  /osdd/爬楼/\n电车/jk/胞/fps/恐游/地雷系\n哲学/mygo  /\n09医职准药学大专生 重度医学爱好者\n 纯三vs多风格打架中  电吉他🤟 \n欢迎扩列互fo 有推荐的💊可以直接私 \n日常生活碎碎念上推不定时orz",
+        "id": "2078096806974517248",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119422993340236216",
+        "name": "LIlisa",
+        "pinned_tweet_id": "2118164481146548571",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2078096806974517248/1792839453",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112565912935022592/56MVx8wl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 195,
+          "following_count": 516,
+          "like_count": 7290,
+          "listed_count": 0,
+          "media_count": 33,
+          "tweet_count": 860
+        },
+        "url": "",
+        "username": "LIlisazshi",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

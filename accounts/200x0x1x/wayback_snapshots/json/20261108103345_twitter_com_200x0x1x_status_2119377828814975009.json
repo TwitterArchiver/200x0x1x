@@ -1,0 +1,292 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2119369234790912353",
+    "created_at": "2026-11-08T10:33:45.000Z",
+    "display_text_range": [
+      28,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T11:33:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119377828814975009"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1522945124346601474",
+          "start": 0,
+          "username": "KunaAkem1"
+        },
+        {
+          "end": 27,
+          "id": "1238452916660269056",
+          "start": 11,
+          "username": "nerossa19171107"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119377828814975009",
+    "in_reply_to_user_id": "1522945124346601474",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119374909159985480",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@KunaAkem1 @nerossa19171107 听他们说有集体羞辱，我想再等等"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2119369234790912353",
+        "created_at": "2026-11-08T10:33:45.000Z",
+        "display_text_range": [
+          28,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T11:33:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119377828814975009"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1522945124346601474",
+              "start": 0,
+              "username": "KunaAkem1"
+            },
+            {
+              "end": 27,
+              "id": "1238452916660269056",
+              "start": 11,
+              "username": "nerossa19171107"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119377828814975009",
+        "in_reply_to_user_id": "1522945124346601474",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119374909159985480",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@KunaAkem1 @nerossa19171107 听他们说有集体羞辱，我想再等等"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1522945124346601474",
+        "conversation_id": "2119369234790912353",
+        "created_at": "2026-11-08T10:22:09.000Z",
+        "display_text_range": [
+          17,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T11:22:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119374909159985480"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1238452916660269056",
+              "start": 0,
+              "username": "nerossa19171107"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119374909159985480",
+        "in_reply_to_user_id": "1238452916660269056",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 11,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119369234790912353",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@nerossa19171107 给我宽限两年"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUPL07"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2119377828814975009",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119125486718816256/uJ9e1GgE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2914,
+          "following_count": 688,
+          "like_count": 29769,
+          "listed_count": 11,
+          "media_count": 2597,
+          "tweet_count": 29011
+        },
+        "url": "https://t.co/OblpvUPL07",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-05-07T14:23:29.000Z",
+        "description": "Schwarzwälderkirschtorte",
+        "id": "1522945124346601474",
+        "is_identity_verified": false,
+        "location": "Unter den Lindern ",
+        "most_recent_tweet_id": "2119374909159985480",
+        "name": "Kuna",
+        "pinned_tweet_id": "1942955528356847757",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1522945124346601474/1782460427",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2067543654445838336/Yc9J9S_Q_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 716,
+          "following_count": 437,
+          "like_count": 9000,
+          "listed_count": 4,
+          "media_count": 1137,
+          "tweet_count": 7570
+        },
+        "url": "",
+        "username": "KunaAkem1",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-03-13T13:12:50.000Z",
+        "description": "Fiamme dalla rosa. 玫瑰的火焰。｜ Vae victis！ ｜ mia amore- @hongjunlv ｜ 里账   @elyse200010",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 62,
+                "start": 52,
+                "username": "hongjunlv"
+              },
+              {
+                "end": 82,
+                "start": 70,
+                "username": "elyse200010"
+              }
+            ]
+          }
+        },
+        "id": "1238452916660269056",
+        "is_identity_verified": false,
+        "location": "Turin, Piedmont",
+        "most_recent_tweet_id": "2119369234790912353",
+        "name": "Nerossa",
+        "pinned_tweet_id": "1977588542080794954",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1238452916660269056/1738111524",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1632901489114116096/8GO7_9SU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1754,
+          "following_count": 1402,
+          "like_count": 27696,
+          "listed_count": 8,
+          "media_count": 790,
+          "tweet_count": 24795
+        },
+        "url": "",
+        "username": "nerossa19171107",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

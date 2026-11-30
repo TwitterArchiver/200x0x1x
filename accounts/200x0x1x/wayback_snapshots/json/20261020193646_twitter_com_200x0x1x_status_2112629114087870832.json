@@ -1,0 +1,235 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2112617573347193213",
+    "created_at": "2026-10-20T19:36:46.000Z",
+    "display_text_range": [
+      12,
+      132
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T20:36:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112629114087870832"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1736686097919569920",
+          "start": 0,
+          "username": "sesamesama"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112629114087870832",
+    "in_reply_to_user_id": "1736686097919569920",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112617573347193213",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@sesamesama 我要挂一个人，这个人天天阴暗哥布林缩着骂别人，到头来还掉过头主动说别人有优越感，讲不过就把我的新号给屏蔽了在那一直偷偷蛐蛐，这只蛤蟆真是非常有研究价值啊，中国蛤蟆又有新物种啦，它就差把刀插b里了，哦我忘了它没有逼🤣  这啥。。。小学生喷词。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2112617573347193213",
+        "created_at": "2026-10-20T19:36:46.000Z",
+        "display_text_range": [
+          12,
+          132
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T20:36:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112629114087870832"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1736686097919569920",
+              "start": 0,
+              "username": "sesamesama"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112629114087870832",
+        "in_reply_to_user_id": "1736686097919569920",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112617573347193213",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@sesamesama 我要挂一个人，这个人天天阴暗哥布林缩着骂别人，到头来还掉过头主动说别人有优越感，讲不过就把我的新号给屏蔽了在那一直偷偷蛐蛐，这只蛤蟆真是非常有研究价值啊，中国蛤蟆又有新物种啦，它就差把刀插b里了，哦我忘了它没有逼🤣  这啥。。。小学生喷词。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1736686097919569920",
+        "conversation_id": "2112617573347193213",
+        "created_at": "2026-10-20T18:50:54.000Z",
+        "display_text_range": [
+          0,
+          107
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T19:50:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112617573347193213"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/200x0x1x/statu…",
+              "end": 131,
+              "expanded_url": "https://twitter.com/200x0x1x/status/2112574701210136751",
+              "start": 108,
+              "url": "https://t.co/JVtTPP3Ffg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112617573347193213",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 38,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112574701210136751",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我要挂一个人，这个人天天阴暗哥布林缩着骂别人，到头来还掉过头主动说别人有优越感，讲不过就把我的新号给屏蔽了在那一直偷偷蛐蛐，这只蛤蟆真是非常有研究价值啊，中国蛤蟆又有新物种啦，它就差把刀插b里了，哦我忘了它没有逼🤣 https://t.co/JVtTPP3Ffg"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUPL07"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2112629114087870832",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112141919413547008/3tEx3YUL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2699,
+          "following_count": 681,
+          "like_count": 29363,
+          "listed_count": 10,
+          "media_count": 2586,
+          "tweet_count": 28708
+        },
+        "url": "https://t.co/OblpvUPL07",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-12-18T09:53:42.000Z",
+        "description": "",
+        "id": "1736686097919569920",
+        "is_identity_verified": false,
+        "location": "交界地",
+        "most_recent_tweet_id": "2112618298382962823",
+        "name": "meowdel",
+        "pinned_tweet_id": "2108835594466128184",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1736686097919569920/1760888700",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2028948497429667840/ZExPgj9k_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1904,
+          "following_count": 528,
+          "like_count": 21899,
+          "listed_count": 6,
+          "media_count": 104,
+          "tweet_count": 2865
+        },
+        "url": "",
+        "username": "sesamesama",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

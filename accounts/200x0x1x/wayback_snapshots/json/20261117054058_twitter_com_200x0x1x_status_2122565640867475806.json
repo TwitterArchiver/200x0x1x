@@ -1,0 +1,235 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2122363148661649846",
+    "created_at": "2026-11-17T05:40:58.000Z",
+    "display_text_range": [
+      11,
+      71
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T06:40:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122565640867475806"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1522945124346601474",
+          "start": 0,
+          "username": "KunaAkem1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122565640867475806",
+    "in_reply_to_user_id": "1522945124346601474",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122363148661649846",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@KunaAkem1 不过呢，迈兰德本身要处理的问题就不是“虚无”。不论这种虚无是纯粹的，还是受到目的论的“污染”，都和他想要回答的问题无关。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2122363148661649846",
+        "created_at": "2026-11-17T05:40:58.000Z",
+        "display_text_range": [
+          11,
+          71
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T06:40:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122565640867475806"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1522945124346601474",
+              "start": 0,
+              "username": "KunaAkem1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122565640867475806",
+        "in_reply_to_user_id": "1522945124346601474",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122363148661649846",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@KunaAkem1 不过呢，迈兰德本身要处理的问题就不是“虚无”。不论这种虚无是纯粹的，还是受到目的论的“污染”，都和他想要回答的问题无关。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1522945124346601474",
+        "conversation_id": "2122363148661649846",
+        "created_at": "2026-11-16T16:16:20.000Z",
+        "display_text_range": [
+          0,
+          127
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T17:16:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122363148661649846"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/KunaAkem1/stat…",
+              "end": 151,
+              "expanded_url": "https://twitter.com/KunaAkem1/status/2122352112445333682",
+              "start": 128,
+              "url": "https://t.co/IePxfUOHUW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122363148661649846",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 315,
+          "like_count": 6,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122352112445333682",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "但（凭我一小时的阅读理解）感觉迈兰德的虚无还不够虚无——这个虚无是种目的论的提法，也就是说是个体/宇宙需要实现的一种目的，当它被视为一目的的时候就已经不是绝对的无了，因为已经被赋予了一种意义。\n这个自杀是自我反对的力量，也就是说既是虚无的阻碍也是实现方式 https://t.co/IePxfUOHUW"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUPL07"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2122565640867475806",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119643993877499904/ZqH0AqY__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2982,
+          "following_count": 707,
+          "like_count": 30016,
+          "listed_count": 12,
+          "media_count": 2601,
+          "tweet_count": 29165
+        },
+        "url": "https://t.co/OblpvUPL07",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-05-07T14:23:29.000Z",
+        "description": "Schwarzwälderkirschtorte",
+        "id": "1522945124346601474",
+        "is_identity_verified": false,
+        "location": "Unter den Lindern ",
+        "most_recent_tweet_id": "2122557666744816043",
+        "name": "Kuna",
+        "pinned_tweet_id": "1942955528356847757",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1522945124346601474/1782460427",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2067543654445838336/Yc9J9S_Q_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 758,
+          "following_count": 439,
+          "like_count": 9086,
+          "listed_count": 4,
+          "media_count": 1155,
+          "tweet_count": 7684
+        },
+        "url": "",
+        "username": "KunaAkem1",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

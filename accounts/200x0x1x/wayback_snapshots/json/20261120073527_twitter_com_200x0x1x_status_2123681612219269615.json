@@ -1,0 +1,343 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2123493887771602944"
+      ],
+      "media_source_tweet_id": [
+        "2123493907086393652"
+      ]
+    },
+    "author_id": "1438420916518539267",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2123681612219269615",
+    "created_at": "2026-11-20T07:35:27.000Z",
+    "display_text_range": [
+      0,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T08:35:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123681612219269615"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2262404732",
+          "start": 3,
+          "username": "Waifustep"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/BMqbBEzXgi",
+          "end": 38,
+          "expanded_url": "https://x.com/Waifustep/status/2123493907086393652/video/1",
+          "media_key": "13_2123493887771602944",
+          "start": 15,
+          "url": "https://t.co/BMqbBEzXgi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123681612219269615",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "13_2123493887771602944"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 631
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123493907086393652",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Waifustep: https://t.co/BMqbBEzXgi"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 9500,
+        "height": 720,
+        "media_key": "13_2123493887771602944",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2123493887771602944/img/rSugkDtMV7DET2BO.jpg",
+        "public_metrics": {
+          "view_count": 14898
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 432000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123493887771602944/vid/avc1/320x320/UxaQ9UvE6hQ7TwZK.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123493887771602944/vid/avc1/540x540/mPqmGY_Gqn40NaxI.mp4"
+          },
+          {
+            "bit_rate": 1280000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123493887771602944/vid/avc1/720x720/rQy7ed0ntCtQ3Z-Y.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2123493887771602944/pl/SH9YnQ2VsVvATa2p.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2123493887771602944"
+          ],
+          "media_source_tweet_id": [
+            "2123493907086393652"
+          ]
+        },
+        "author_id": "1438420916518539267",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2123681612219269615",
+        "created_at": "2026-11-20T07:35:27.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T08:35:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123681612219269615"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2262404732",
+              "start": 3,
+              "username": "Waifustep"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/BMqbBEzXgi",
+              "end": 38,
+              "expanded_url": "https://x.com/Waifustep/status/2123493907086393652/video/1",
+              "media_key": "13_2123493887771602944",
+              "start": 15,
+              "url": "https://t.co/BMqbBEzXgi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123681612219269615",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2123493887771602944"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 631
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123493907086393652",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Waifustep: https://t.co/BMqbBEzXgi"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2123493887771602944"
+          ]
+        },
+        "author_id": "2262404732",
+        "conversation_id": "2123493907086393652",
+        "created_at": "2026-11-19T19:09:34.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T20:09:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123493907086393652"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/BMqbBEzXgi",
+              "end": 23,
+              "expanded_url": "https://x.com/Waifustep/status/2123493907086393652/video/1",
+              "media_key": "13_2123493887771602944",
+              "start": 0,
+              "url": "https://t.co/BMqbBEzXgi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123493907086393652",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2123493887771602944"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 557,
+          "impression_count": 30122,
+          "like_count": 3542,
+          "quote_count": 27,
+          "reply_count": 3,
+          "retweet_count": 631
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/BMqbBEzXgi"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUPL07"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2123681612219269615",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123044107547561985/m924ktU3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3047,
+          "following_count": 707,
+          "like_count": 30064,
+          "listed_count": 12,
+          "media_count": 2602,
+          "tweet_count": 29211
+        },
+        "url": "https://t.co/OblpvUPL07",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2013-12-26T06:09:47.000Z",
+        "description": "Artificial Ghost 👻 with no perception🤠 AikoXPunpun 🔥Unblock Me Bitch🔥 Fuck The Club 🔥",
+        "id": "2262404732",
+        "is_identity_verified": false,
+        "location": "Ftc",
+        "most_recent_tweet_id": "2123655985231229024",
+        "name": "Proyectadas para Otakus Gaymers de Closet Inglés",
+        "pinned_tweet_id": "2113812878130049515",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2262404732/1783992844",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121523039254859776/pKy9utRY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 94562,
+          "following_count": 915,
+          "like_count": 47184,
+          "listed_count": 155,
+          "media_count": 86426,
+          "tweet_count": 172704
+        },
+        "url": "",
+        "username": "Waifustep",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

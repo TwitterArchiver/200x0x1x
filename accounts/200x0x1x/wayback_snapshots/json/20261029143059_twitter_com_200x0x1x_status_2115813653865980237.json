@@ -1,0 +1,337 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2115570495269548032"
+      ],
+      "media_source_tweet_id": [
+        "2115570506850336796"
+      ]
+    },
+    "author_id": "1438420916518539267",
+    "conversation_id": "2115813653865980237",
+    "created_at": "2026-10-29T14:30:59.000Z",
+    "display_text_range": [
+      0,
+      40
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T15:30:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115813653865980237"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1875088110683566081",
+          "start": 3,
+          "username": "Kawaiiangel"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/eU9vakxn5u",
+          "end": 40,
+          "expanded_url": "https://x.com/Kawaiiangel/status/2115570506850336796/video/1",
+          "media_key": "13_2115570495269548032",
+          "start": 17,
+          "url": "https://t.co/eU9vakxn5u"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115813653865980237",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "13_2115570495269548032"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 307
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115570506850336796",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Kawaiiangel: https://t.co/eU9vakxn5u"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 7233,
+        "height": 752,
+        "media_key": "13_2115570495269548032",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2115570495269548032/img/7Vc1ilq9Zau7jlHJ.jpg",
+        "public_metrics": {
+          "view_count": 3871
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115570495269548032/vid/avc1/320x334/ByNs8aL9Pj2V3S0D.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115570495269548032/vid/avc1/480x500/3teNwd8sBJdjerfC.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115570495269548032/vid/avc1/720x752/rlOM9GQRAytOWuzE.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2115570495269548032/pl/OT03zWfHQisNAZIK.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2115570495269548032"
+          ],
+          "media_source_tweet_id": [
+            "2115570506850336796"
+          ]
+        },
+        "author_id": "1438420916518539267",
+        "conversation_id": "2115813653865980237",
+        "created_at": "2026-10-29T14:30:59.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T15:30:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115813653865980237"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1875088110683566081",
+              "start": 3,
+              "username": "Kawaiiangel"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/eU9vakxn5u",
+              "end": 40,
+              "expanded_url": "https://x.com/Kawaiiangel/status/2115570506850336796/video/1",
+              "media_key": "13_2115570495269548032",
+              "start": 17,
+              "url": "https://t.co/eU9vakxn5u"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115813653865980237",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2115570495269548032"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 307
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115570506850336796",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Kawaiiangel: https://t.co/eU9vakxn5u"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2115570495269548032"
+          ]
+        },
+        "author_id": "1875088110683566081",
+        "conversation_id": "2115570506850336796",
+        "created_at": "2026-10-28T22:24:48.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T23:24:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115570506850336796"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/eU9vakxn5u",
+              "end": 23,
+              "expanded_url": "https://x.com/Kawaiiangel/status/2115570506850336796/video/1",
+              "media_key": "13_2115570495269548032",
+              "start": 0,
+              "url": "https://t.co/eU9vakxn5u"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115570506850336796",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2115570495269548032"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 187,
+          "impression_count": 8169,
+          "like_count": 1437,
+          "quote_count": 2,
+          "reply_count": 4,
+          "retweet_count": 307
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/eU9vakxn5u"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUPL07"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2115813653865980237",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112141919413547008/3tEx3YUL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2838,
+          "following_count": 684,
+          "like_count": 29517,
+          "listed_count": 10,
+          "media_count": 2593,
+          "tweet_count": 28861
+        },
+        "url": "https://t.co/OblpvUPL07",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-03T07:54:10.000Z",
+        "description": "ピちゃんの最強の兵士 ✟\n生まれ変わった。天使として。 🧬( ⁎ᵕᴗᵕ⁎ )🧬\nこの世界のオタクを救うために。\n(EN/CN/JP/RU) — OK!\n#larptwt",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 84,
+                "start": 76,
+                "tag": "larptwt"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "kangel.net",
+                "end": 23,
+                "expanded_url": "https://kangel.net",
+                "start": 0,
+                "url": "https://t.co/OaXuAV4riM"
+              }
+            ]
+          }
+        },
+        "id": "1875088110683566081",
+        "is_identity_verified": false,
+        "location": "@LarpAngel (YT and Twitch)",
+        "most_recent_tweet_id": "2115776312933814704",
+        "name": "✟🎀OMGKawaiiAngel!!🎀✟",
+        "pinned_tweet_id": "2103329701024436704",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1875088110683566081/1792446221",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2083097522822926338/WDz9AvLo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7265,
+          "following_count": 201,
+          "like_count": 37785,
+          "listed_count": 3,
+          "media_count": 1784,
+          "tweet_count": 8539
+        },
+        "url": "https://t.co/OaXuAV4riM",
+        "username": "Kawaiiangel",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

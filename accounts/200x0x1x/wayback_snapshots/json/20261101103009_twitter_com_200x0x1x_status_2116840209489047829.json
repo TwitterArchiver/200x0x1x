@@ -1,0 +1,314 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2116634599186932063",
+    "created_at": "2026-11-01T10:30:09.000Z",
+    "display_text_range": [
+      24,
+      28
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T11:30:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116840209489047829"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1339901005316694016",
+          "start": 0,
+          "username": "marutsccp"
+        },
+        {
+          "end": 23,
+          "id": "1589997042193108992",
+          "start": 11,
+          "username": "gelberStuhl"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116840209489047829",
+    "in_reply_to_user_id": "1339901005316694016",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116738125191933952",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@marutsccp @gelberStuhl 我不行了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 366,
+        "media_key": "3_2116738120607518720",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWAqGxFW0AA3JlM.jpg",
+        "width": 650
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2116634599186932063",
+        "created_at": "2026-11-01T10:30:09.000Z",
+        "display_text_range": [
+          24,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T11:30:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116840209489047829"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1339901005316694016",
+              "start": 0,
+              "username": "marutsccp"
+            },
+            {
+              "end": 23,
+              "id": "1589997042193108992",
+              "start": 11,
+              "username": "gelberStuhl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116840209489047829",
+        "in_reply_to_user_id": "1339901005316694016",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116738125191933952",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@marutsccp @gelberStuhl 我不行了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116738120607518720"
+          ]
+        },
+        "author_id": "1339901005316694016",
+        "conversation_id": "2116634599186932063",
+        "created_at": "2026-11-01T03:44:30.000Z",
+        "display_text_range": [
+          13,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T04:44:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116738125191933952"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1589997042193108992",
+              "start": 0,
+              "username": "gelberStuhl"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/TKk9pI7xni",
+              "end": 60,
+              "expanded_url": "https://x.com/marutsccp/status/2116738125191933952/photo/1",
+              "media_key": "3_2116738120607518720",
+              "start": 37,
+              "url": "https://t.co/TKk9pI7xni"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116738125191933952",
+        "in_reply_to_user_id": "1589997042193108992",
+        "lang": "no",
+        "media_metadata": [
+          {
+            "media_key": "3_2116738120607518720"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 8,
+          "impression_count": 5780,
+          "like_count": 79,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 8
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116634599186932063",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@gelberStuhl \"heidegger: mulherengo\" https://t.co/TKk9pI7xni"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUPL07"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2116840209489047829",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112141919413547008/3tEx3YUL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2867,
+          "following_count": 688,
+          "like_count": 29603,
+          "listed_count": 10,
+          "media_count": 2595,
+          "tweet_count": 28900
+        },
+        "url": "https://t.co/OblpvUPL07",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-12-18T11:51:18.000Z",
+        "description": "your anger is a gift \nsport club corinthians paulista",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "last.fm/user/maruttas",
+                "end": 23,
+                "expanded_url": "https://www.last.fm/user/maruttas",
+                "start": 0,
+                "url": "https://t.co/cW1Y3Jcgey"
+              }
+            ]
+          }
+        },
+        "id": "1339901005316694016",
+        "is_identity_verified": false,
+        "location": "unesp lindóia",
+        "most_recent_tweet_id": "2116747992376209588",
+        "name": "maruta, o veto ☭",
+        "pinned_tweet_id": "2098458449222750298",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1339901005316694016/1793422570",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116745240526626816/EdRCqAMW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 198,
+          "following_count": 359,
+          "like_count": 17222,
+          "listed_count": 0,
+          "media_count": 2020,
+          "tweet_count": 14746
+        },
+        "url": "https://t.co/cW1Y3Jcgey",
+        "username": "marutsccp",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-11-08T15:03:53.000Z",
+        "description": "O Schmerz, du Alldurchdringer,\ndir bin ich entrungen!\nO Tod, du Allbezwinger,\nnun bist du bezwungen!",
+        "id": "1589997042193108992",
+        "is_identity_verified": false,
+        "location": "Minas Geraes",
+        "most_recent_tweet_id": "2116826416293486845",
+        "name": "Minas-gereiro",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1589997042193108992/1702313356",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1996343458521309185/p5Pc-Wkq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 497,
+          "following_count": 426,
+          "like_count": 9738,
+          "listed_count": 0,
+          "media_count": 1910,
+          "tweet_count": 22884
+        },
+        "url": "",
+        "username": "gelberStuhl",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

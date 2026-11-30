@@ -1,0 +1,173 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2126359923177213952"
+      ]
+    },
+    "author_id": "1438420916518539267",
+    "conversation_id": "2126359928675987605",
+    "created_at": "2026-11-27T16:58:07.000Z",
+    "display_text_range": [
+      0,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T17:58:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2126359928675987605"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/3Xcb7R8urB",
+          "end": 35,
+          "expanded_url": "https://x.com/200x0x1x/status/2126359928675987605/photo/1",
+          "media_key": "3_2126359923177213952",
+          "start": 12,
+          "url": "https://t.co/3Xcb7R8urB"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126359928675987605",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2126359923177213952"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "顺便一提这个就是我苯人 https://t.co/3Xcb7R8urB"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 924,
+        "media_key": "3_2126359923177213952",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYJZFY2a0AAdnut.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126359923177213952"
+          ]
+        },
+        "author_id": "1438420916518539267",
+        "conversation_id": "2126359928675987605",
+        "created_at": "2026-11-27T16:58:07.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T17:58:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126359928675987605"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/3Xcb7R8urB",
+              "end": 35,
+              "expanded_url": "https://x.com/200x0x1x/status/2126359928675987605/photo/1",
+              "media_key": "3_2126359923177213952",
+              "start": 12,
+              "url": "https://t.co/3Xcb7R8urB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126359928675987605",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126359923177213952"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "顺便一提这个就是我苯人 https://t.co/3Xcb7R8urB"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "原来是一个可爱的玉米症BPD女孩啊，就像纱世里一样努力活着呢。好棒好棒",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUQiPF"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2126359928675987605",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126211609320456192/V6eMxmvF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3070,
+          "following_count": 718,
+          "like_count": 30332,
+          "listed_count": 13,
+          "media_count": 2610,
+          "tweet_count": 29394
+        },
+        "url": "https://t.co/OblpvUQiPF",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

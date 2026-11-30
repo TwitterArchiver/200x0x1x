@@ -1,0 +1,283 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2114339989425356800"
+      ]
+    },
+    "author_id": "1438420916518539267",
+    "conversation_id": "2114327445856022924",
+    "created_at": "2026-10-25T12:55:13.000Z",
+    "display_text_range": [
+      13,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T13:55:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114339999223308422"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1343112727720460289",
+          "start": 0,
+          "username": "wwx67751673"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/AnRiDWn1kr",
+          "end": 41,
+          "expanded_url": "https://x.com/200x0x1x/status/2114339999223308422/photo/1",
+          "media_key": "3_2114339989425356800",
+          "start": 18,
+          "url": "https://t.co/AnRiDWn1kr"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114339999223308422",
+    "in_reply_to_user_id": "1343112727720460289",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2114339989425356800"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114337763638268365",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@wwx67751673 差不多吧 https://t.co/AnRiDWn1kr"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2114339989425356800",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVelBKQaAAAGBuy.jpg",
+        "width": 1182
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114339989425356800"
+          ]
+        },
+        "author_id": "1438420916518539267",
+        "conversation_id": "2114327445856022924",
+        "created_at": "2026-10-25T12:55:13.000Z",
+        "display_text_range": [
+          13,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T13:55:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114339999223308422"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1343112727720460289",
+              "start": 0,
+              "username": "wwx67751673"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/AnRiDWn1kr",
+              "end": 41,
+              "expanded_url": "https://x.com/200x0x1x/status/2114339999223308422/photo/1",
+              "media_key": "3_2114339989425356800",
+              "start": 18,
+              "url": "https://t.co/AnRiDWn1kr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114339999223308422",
+        "in_reply_to_user_id": "1343112727720460289",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114339989425356800"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114337763638268365",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@wwx67751673 差不多吧 https://t.co/AnRiDWn1kr"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1343112727720460289",
+        "conversation_id": "2114327445856022924",
+        "created_at": "2026-10-25T12:46:20.000Z",
+        "display_text_range": [
+          10,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T13:46:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114337763638268365"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1438420916518539267",
+              "start": 0,
+              "username": "200x0x1x"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114337763638268365",
+        "in_reply_to_user_id": "1438420916518539267",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114327445856022924",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@200x0x1x 放弃预设的意思咩"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUPL07"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2114339999223308422",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112141919413547008/3tEx3YUL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2802,
+          "following_count": 680,
+          "like_count": 29458,
+          "listed_count": 10,
+          "media_count": 2592,
+          "tweet_count": 28793
+        },
+        "url": "https://t.co/OblpvUPL07",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-12-27T08:33:31.000Z",
+        "description": "追求一个所有人都平静和谐的理想国。已经内部整修7年了，虽然目前依旧是个各个方面的“半吊子”，但感觉自己是个拥有一大堆“工具”的半吊子。",
+        "id": "1343112727720460289",
+        "is_identity_verified": false,
+        "location": "梦境与现实之间",
+        "most_recent_tweet_id": "2114337763638268365",
+        "name": "luv(sic)pt wwx",
+        "pinned_tweet_id": "1763012714610446659",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1343112727720460289/1637590577",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1443855809281028104/447Qn3iN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1274,
+          "following_count": 671,
+          "like_count": 160060,
+          "listed_count": 9,
+          "media_count": 1011,
+          "tweet_count": 36236
+        },
+        "url": "",
+        "username": "wwx67751673",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

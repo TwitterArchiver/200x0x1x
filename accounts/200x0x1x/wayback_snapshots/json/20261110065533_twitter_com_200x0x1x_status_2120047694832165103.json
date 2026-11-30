@@ -1,0 +1,218 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2119900914245058883",
+    "created_at": "2026-11-10T06:55:33.000Z",
+    "display_text_range": [
+      14,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T07:55:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120047694832165103"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1585204178460123138",
+          "start": 0,
+          "username": "sinkingmiser"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120047694832165103",
+    "in_reply_to_user_id": "1585204178460123138",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119900914245058883",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "following",
+    "text": "@sinkingmiser 对"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2119900914245058883",
+        "created_at": "2026-11-10T06:55:33.000Z",
+        "display_text_range": [
+          14,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T07:55:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120047694832165103"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1585204178460123138",
+              "start": 0,
+              "username": "sinkingmiser"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120047694832165103",
+        "in_reply_to_user_id": "1585204178460123138",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119900914245058883",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "following",
+        "text": "@sinkingmiser 对"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1585204178460123138",
+        "conversation_id": "2119900914245058883",
+        "created_at": "2026-11-09T21:12:18.000Z",
+        "display_text_range": [
+          0,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T22:12:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119900914245058883"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2119900914245058883",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 950,
+          "like_count": 27,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 1
+        },
+        "reply_settings": "following",
+        "text": "有人可能忽略了一个基本常识。我不需要你告诉我你不讨厌我。你什么都不是。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUPL07"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2120047694832165103",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119643993877499904/ZqH0AqY__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2946,
+          "following_count": 696,
+          "like_count": 29815,
+          "listed_count": 11,
+          "media_count": 2597,
+          "tweet_count": 29064
+        },
+        "url": "https://t.co/OblpvUPL07",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-10-26T09:39:07.000Z",
+        "description": "暴躁电子宠物 21 LA Bachelor of Fine arts. 𝑪𝒂𝒍𝒊𝒇𝒐𝒓𝒏𝒊𝒂 .DSD Phenotype Hormone Insensitive F 整个加利福尼亚最关爱弱智之人，帮助弱智融入现代社会，帮助健全人融入现实社会，24小时在线治疗弱智",
+        "id": "1585204178460123138",
+        "is_identity_verified": false,
+        "location": "🇺🇸",
+        "most_recent_tweet_id": "2119995467128062125",
+        "name": "🥥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1585204178460123138/1758528483",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119946149645934592/1IslNPex_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5768,
+          "following_count": 848,
+          "like_count": 10002,
+          "listed_count": 34,
+          "media_count": 225,
+          "tweet_count": 1178
+        },
+        "url": "",
+        "username": "sinkingmiser",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

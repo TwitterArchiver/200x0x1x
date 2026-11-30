@@ -1,0 +1,271 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2122326056480669990",
+    "created_at": "2026-11-16T14:20:12.000Z",
+    "display_text_range": [
+      17,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T15:20:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122333921681789264"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1614926957875195904",
+          "start": 0,
+          "username": "StararoundStar1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122333921681789264",
+    "in_reply_to_user_id": "1614926957875195904",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122326056480669990",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@StararoundStar1 支持多发"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 1866,
+        "height": 1280,
+        "media_key": "13_2122326034943287296",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2122326034943287296/img/9SIxyQjWZs62MexO.jpg",
+        "public_metrics": {
+          "view_count": 2
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122326034943287296/vid/avc1/320x568/SrKbLkPsyx4VB9FI.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122326034943287296/vid/avc1/480x852/TbvAQ8EpLWQ_E1Ub.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122326034943287296/vid/avc1/720x1280/OBGGVhsD10o4dBbU.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2122326034943287296/pl/9mBRQXhkqa_bVIF8.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2122326056480669990",
+        "created_at": "2026-11-16T14:20:12.000Z",
+        "display_text_range": [
+          17,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T15:20:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122333921681789264"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1614926957875195904",
+              "start": 0,
+              "username": "StararoundStar1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122333921681789264",
+        "in_reply_to_user_id": "1614926957875195904",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122326056480669990",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@StararoundStar1 支持多发"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2122326034943287296"
+          ]
+        },
+        "author_id": "1614926957875195904",
+        "conversation_id": "2122326056480669990",
+        "created_at": "2026-11-16T13:48:57.000Z",
+        "display_text_range": [
+          0,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T14:48:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122326056480669990"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/NL6lzztQ7N",
+              "end": 58,
+              "expanded_url": "https://x.com/StararoundStar1/status/2122326056480669990/video/1",
+              "media_key": "13_2122326034943287296",
+              "start": 35,
+              "url": "https://t.co/NL6lzztQ7N"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122326056480669990",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2122326034943287296"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 40,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "不来加我跟我玩不跟我点赞的枪毙枪毙通通都枪毙\n｡ﾟ(ﾟ´ω`ﾟ)ﾟ｡ https://t.co/NL6lzztQ7N"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUPL07"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2122333921681789264",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119643993877499904/ZqH0AqY__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2985,
+          "following_count": 709,
+          "like_count": 30000,
+          "listed_count": 12,
+          "media_count": 2600,
+          "tweet_count": 29158
+        },
+        "url": "https://t.co/OblpvUPL07",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-01-16T10:06:35.000Z",
+        "description": "那些忽而现又有时隐而不见的飞",
+        "id": "1614926957875195904",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122326056480669990",
+        "name": "Solaris",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1614926957875195904/1794367914",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120368681909968896/qgQqUbmH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 16,
+          "following_count": 15,
+          "like_count": 61,
+          "listed_count": 0,
+          "media_count": 9,
+          "tweet_count": 16
+        },
+        "url": "",
+        "username": "StararoundStar1",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

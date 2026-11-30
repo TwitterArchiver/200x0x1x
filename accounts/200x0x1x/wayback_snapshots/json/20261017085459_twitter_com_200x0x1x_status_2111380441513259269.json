@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2111336816108540290",
+    "created_at": "2026-10-17T08:54:59.000Z",
+    "display_text_range": [
+      17,
+      136
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T09:54:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111380441513259269"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1386186385183281153",
+          "start": 0,
+          "username": "LFK22ioAwXdladJ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111380441513259269",
+    "in_reply_to_user_id": "1386186385183281153",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111378277189427511",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@LFK22ioAwXdladJ 问题是马尔福在原著中的性格塑造是很复杂的，不是什么“金毛傲娇大小姐”这种在日漫中格外泛滥的原型。他们所做的只是把一种烂大街的角色原型套用到马尔福身上，本质上是因为他们缺乏对角色性格的理解，缺乏审美和想象力导致的，这就是因为他们看日漫看多了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2111336816108540290",
+        "created_at": "2026-10-17T08:54:59.000Z",
+        "display_text_range": [
+          17,
+          136
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T09:54:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111380441513259269"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1386186385183281153",
+              "start": 0,
+              "username": "LFK22ioAwXdladJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111380441513259269",
+        "in_reply_to_user_id": "1386186385183281153",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111378277189427511",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LFK22ioAwXdladJ 问题是马尔福在原著中的性格塑造是很复杂的，不是什么“金毛傲娇大小姐”这种在日漫中格外泛滥的原型。他们所做的只是把一种烂大街的角色原型套用到马尔福身上，本质上是因为他们缺乏对角色性格的理解，缺乏审美和想象力导致的，这就是因为他们看日漫看多了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1386186385183281153",
+        "conversation_id": "2111336816108540290",
+        "created_at": "2026-10-17T08:46:23.000Z",
+        "display_text_range": [
+          10,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T09:46:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111378277189427511"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1438420916518539267",
+              "start": 0,
+              "username": "200x0x1x"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111378277189427511",
+        "in_reply_to_user_id": "1438420916518539267",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111336816108540290",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@200x0x1x 其实无论百合还是blcp，我一直都吃傲娇攻来着……金毛傲娇右位这个概念确实过时了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUPL07"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2111380441513259269",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110991119513538560/Oc_2atgw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2679,
+          "following_count": 681,
+          "like_count": 29269,
+          "listed_count": 10,
+          "media_count": 2581,
+          "tweet_count": 28579
+        },
+        "url": "https://t.co/OblpvUPL07",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-04-25T05:12:53.000Z",
+        "description": "⊹ ⋆ ̩̩͙  ♡ ✞⋆ ̩̩͙  ‿̥̣‿̣̥̣̇‿̥̣୨2026\n୧‿̥̣‿̣̥̣̇‿̥̣୨୧✞ ⋆ ̩̩͙  ♡  ✞ ⋆ ̩̩͙ ⊹",
+        "id": "1386186385183281153",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111378277189427511",
+        "name": "_Raphael_",
+        "pinned_tweet_id": "1388430157476622345",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1386186385183281153/1792199427",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111263536483827712/grh3xrLw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 0,
+          "following_count": 76,
+          "like_count": 715,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 41
+        },
+        "url": "",
+        "username": "LFK22ioAwXdladJ",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

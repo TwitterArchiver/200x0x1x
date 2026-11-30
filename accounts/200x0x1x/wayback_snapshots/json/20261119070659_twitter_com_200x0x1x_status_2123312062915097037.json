@@ -1,0 +1,278 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "1959189558148616633",
+    "created_at": "2026-11-19T07:06:59.000Z",
+    "display_text_range": [
+      28,
+      97
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T08:06:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123312062915097037"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1675335488528617472",
+          "start": 0,
+          "username": "qpalskwo2024"
+        },
+        {
+          "end": 27,
+          "id": "1628358190655246338",
+          "start": 14,
+          "username": "SNzhende2007"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123312062915097037",
+    "in_reply_to_user_id": "1675335488528617472",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123304532797243731",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@qpalskwo2024 @SNzhende2007 你对这个有概念吗。灭烟按上去本来就是马上就熄灭了的好不，什么叫用唾液灭了，舌头上神经那么密集估计很痛吧，你没试过可别瞎忽悠人，不然我都信了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "1959189558148616633",
+        "created_at": "2026-11-19T07:06:59.000Z",
+        "display_text_range": [
+          28,
+          97
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T08:06:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123312062915097037"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1675335488528617472",
+              "start": 0,
+              "username": "qpalskwo2024"
+            },
+            {
+              "end": 27,
+              "id": "1628358190655246338",
+              "start": 14,
+              "username": "SNzhende2007"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123312062915097037",
+        "in_reply_to_user_id": "1675335488528617472",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123304532797243731",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@qpalskwo2024 @SNzhende2007 你对这个有概念吗。灭烟按上去本来就是马上就熄灭了的好不，什么叫用唾液灭了，舌头上神经那么密集估计很痛吧，你没试过可别瞎忽悠人，不然我都信了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1675335488528617472",
+        "conversation_id": "1959189558148616633",
+        "created_at": "2026-11-19T06:37:04.000Z",
+        "display_text_range": [
+          24,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T07:37:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123304532797243731"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1438420916518539267",
+              "start": 0,
+              "username": "200x0x1x"
+            },
+            {
+              "end": 23,
+              "id": "1628358190655246338",
+              "start": 10,
+              "username": "SNzhende2007"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123304532797243731",
+        "in_reply_to_user_id": "1438420916518539267",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123301636609397239",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@200x0x1x @SNzhende2007 用唾液灭了就不痛了，甚至有点好玩"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUPL07"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2123312062915097037",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123044107547561985/m924ktU3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2973,
+          "following_count": 704,
+          "like_count": 30086,
+          "listed_count": 12,
+          "media_count": 2602,
+          "tweet_count": 29193
+        },
+        "url": "https://t.co/OblpvUPL07",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-02T02:48:58.000Z",
+        "description": "真纯良",
+        "id": "1675335488528617472",
+        "is_identity_verified": false,
+        "location": "Hong Kong",
+        "most_recent_tweet_id": "2123304532797243731",
+        "name": "霄",
+        "pinned_tweet_id": "1850309532578423241",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1675335488528617472/1717852872",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1755969830271041536/5pNOoC2w_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 41,
+          "following_count": 310,
+          "like_count": 2089,
+          "listed_count": 0,
+          "media_count": 85,
+          "tweet_count": 559
+        },
+        "url": "",
+        "username": "qpalskwo2024",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-02-22T11:37:28.000Z",
+        "description": "她/祂/07/sub/虐腹/trans women/lesfem/(g/acc)",
+        "id": "1628358190655246338",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123234912748851495",
+        "name": "𝖟𝖍𝖊𝖓𝖉𝖊⚢",
+        "pinned_tweet_id": "2020400281704624605",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1628358190655246338/1718340966",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1762302331314667520/gTSuaeNo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2815,
+          "following_count": 276,
+          "like_count": 12036,
+          "listed_count": 3,
+          "media_count": 412,
+          "tweet_count": 2916
+        },
+        "url": "",
+        "username": "SNzhende2007",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

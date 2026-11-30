@@ -1,0 +1,441 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2119813308899578040",
+    "created_at": "2026-11-10T15:24:32.000Z",
+    "display_text_range": [
+      25,
+      29
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T16:24:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120175785969627471"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1608688919058464773",
+          "start": 0,
+          "username": "Fries_Alt"
+        },
+        {
+          "end": 24,
+          "id": "1619947482343157760",
+          "start": 11,
+          "username": "guhh65534615"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120175785969627471",
+    "in_reply_to_user_id": "1608688919058464773",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119813308899578040",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Fries_Alt @guhh65534615 笑死我了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2119813308899578040",
+        "created_at": "2026-11-10T15:24:32.000Z",
+        "display_text_range": [
+          25,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T16:24:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120175785969627471"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1608688919058464773",
+              "start": 0,
+              "username": "Fries_Alt"
+            },
+            {
+              "end": 24,
+              "id": "1619947482343157760",
+              "start": 11,
+              "username": "guhh65534615"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120175785969627471",
+        "in_reply_to_user_id": "1608688919058464773",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119813308899578040",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Fries_Alt @guhh65534615 笑死我了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1608688919058464773",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to automobile, spacecraft, aircraft and boat manufacturing",
+              "id": "1557696420500541440",
+              "name": "Automotive, Aircraft & Boat Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Science",
+              "id": "854692455005921281",
+              "name": "Science"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Space and astronomy",
+              "id": "847899255880564736",
+              "name": "Space"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1291447199595782144",
+              "name": "United States politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1357372374941790208",
+              "name": "Solar System"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          },
+          {
+            "domain": {
+              "description": "for all fields of study, e.g., futurology, microbiology ",
+              "id": "164",
+              "name": "Fields of study"
+            },
+            "entity": {
+              "description": "Science",
+              "id": "854692455005921281",
+              "name": "Science"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Society",
+              "id": "847896364256067584",
+              "name": "Society"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Marriage",
+              "id": "847896538105782272",
+              "name": "Marriage"
+            }
+          }
+        ],
+        "conversation_id": "2119813308899578040",
+        "created_at": "2026-11-09T15:24:11.000Z",
+        "display_text_range": [
+          0,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T16:24:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119813308899578040"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/xenocosmograph…",
+              "end": 45,
+              "expanded_url": "https://twitter.com/xenocosmography/status/2119728029744427297",
+              "start": 22,
+              "url": "https://t.co/U8gS54fIDi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119813308899578040",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 467,
+          "like_count": 14,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119728029744427297",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "尼克兰德到底潮酷在哪里，这不纯纯大撒比吗？ https://t.co/U8gS54fIDi"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUPL07"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2120175785969627471",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119643993877499904/ZqH0AqY__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2951,
+          "following_count": 698,
+          "like_count": 29843,
+          "listed_count": 11,
+          "media_count": 2597,
+          "tweet_count": 29084
+        },
+        "url": "https://t.co/OblpvUPL07",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-12-30T04:58:47.000Z",
+        "description": "保卫神棍的胡言乱语 大号：@Fries1919115｜Discord: https://t.co/DxslDyIfYP\nMatters：https://t.co/pKVcSOazN7",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 26,
+                "start": 13,
+                "username": "Fries1919115"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "discord.gg/VbyEusQTHS",
+                "end": 59,
+                "expanded_url": "https://discord.gg/VbyEusQTHS",
+                "start": 36,
+                "url": "https://t.co/DxslDyIfYP"
+              },
+              {
+                "display_url": "matters.town/@fries1919115",
+                "end": 91,
+                "expanded_url": "https://matters.town/@fries1919115",
+                "start": 68,
+                "url": "https://t.co/pKVcSOazN7"
+              }
+            ]
+          }
+        },
+        "id": "1608688919058464773",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120171800487502183",
+        "name": "JustFries",
+        "pinned_tweet_id": "1834360945239556292",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1608688919058464773/1699411341",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1693068857252966400/tuK2xgFd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 157,
+          "following_count": 76,
+          "like_count": 5335,
+          "listed_count": 3,
+          "media_count": 336,
+          "tweet_count": 2306
+        },
+        "url": "",
+        "username": "Fries_Alt",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-01-30T06:36:16.000Z",
+        "description": "他/He/him‖共产主义就是自由时间，别无其他‖互联网精神美洲原住民‖No Anarchist，But the Anarch‖我们是毛主席脚下的坚冰‖悖论不应仅提供统治的基础，它还应行使统治‖哥林多前书4:4‖不存之物何其多‖只想在网络上玩的开心\n可爱同志：@quancm172081",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 143,
+                "start": 130,
+                "username": "quancm172081"
+              }
+            ]
+          }
+        },
+        "id": "1619947482343157760",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120139763315343517",
+        "name": "狗蛤蛤",
+        "pinned_tweet_id": "1834562142345031938",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1619947482343157760/1793776262",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2038090347079725056/94gU_P0r_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 736,
+          "following_count": 1017,
+          "like_count": 26626,
+          "listed_count": 3,
+          "media_count": 287,
+          "tweet_count": 3308
+        },
+        "url": "",
+        "username": "guhh65534615",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

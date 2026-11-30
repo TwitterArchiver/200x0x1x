@@ -1,0 +1,153 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      }
+    ],
+    "conversation_id": "2120163305180299315",
+    "created_at": "2026-11-10T14:34:57.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T15:34:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2120163305180299315"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2120163305180299315",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {},
+      "text": "“苏的生命过于短暂，而且已离我越来越远，那些酒精、尖厉的笑声、毫不节制的性欲、她的情人的平庸而怪异的面容都消失了。随同那个年代，仆欧和买办摩肩接踵，大楼的色泽和最初的装潢，那潮湿寒冷的冬季，洋泾浜英语，私人电台播送的肥皂广告，电影和剧社，有轨电车的铃声，逸闻趣事，全都变成了追忆的对象，而它的中心，就是苏的形象，激烈但是不为人知，它是秘密的和私人的，深陷在遗忘之中，只是向我展放。越来越像是镜中景象，冷漠，散漫，次要，在她的故事中没有诺言，如果你为此忧伤，那就永远忧伤。”"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "“苏的生命过于短暂，而且已离我越来越远，那些酒精、尖厉的笑声、毫不节制的性欲、她的情人的平庸而怪异的面容都消失了。随同那个年代，仆欧和买办摩肩接踵，大楼的色泽和最初的装潢，那潮湿寒冷的冬季，洋泾浜英语，私人电台播送的肥皂广告，电影和剧社，有轨电车的铃声，逸闻趣事，全都变成了追忆的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          }
+        ],
+        "conversation_id": "2120163305180299315",
+        "created_at": "2026-11-10T14:34:57.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T15:34:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120163305180299315"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2120163305180299315",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "“苏的生命过于短暂，而且已离我越来越远，那些酒精、尖厉的笑声、毫不节制的性欲、她的情人的平庸而怪异的面容都消失了。随同那个年代，仆欧和买办摩肩接踵，大楼的色泽和最初的装潢，那潮湿寒冷的冬季，洋泾浜英语，私人电台播送的肥皂广告，电影和剧社，有轨电车的铃声，逸闻趣事，全都变成了追忆的对象，而它的中心，就是苏的形象，激烈但是不为人知，它是秘密的和私人的，深陷在遗忘之中，只是向我展放。越来越像是镜中景象，冷漠，散漫，次要，在她的故事中没有诺言，如果你为此忧伤，那就永远忧伤。”"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "“苏的生命过于短暂，而且已离我越来越远，那些酒精、尖厉的笑声、毫不节制的性欲、她的情人的平庸而怪异的面容都消失了。随同那个年代，仆欧和买办摩肩接踵，大楼的色泽和最初的装潢，那潮湿寒冷的冬季，洋泾浜英语，私人电台播送的肥皂广告，电影和剧社，有轨电车的铃声，逸闻趣事，全都变成了追忆的"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUPL07"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2120163305180299315",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119643993877499904/ZqH0AqY__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2949,
+          "following_count": 698,
+          "like_count": 29838,
+          "listed_count": 11,
+          "media_count": 2597,
+          "tweet_count": 29082
+        },
+        "url": "https://t.co/OblpvUPL07",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

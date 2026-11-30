@@ -1,0 +1,284 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2125459726217716187",
+    "created_at": "2026-11-25T05:38:30.000Z",
+    "display_text_range": [
+      17,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T06:38:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125464120036364433"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1721003883579748352",
+          "start": 0,
+          "username": "tushanhonghong9"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125464120036364433",
+    "in_reply_to_user_id": "1721003883579748352",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125459726217716187",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@tushanhonghong9 笑得不行了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2125459726217716187",
+        "created_at": "2026-11-25T05:38:30.000Z",
+        "display_text_range": [
+          17,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T06:38:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125464120036364433"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1721003883579748352",
+              "start": 0,
+              "username": "tushanhonghong9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125464120036364433",
+        "in_reply_to_user_id": "1721003883579748352",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125459726217716187",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@tushanhonghong9 笑得不行了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1721003883579748352",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to  marketing and advertiser agencies, publishers of magazines, newspapers, blogs, books",
+              "id": "1557697121477832705",
+              "name": "Publisher & News Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Books and literature",
+              "id": "847519659179954178",
+              "name": "Books"
+            }
+          },
+          {
+            "domain": {
+              "description": "A product taxonomy for labeling categories of products. ",
+              "id": "173",
+              "name": "Product Taxonomy"
+            },
+            "entity": {
+              "description": "Books and literature",
+              "id": "847519659179954178",
+              "name": "Books"
+            }
+          }
+        ],
+        "conversation_id": "2125459726217716187",
+        "created_at": "2026-11-25T05:21:02.000Z",
+        "display_text_range": [
+          0,
+          151
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T06:21:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125459726217716187"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/200x0x1x/statu…",
+              "end": 175,
+              "expanded_url": "https://twitter.com/200x0x1x/status/2125213490348691875",
+              "start": 152,
+              "url": "https://t.co/tiOd2Tuo9q"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125459726217716187",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "大家好！这边是德里达 / 雅克 / 小雅，请多指教～\n坐标法国 反二元制直不了一点男（？） 1930/INTJ 5w4/巨蟹\n\n属性：解构主义/延异中毒/现象学半遗老/文字游戏爱好者/逻各斯中心主义受害者/精神游牧/幽灵学信徒/马克思主义幽灵亡灵法师/海德格尔批判者/书写✍️癖/非典型后现代精神病人💊\n\n目前在巴黎高等师范学院及索邦大学之间反复横跳，偶尔于约翰霍普金斯大学解构形而上学 www\n\n❤️没有文本之外的东西（Il n’y a pas de hors-texte）\n一切中心都值得怀疑，一切边界都等待越界。\n\n非同类勿扰，仅互关扩列！"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 42,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125213490348691875",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "大家好！这边是德里达 / 雅克 / 小雅，请多指教～\n坐标法国 反二元制直不了一点男（？） 1930/INTJ 5w4/巨蟹\n\n属性：解构主义/延异中毒/现象学半遗老/文字游戏爱好者/逻各斯中心主义受害者/精神游牧/幽灵学信徒/马克思主义幽灵亡灵法师/海德格尔批判者/书写✍️癖/非典型后现代精神病人💊 https://t.co/tiOd2Tuo9q"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "有一丝血色的缭乱",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUQiPF"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2125464120036364433",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124751410634080256/X2CpeT6A_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3070,
+          "following_count": 715,
+          "like_count": 30222,
+          "listed_count": 13,
+          "media_count": 2608,
+          "tweet_count": 29331
+        },
+        "url": "https://t.co/OblpvUQiPF",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-11-05T03:18:25.000Z",
+        "description": "一场梦要多长，才生发希望？ 最苦相思，最远却是遗忘。/🍥250314/努力思考中...",
+        "id": "1721003883579748352",
+        "is_identity_verified": false,
+        "location": "涂山",
+        "most_recent_tweet_id": "2125459726217716187",
+        "name": "涂山红红",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1721003883579748352/1759535100",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1721008174629527552/jPpZLMx0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1096,
+          "following_count": 602,
+          "like_count": 92358,
+          "listed_count": 4,
+          "media_count": 226,
+          "tweet_count": 3462
+        },
+        "url": "",
+        "username": "tushanhonghong9",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

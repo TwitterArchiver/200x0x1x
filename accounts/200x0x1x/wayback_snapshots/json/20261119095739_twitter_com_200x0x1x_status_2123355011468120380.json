@@ -1,0 +1,333 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2123355011468120380",
+    "created_at": "2026-11-19T09:57:39.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T10:57:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123355011468120380"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "161238491",
+          "start": 3,
+          "username": "culturainquieta"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123355011468120380",
+    "lang": "es",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 36
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123003158855307467",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @culturainquieta: «De la restricción nace la libertad» 🏠\n\n📹: Por Foam Sweet Foam, un proyecto digital de danza contemporánea, y teatro c…"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 12699,
+        "height": 720,
+        "media_key": "13_2123002769275568129",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2123002769275568129/img/cwIZ0tumr7YJgKB3.jpg",
+        "public_metrics": {
+          "view_count": 4865
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 288000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123002769275568129/vid/avc1/360x270/zyLpDLEdUnTCSnM8.mp4?tag=14"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123002769275568129/vid/avc1/480x360/NzB00dx15scTj9CR.mp4?tag=14"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123002769275568129/vid/avc1/960x720/6jSAS016QOryT2hl.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2123002769275568129/pl/wcz6bke2p3VxVaHN.m3u8?tag=14"
+          }
+        ],
+        "width": 960
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2123355011468120380",
+        "created_at": "2026-11-19T09:57:39.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T10:57:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123355011468120380"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "161238491",
+              "start": 3,
+              "username": "culturainquieta"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123355011468120380",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 36
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123003158855307467",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @culturainquieta: «De la restricción nace la libertad» 🏠\n\n📹: Por Foam Sweet Foam, un proyecto digital de danza contemporánea, y teatro c…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2123002769275568129"
+          ]
+        },
+        "author_id": "161238491",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A category for a musical style, like Pop, Rock, or Rap",
+              "id": "55",
+              "name": "Music Genre"
+            },
+            "entity": {
+              "description": "Classical",
+              "id": "849674563310862337",
+              "name": "Classical music"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Music and radio",
+              "id": "847524658970636288",
+              "name": "Music"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Classical",
+              "id": "849674563310862337",
+              "name": "Classical music"
+            }
+          }
+        ],
+        "conversation_id": "2123003158855307467",
+        "created_at": "2026-11-18T10:39:31.000Z",
+        "display_text_range": [
+          0,
+          237
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T11:39:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123003158855307467"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/FhKsYwpHH8",
+              "end": 261,
+              "expanded_url": "https://x.com/culturainquieta/status/2123003158855307467/video/1",
+              "media_key": "13_2123002769275568129",
+              "start": 238,
+              "url": "https://t.co/FhKsYwpHH8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123003158855307467",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "13_2123002769275568129"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 100,
+          "impression_count": 9804,
+          "like_count": 220,
+          "quote_count": 2,
+          "reply_count": 0,
+          "retweet_count": 36
+        },
+        "reply_settings": "everyone",
+        "text": "«De la restricción nace la libertad» 🏠\n\n📹: Por Foam Sweet Foam, un proyecto digital de danza contemporánea, y teatro creado por el colectivo coreográfico francés Third Skin Collective.\n\n🎧: Debussy: Suite bergamasque, L.75 3.Clair de lune https://t.co/FhKsYwpHH8"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUPL07"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2123355011468120380",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123044107547561985/m924ktU3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2981,
+          "following_count": 705,
+          "like_count": 30094,
+          "listed_count": 12,
+          "media_count": 2602,
+          "tweet_count": 29199
+        },
+        "url": "https://t.co/OblpvUPL07",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-06-30T09:56:07.000Z",
+        "description": "Cultura Inquieta, tu dosis diaria de creatividad, arte e inspiración",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "culturainquieta.com",
+                "end": 23,
+                "expanded_url": "https://culturainquieta.com",
+                "start": 0,
+                "url": "https://t.co/w8eLAnQbMQ"
+              }
+            ]
+          }
+        },
+        "id": "161238491",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123003158855307467",
+        "name": "Cultura Inquieta",
+        "pinned_tweet_id": "2116490941661868088",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/161238491/1706103007",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1750136133764136960/zKcVUJSz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 170349,
+          "following_count": 218,
+          "like_count": 23846,
+          "listed_count": 1722,
+          "media_count": 18728,
+          "tweet_count": 33374
+        },
+        "url": "https://t.co/w8eLAnQbMQ",
+        "username": "culturainquieta",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,288 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2116625242105733142",
+    "created_at": "2026-11-01T06:35:40.000Z",
+    "display_text_range": [
+      8,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T07:35:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116781198173467012"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "1994385940522192896",
+          "start": 0,
+          "username": "IfLab_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116781198173467012",
+    "in_reply_to_user_id": "1994385940522192896",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116627019538583558",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@IfLab_ 尼采是对的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2116625242105733142",
+        "created_at": "2026-11-01T06:35:40.000Z",
+        "display_text_range": [
+          8,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T07:35:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116781198173467012"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "1994385940522192896",
+              "start": 0,
+              "username": "IfLab_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116781198173467012",
+        "in_reply_to_user_id": "1994385940522192896",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116627019538583558",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@IfLab_ 尼采是对的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1994385940522192896",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Philosophy",
+              "id": "1047111740322865153",
+              "name": "Philosophy"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Philosophy",
+              "id": "1047111740322865153",
+              "name": "Philosophy"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1278093262406815744",
+              "name": "Fields of study"
+            }
+          }
+        ],
+        "conversation_id": "2116625242105733142",
+        "created_at": "2026-10-31T20:23:01.000Z",
+        "display_text_range": [
+          0,
+          133
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T21:23:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116627019538583558"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2116627019538583558",
+        "in_reply_to_user_id": "1994385940522192896",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 159,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116625242105733142",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "啥哲学都不想之后好转了一点，之后进社会拼命被摩擦，然后读到manifesto，深受鼓舞，之后了解马克思发现他读过卢梭读过康德黑格尔，了解他们的时代背景，他之后又是二战，革命的多次失败，然后是法兰克福学派和后现代，现在我觉得我不怕读到尼采了，因为或许尼采很多说的是对的"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUPL07"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2116781198173467012",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112141919413547008/3tEx3YUL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2864,
+          "following_count": 687,
+          "like_count": 29584,
+          "listed_count": 10,
+          "media_count": 2594,
+          "tweet_count": 28892
+        },
+        "url": "https://t.co/OblpvUPL07",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2025-11-28T12:41:01.000Z",
+        "description": "he/any\noc art achieve+stuff\n@cry57881",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 37,
+                "start": 28,
+                "username": "cry57881"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "gasoline451.straw.page",
+                "end": 23,
+                "expanded_url": "https://gasoline451.straw.page/",
+                "start": 0,
+                "url": "https://t.co/jTAA7cuU7w"
+              }
+            ]
+          }
+        },
+        "id": "1994385940522192896",
+        "is_identity_verified": false,
+        "location": "i'll see you there. 🏳️‍⚧️",
+        "most_recent_tweet_id": "2116780071876771967",
+        "name": "it felt like a banishment",
+        "pinned_tweet_id": "2093231946524459180",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1994385940522192896/1790285765",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103233960637550592/Ja9bs8ow_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 50,
+          "following_count": 76,
+          "like_count": 5458,
+          "listed_count": 1,
+          "media_count": 61,
+          "tweet_count": 1884
+        },
+        "url": "https://t.co/jTAA7cuU7w",
+        "username": "IfLab_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

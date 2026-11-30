@@ -1,0 +1,402 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "id": "1885840494292254721",
+          "name": "Charlie XCX"
+        }
+      },
+      {
+        "domain": {
+          "description": "A musician in the world, like Adele or Bob Dylan",
+          "id": "54",
+          "name": "Musician"
+        },
+        "entity": {
+          "id": "1885840494292254721",
+          "name": "Charlie XCX"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "1129090662622588930",
+          "name": "Psychology"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1129090662622588930",
+          "name": "Psychology"
+        }
+      },
+      {
+        "domain": {
+          "description": "for all fields of study, e.g., futurology, microbiology ",
+          "id": "164",
+          "name": "Fields of study"
+        },
+        "entity": {
+          "id": "1129090662622588930",
+          "name": "Psychology"
+        }
+      }
+    ],
+    "conversation_id": "2124728509834911811",
+    "created_at": "2026-11-23T04:55:26.000Z",
+    "display_text_range": [
+      0,
+      8
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T05:55:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124728509834911811"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/jeuneflaneur_/…",
+          "end": 32,
+          "expanded_url": "https://twitter.com/jeuneflaneur_/status/2124366018974027886",
+          "start": 9,
+          "url": "https://t.co/WhxawNcEBD"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124728509834911811",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124366018974027886",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "姐妹删了让我发吧 https://t.co/WhxawNcEBD"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1885840494292254721",
+              "name": "Charlie XCX"
+            }
+          },
+          {
+            "domain": {
+              "description": "A musician in the world, like Adele or Bob Dylan",
+              "id": "54",
+              "name": "Musician"
+            },
+            "entity": {
+              "id": "1885840494292254721",
+              "name": "Charlie XCX"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "1129090662622588930",
+              "name": "Psychology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1129090662622588930",
+              "name": "Psychology"
+            }
+          },
+          {
+            "domain": {
+              "description": "for all fields of study, e.g., futurology, microbiology ",
+              "id": "164",
+              "name": "Fields of study"
+            },
+            "entity": {
+              "id": "1129090662622588930",
+              "name": "Psychology"
+            }
+          }
+        ],
+        "conversation_id": "2124728509834911811",
+        "created_at": "2026-11-23T04:55:26.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T05:55:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124728509834911811"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/jeuneflaneur_/…",
+              "end": 32,
+              "expanded_url": "https://twitter.com/jeuneflaneur_/status/2124366018974027886",
+              "start": 9,
+              "url": "https://t.co/WhxawNcEBD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124728509834911811",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124366018974027886",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "姐妹删了让我发吧 https://t.co/WhxawNcEBD"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1290005746986504197",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1885840494292254721",
+              "name": "Charlie XCX"
+            }
+          },
+          {
+            "domain": {
+              "description": "A musician in the world, like Adele or Bob Dylan",
+              "id": "54",
+              "name": "Musician"
+            },
+            "entity": {
+              "id": "1885840494292254721",
+              "name": "Charlie XCX"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "1129090662622588930",
+              "name": "Psychology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1129090662622588930",
+              "name": "Psychology"
+            }
+          },
+          {
+            "domain": {
+              "description": "for all fields of study, e.g., futurology, microbiology ",
+              "id": "164",
+              "name": "Fields of study"
+            },
+            "entity": {
+              "id": "1129090662622588930",
+              "name": "Psychology"
+            }
+          }
+        ],
+        "conversation_id": "2124366018974027886",
+        "created_at": "2026-11-22T04:55:02.000Z",
+        "display_text_range": [
+          0,
+          212
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T05:55:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124366018974027886"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2124366018974027886",
+        "lang": "fr",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 128,
+          "impression_count": 41721,
+          "like_count": 4054,
+          "quote_count": 20,
+          "reply_count": 13,
+          "retweet_count": 482
+        },
+        "reply_settings": "everyone",
+        "text": "freud en 1880 il a pris 10x plus de coke que charlie xcx et au lieu de faire brat il a juste mis toute la misogynie du monde dans un courant de pensée qui influence encore la psychologie francaise en 2026 😹😹😹😹😹😹😹"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUPL07"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2124728509834911811",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123044107547561985/m924ktU3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3058,
+          "following_count": 713,
+          "like_count": 30155,
+          "listed_count": 12,
+          "media_count": 2605,
+          "tweet_count": 29278
+        },
+        "url": "https://t.co/OblpvUPL07",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-08-02T19:25:19.000Z",
+        "description": "jeune metisse plus ou moins ambitieux et pas trop vicieux\n\njf dla musique aussi###",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/lexde_1",
+                "end": 23,
+                "expanded_url": "http://linktr.ee/lexde_1",
+                "start": 0,
+                "url": "https://t.co/rRz8Ft12S3"
+              }
+            ]
+          }
+        },
+        "id": "1290005746986504197",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124686517465735590",
+        "name": "jeune flâneur 😴🍃😋",
+        "pinned_tweet_id": "2117668697389297691",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1290005746986504197/1778348837",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100705046497239040/xkinrC0J_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1034,
+          "following_count": 407,
+          "like_count": 237877,
+          "listed_count": 0,
+          "media_count": 2497,
+          "tweet_count": 33234
+        },
+        "url": "https://t.co/rRz8Ft12S3",
+        "username": "jeuneflaneur_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

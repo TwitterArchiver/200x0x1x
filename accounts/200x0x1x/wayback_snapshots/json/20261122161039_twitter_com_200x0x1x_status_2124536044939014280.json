@@ -1,0 +1,267 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2124535214282309932",
+    "created_at": "2026-11-22T16:10:39.000Z",
+    "display_text_range": [
+      17,
+      31
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T17:10:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124536044939014280"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1614926957875195904",
+          "start": 0,
+          "username": "StararoundStar1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124536044939014280",
+    "in_reply_to_user_id": "1614926957875195904",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124535214282309932",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@StararoundStar1 妖精，放过咪爹吧，我替它受苦"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1599,
+        "media_key": "3_2124535191993778176",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXvdgDebAAAge_Z.jpg",
+        "width": 1080
+      },
+      {
+        "height": 871,
+        "media_key": "3_2124535206405398528",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXvdg5Ka4AAkLNl.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2124535214282309932",
+        "created_at": "2026-11-22T16:10:39.000Z",
+        "display_text_range": [
+          17,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T17:10:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124536044939014280"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1614926957875195904",
+              "start": 0,
+              "username": "StararoundStar1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124536044939014280",
+        "in_reply_to_user_id": "1614926957875195904",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124535214282309932",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@StararoundStar1 妖精，放过咪爹吧，我替它受苦"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124535191993778176",
+            "3_2124535206405398528"
+          ]
+        },
+        "author_id": "1614926957875195904",
+        "conversation_id": "2124535214282309932",
+        "created_at": "2026-11-22T16:07:21.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T17:07:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124535214282309932"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/opanbLDWpR",
+              "end": 23,
+              "expanded_url": "https://x.com/StararoundStar1/status/2124535214282309932/photo/1",
+              "media_key": "3_2124535191993778176",
+              "start": 0,
+              "url": "https://t.co/opanbLDWpR"
+            },
+            {
+              "display_url": "pic.x.com/opanbLDWpR",
+              "end": 23,
+              "expanded_url": "https://x.com/StararoundStar1/status/2124535214282309932/photo/2",
+              "media_key": "3_2124535206405398528",
+              "start": 0,
+              "url": "https://t.co/opanbLDWpR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124535214282309932",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2124535191993778176"
+          },
+          {
+            "media_key": "3_2124535206405398528"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/opanbLDWpR"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUPL07"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2124536044939014280",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123044107547561985/m924ktU3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3059,
+          "following_count": 712,
+          "like_count": 30152,
+          "listed_count": 12,
+          "media_count": 2605,
+          "tweet_count": 29269
+        },
+        "url": "https://t.co/OblpvUPL07",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-01-16T10:06:35.000Z",
+        "description": "那些忽而现又有时隐而不见的飞",
+        "id": "1614926957875195904",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124535214282309932",
+        "name": "Solaris",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1614926957875195904/1794367914",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124006608703537152/_U0K7Xoz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 18,
+          "following_count": 18,
+          "like_count": 89,
+          "listed_count": 0,
+          "media_count": 11,
+          "tweet_count": 23
+        },
+        "url": "",
+        "username": "StararoundStar1",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

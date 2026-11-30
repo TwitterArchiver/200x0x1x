@@ -1,0 +1,289 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2116560522673885368",
+    "created_at": "2026-11-01T04:48:39.000Z",
+    "display_text_range": [
+      29,
+      37
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T05:48:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116754269366038928"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1343112727720460289",
+          "start": 0,
+          "username": "wwx67751673"
+        },
+        {
+          "end": 28,
+          "id": "1674573295797129217",
+          "start": 13,
+          "username": "Nacionalista43"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116754269366038928",
+    "in_reply_to_user_id": "1343112727720460289",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116685715841097886",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@wwx67751673 @Nacionalista43 女生穿这个夯完了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2116560522673885368",
+        "created_at": "2026-11-01T04:48:39.000Z",
+        "display_text_range": [
+          29,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T05:48:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116754269366038928"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1343112727720460289",
+              "start": 0,
+              "username": "wwx67751673"
+            },
+            {
+              "end": 28,
+              "id": "1674573295797129217",
+              "start": 13,
+              "username": "Nacionalista43"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116754269366038928",
+        "in_reply_to_user_id": "1343112727720460289",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116685715841097886",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@wwx67751673 @Nacionalista43 女生穿这个夯完了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1343112727720460289",
+        "conversation_id": "2116560522673885368",
+        "created_at": "2026-11-01T00:16:15.000Z",
+        "display_text_range": [
+          26,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T01:16:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116685715841097886"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1438420916518539267",
+              "start": 0,
+              "username": "200x0x1x"
+            },
+            {
+              "end": 25,
+              "id": "1674573295797129217",
+              "start": 10,
+              "username": "Nacionalista43"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116685715841097886",
+        "in_reply_to_user_id": "1438420916518539267",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 10,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116604354476351858",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@200x0x1x @Nacionalista43 其实纳粹德国的服装审美真的很好啊哈哈哈哈哈"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUPL07"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2116754269366038928",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112141919413547008/3tEx3YUL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2861,
+          "following_count": 687,
+          "like_count": 29577,
+          "listed_count": 10,
+          "media_count": 2594,
+          "tweet_count": 28891
+        },
+        "url": "https://t.co/OblpvUPL07",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-12-27T08:33:31.000Z",
+        "description": "追求一个所有人都平静和谐的理想国。已经内部整修7年了，虽然目前依旧是个各个方面的“半吊子”，但感觉自己是个拥有一大堆“工具”的半吊子。",
+        "id": "1343112727720460289",
+        "is_identity_verified": false,
+        "location": "梦境与现实之间",
+        "most_recent_tweet_id": "2116722813998657849",
+        "name": "luv(sic)pt wwx",
+        "pinned_tweet_id": "1763012714610446659",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1343112727720460289/1637590577",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1443855809281028104/447Qn3iN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1286,
+          "following_count": 649,
+          "like_count": 161419,
+          "listed_count": 9,
+          "media_count": 1014,
+          "tweet_count": 36399
+        },
+        "url": "",
+        "username": "wwx67751673",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-06-30T00:19:42.000Z",
+        "description": "𝐂𝐑𝐄𝐄𝐑, 𝐎𝐁𝐄𝐃𝐄𝐂𝐄𝐑, 𝐂𝐎𝐌𝐁𝐀𝐓𝐈𝐑 🪖🇦🇷🇪🇸 \n\nRespaldo: @NacionalS98",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 56,
+                "start": 44,
+                "username": "NacionalS98"
+              }
+            ]
+          }
+        },
+        "id": "1674573295797129217",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116649226885296245",
+        "name": "𝐕𝐨𝐧",
+        "pinned_tweet_id": "1949867333335261444",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1674573295797129217/1792420414",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1901765138459348992/JniNGOW7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3937,
+          "following_count": 2818,
+          "like_count": 51678,
+          "listed_count": 8,
+          "media_count": 1572,
+          "tweet_count": 8549
+        },
+        "url": "",
+        "username": "Nacionalista43",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

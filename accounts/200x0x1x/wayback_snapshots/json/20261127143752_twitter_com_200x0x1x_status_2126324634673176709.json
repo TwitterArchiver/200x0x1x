@@ -1,0 +1,356 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Family and parenting",
+          "id": "847547282010497024",
+          "name": "Parenting"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1278066760814456832",
+          "name": "Family"
+        }
+      }
+    ],
+    "conversation_id": "2126324634673176709",
+    "created_at": "2026-11-27T14:37:52.000Z",
+    "display_text_range": [
+      0,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T15:37:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2126324634673176709"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/javooo_0/statu…",
+          "end": 38,
+          "expanded_url": "https://twitter.com/javooo_0/status/2126113812306608323",
+          "start": 15,
+          "url": "https://t.co/ULvu3R0hQX"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126324634673176709",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126113812306608323",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "那些记者以前就是这样加害我的 https://t.co/ULvu3R0hQX"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Family and parenting",
+              "id": "847547282010497024",
+              "name": "Parenting"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1278066760814456832",
+              "name": "Family"
+            }
+          }
+        ],
+        "conversation_id": "2126324634673176709",
+        "created_at": "2026-11-27T14:37:52.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T15:37:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126324634673176709"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/javooo_0/statu…",
+              "end": 38,
+              "expanded_url": "https://twitter.com/javooo_0/status/2126113812306608323",
+              "start": 15,
+              "url": "https://t.co/ULvu3R0hQX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126324634673176709",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126113812306608323",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "那些记者以前就是这样加害我的 https://t.co/ULvu3R0hQX"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1832500169591414784",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Family and parenting",
+              "id": "847547282010497024",
+              "name": "Parenting"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1278066760814456832",
+              "name": "Family"
+            }
+          }
+        ],
+        "conversation_id": "2126112052917801083",
+        "created_at": "2026-11-27T00:40:08.000Z",
+        "display_text_range": [
+          13,
+          188
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T01:40:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126113812306608323"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1087757588622651397",
+              "start": 0,
+              "username": "porqueTTarg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126113812306608323",
+        "in_reply_to_user_id": "1087757588622651397",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 71,
+          "impression_count": 171523,
+          "like_count": 7287,
+          "quote_count": 1,
+          "reply_count": 21,
+          "retweet_count": 179
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126112052917801083",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@porqueTTarg Que hijos de puta que son los periodistas , les encanta lucrar con el dolor ajeno a los morbosos de mierda. \n\nPD : Milei tenia razón , no odiamos suficiente a los periodistas."
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "原来是一个可爱的玉米症BPD女孩啊，就像纱世里一样努力活着呢。好棒好棒",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUQiPF"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2126324634673176709",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126211609320456192/V6eMxmvF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3071,
+          "following_count": 718,
+          "like_count": 30320,
+          "listed_count": 13,
+          "media_count": 2609,
+          "tweet_count": 29385
+        },
+        "url": "https://t.co/OblpvUQiPF",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-07T19:24:31.000Z",
+        "description": "RIQUELME TE ODIO , Respaldo de @Javoo0_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 39,
+                "start": 31,
+                "username": "Javoo0_"
+              }
+            ]
+          }
+        },
+        "id": "1832500169591414784",
+        "is_identity_verified": false,
+        "location": "⭐⭐⭐",
+        "most_recent_tweet_id": "2126309893753786644",
+        "name": "lRazRl Ⅱ",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1832500169591414784/1725737229",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125401456631029760/jzhAfedy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 41,
+          "following_count": 258,
+          "like_count": 7266,
+          "listed_count": 2,
+          "media_count": 690,
+          "tweet_count": 1286
+        },
+        "url": "",
+        "username": "Javooo_0",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-01-22T17:03:13.000Z",
+        "description": "Explicación de las tendencias (o no) de #Twitter",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 48,
+                "start": 40,
+                "tag": "Twitter"
+              }
+            ]
+          }
+        },
+        "id": "1087757588622651397",
+        "is_identity_verified": false,
+        "location": "Argentina",
+        "most_recent_tweet_id": "2126315908130107717",
+        "name": "Tendencias en Argentina",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1087757588622651397/1703452073",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1633225938778439683/pytGv340_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 865188,
+          "following_count": 129,
+          "like_count": 31729,
+          "listed_count": 618,
+          "media_count": 45379,
+          "tweet_count": 72267
+        },
+        "url": "",
+        "username": "porqueTTarg",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

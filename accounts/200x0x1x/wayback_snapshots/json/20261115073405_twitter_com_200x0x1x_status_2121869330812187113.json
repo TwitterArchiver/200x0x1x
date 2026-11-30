@@ -1,0 +1,215 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2121869330812187113",
+    "created_at": "2026-11-15T07:34:05.000Z",
+    "display_text_range": [
+      0,
+      79
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T08:34:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121869330812187113"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "880497951138693120",
+          "start": 3,
+          "username": "angelmiel_21"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121869330812187113",
+    "lang": "es",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 920
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121637161959063778",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @angelmiel_21: Mi futuro novio tendrá que aguantar que lo pajee a cada rato."
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2121869330812187113",
+        "created_at": "2026-11-15T07:34:05.000Z",
+        "display_text_range": [
+          0,
+          79
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T08:34:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121869330812187113"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "880497951138693120",
+              "start": 3,
+              "username": "angelmiel_21"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121869330812187113",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 920
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121637161959063778",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @angelmiel_21: Mi futuro novio tendrá que aguantar que lo pajee a cada rato."
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "880497951138693120",
+        "conversation_id": "2121637161959063778",
+        "created_at": "2026-11-14T16:11:32.000Z",
+        "display_text_range": [
+          0,
+          61
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T17:11:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121637161959063778"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2121637161959063778",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1437,
+          "impression_count": 352495,
+          "like_count": 15296,
+          "quote_count": 79,
+          "reply_count": 151,
+          "retweet_count": 920
+        },
+        "reply_settings": "everyone",
+        "text": "Mi futuro novio tendrá que aguantar que lo pajee a cada rato."
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUPL07"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2121869330812187113",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119643993877499904/ZqH0AqY__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2983,
+          "following_count": 706,
+          "like_count": 29945,
+          "listed_count": 12,
+          "media_count": 2599,
+          "tweet_count": 29136
+        },
+        "url": "https://t.co/OblpvUPL07",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-06-29T18:47:25.000Z",
+        "description": "Una chica en su diario",
+        "id": "880497951138693120",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121842192897458557",
+        "name": ":)",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/880497951138693120/1794621245",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121421254607433728/WytmgqmK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 219,
+          "following_count": 8,
+          "like_count": 425,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 24
+        },
+        "url": "",
+        "username": "angelmiel_21",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

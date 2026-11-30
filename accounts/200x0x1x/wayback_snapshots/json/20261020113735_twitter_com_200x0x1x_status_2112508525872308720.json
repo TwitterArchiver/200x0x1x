@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2112508113534484586",
+    "created_at": "2026-10-20T11:37:35.000Z",
+    "display_text_range": [
+      16,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T12:37:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112508525872308720"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1601374830342782976",
+          "start": 0,
+          "username": "EllaThackeray3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112508525872308720",
+    "in_reply_to_user_id": "1601374830342782976",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112508113534484586",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@EllaThackeray3 笑死了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2112508113534484586",
+        "created_at": "2026-10-20T11:37:35.000Z",
+        "display_text_range": [
+          16,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T12:37:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112508525872308720"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1601374830342782976",
+              "start": 0,
+              "username": "EllaThackeray3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112508525872308720",
+        "in_reply_to_user_id": "1601374830342782976",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112508113534484586",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@EllaThackeray3 笑死了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1601374830342782976",
+        "conversation_id": "2112508113534484586",
+        "created_at": "2026-10-20T11:35:57.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T12:35:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112508113534484586"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/200x0x1x/statu…",
+              "end": 42,
+              "expanded_url": "https://twitter.com/200x0x1x/status/2112499242275414294",
+              "start": 19,
+              "url": "https://t.co/9ombHSha1e"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112508113534484586",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112499242275414294",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "最后上b站当教主开后宫走向人生巅峰🫢 https://t.co/9ombHSha1e"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUPL07"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2112508525872308720",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112141919413547008/3tEx3YUL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2698,
+          "following_count": 681,
+          "like_count": 29347,
+          "listed_count": 10,
+          "media_count": 2585,
+          "tweet_count": 28700
+        },
+        "url": "https://t.co/OblpvUPL07",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-12-10T00:34:46.000Z",
+        "description": "您凝视着我的同时，我也会深情回望您",
+        "id": "1601374830342782976",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112508113534484586",
+        "name": "我得了一种看见你就会流泪的病",
+        "pinned_tweet_id": "1683269321269600256",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1601374830342782976/1737355080",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1895550918923620352/7C2UTNBw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17,
+          "following_count": 39,
+          "like_count": 878,
+          "listed_count": 0,
+          "media_count": 43,
+          "tweet_count": 723
+        },
+        "url": "",
+        "username": "EllaThackeray3",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

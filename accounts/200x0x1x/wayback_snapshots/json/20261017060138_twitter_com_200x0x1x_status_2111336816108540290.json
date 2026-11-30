@@ -1,0 +1,292 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2111336816108540290",
+    "created_at": "2026-10-17T06:01:38.000Z",
+    "display_text_range": [
+      0,
+      79
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T07:01:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2111336816108540290"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/maniacdotsol/s…",
+          "end": 103,
+          "expanded_url": "https://twitter.com/maniacdotsol/status/2110025100460433713",
+          "start": 80,
+          "url": "https://t.co/X9jhvCdJow"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111336816108540290",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110025100460433713",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "其实本来马尔福就很骚了为啥非得弄成这样。。除了土还有啥记忆点🌚🌚 喜欢这种金毛傲娇大小姐的是不是大脑被日本动漫垃圾狗屎灌多了，完全被日本劣质二次元软色情毁掉了 https://t.co/X9jhvCdJow"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 42291,
+        "height": 718,
+        "media_key": "13_2110025033729101824",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2110025033729101824/img/d81a3-IABYZN3E5J.jpg",
+        "public_metrics": {
+          "view_count": 1216746
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2110025033729101824/vid/avc1/478x270/hLSNXrBCb7cYgAQ9.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2110025033729101824/vid/avc1/638x360/yK4zOAzRSyWWZS4S.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2110025033729101824/vid/avc1/1276x718/A-mhRE4k4Cq2OZsU.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2110025033729101824/pl/xOMr57AbRQmTlfKe.m3u8?v=cfc"
+          }
+        ],
+        "width": 1276
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2111336816108540290",
+        "created_at": "2026-10-17T06:01:38.000Z",
+        "display_text_range": [
+          0,
+          79
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T07:01:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111336816108540290"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/maniacdotsol/s…",
+              "end": 103,
+              "expanded_url": "https://twitter.com/maniacdotsol/status/2110025100460433713",
+              "start": 80,
+              "url": "https://t.co/X9jhvCdJow"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111336816108540290",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110025100460433713",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "其实本来马尔福就很骚了为啥非得弄成这样。。除了土还有啥记忆点🌚🌚 喜欢这种金毛傲娇大小姐的是不是大脑被日本动漫垃圾狗屎灌多了，完全被日本劣质二次元软色情毁掉了 https://t.co/X9jhvCdJow"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2110025033729101824"
+          ]
+        },
+        "author_id": "1556277276412502016",
+        "conversation_id": "2110025100460433713",
+        "created_at": "2026-10-13T15:09:20.000Z",
+        "display_text_range": [
+          0,
+          60
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T16:09:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110025100460433713"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/1VsqflhdAV",
+              "end": 84,
+              "expanded_url": "https://x.com/maniacdotsol/status/2110025100460433713/video/1",
+              "media_key": "13_2110025033729101824",
+              "start": 61,
+              "url": "https://t.co/1VsqflhdAV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110025100460433713",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2110025033729101824"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 9336,
+          "impression_count": 1857645,
+          "like_count": 24927,
+          "quote_count": 444,
+          "reply_count": 197,
+          "retweet_count": 2296
+        },
+        "reply_settings": "everyone",
+        "text": "i was a functioning human being before i discovered Malfoid. https://t.co/1VsqflhdAV"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUPL07"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2111336816108540290",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110991119513538560/Oc_2atgw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2678,
+          "following_count": 681,
+          "like_count": 29265,
+          "listed_count": 10,
+          "media_count": 2581,
+          "tweet_count": 28575
+        },
+        "url": "https://t.co/OblpvUPL07",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-08-07T13:53:33.000Z",
+        "description": "minted in madness. 🜃 memetic warlock. $MALFOID maxi. pumpfun @ https://t.co/VqvwpXHKAQ   -mWo-",
+        "entities": {
+          "description": {
+            "cashtags": [
+              {
+                "end": 46,
+                "start": 38,
+                "tag": "MALFOID"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "pump.fun/join/_maniac",
+                "end": 86,
+                "expanded_url": "https://pump.fun/join/_maniac",
+                "start": 63,
+                "url": "https://t.co/VqvwpXHKAQ"
+              }
+            ]
+          }
+        },
+        "id": "1556277276412502016",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111230051555611118",
+        "name": "maniac (malfoid enjoyoor)",
+        "pinned_tweet_id": "2110025100460433713",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1556277276412502016/1791965708",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108268448191229952/kaMUv2XQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3861,
+          "following_count": 617,
+          "like_count": 56834,
+          "listed_count": 29,
+          "media_count": 6836,
+          "tweet_count": 14535
+        },
+        "url": "",
+        "username": "maniacdotsol",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

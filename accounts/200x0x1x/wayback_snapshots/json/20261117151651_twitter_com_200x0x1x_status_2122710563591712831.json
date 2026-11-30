@@ -1,0 +1,276 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2122710563591712831",
+    "created_at": "2026-11-17T15:16:51.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T16:16:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122710563591712831"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1978428582100938752",
+          "start": 3,
+          "username": "q1anzhuo"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "t.co/qc",
+          "end": 139,
+          "start": 124,
+          "url": "https://t.co/qc"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122710563591712831",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 6
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122430029607100541",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @q1anzhuo: 呃呃居然还有为笔电男大春雨女大鸣不平的，，最平庸无聊低俗保守的群体长不大的巨婴，大学高中化对付的就是这样一群人，好好享受校园跑和各种打卡吧能让你水课玩手机都便宜你们了，反正继续整你们你们也不会反抗连动物性都没有了的玩意 https://t.co/qc…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 512,
+        "media_key": "3_2122430024661999616",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXRi3MCaIAAu2Tp.jpg",
+        "width": 512
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2122710563591712831",
+        "created_at": "2026-11-17T15:16:51.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T16:16:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122710563591712831"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1978428582100938752",
+              "start": 3,
+              "username": "q1anzhuo"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "t.co/qc",
+              "end": 139,
+              "start": 124,
+              "url": "https://t.co/qc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122710563591712831",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 6
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122430029607100541",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @q1anzhuo: 呃呃居然还有为笔电男大春雨女大鸣不平的，，最平庸无聊低俗保守的群体长不大的巨婴，大学高中化对付的就是这样一群人，好好享受校园跑和各种打卡吧能让你水课玩手机都便宜你们了，反正继续整你们你们也不会反抗连动物性都没有了的玩意 https://t.co/qc…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122430024661999616"
+          ]
+        },
+        "author_id": "1978428582100938752",
+        "conversation_id": "2122430029607100541",
+        "created_at": "2026-11-16T20:42:06.000Z",
+        "display_text_range": [
+          0,
+          109
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T21:42:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122430029607100541"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/qc6Ci1nIf0",
+              "end": 133,
+              "expanded_url": "https://x.com/q1anzhuo/status/2122430029607100541/photo/1",
+              "media_key": "3_2122430024661999616",
+              "start": 110,
+              "url": "https://t.co/qc6Ci1nIf0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122430029607100541",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2122430024661999616"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1000,
+          "like_count": 35,
+          "quote_count": 1,
+          "reply_count": 4,
+          "retweet_count": 6
+        },
+        "reply_settings": "everyone",
+        "text": "呃呃居然还有为笔电男大春雨女大鸣不平的，，最平庸无聊低俗保守的群体长不大的巨婴，大学高中化对付的就是这样一群人，好好享受校园跑和各种打卡吧能让你水课玩手机都便宜你们了，反正继续整你们你们也不会反抗连动物性都没有了的玩意 https://t.co/qc6Ci1nIf0"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUPL07"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2122710563591712831",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119643993877499904/ZqH0AqY__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2977,
+          "following_count": 704,
+          "like_count": 30043,
+          "listed_count": 12,
+          "media_count": 2601,
+          "tweet_count": 29178
+        },
+        "url": "https://t.co/OblpvUPL07",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-10-15T11:52:30.000Z",
+        "description": "这里什么都没有，只有一个精神病，一个呆傻的孩子",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/q%E2%80%861%E2…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/q%E2%80%861%E2%80%86an%E2%80%86zhuo",
+                "start": 0,
+                "url": "https://t.co/dS4XF1rvHR"
+              }
+            ]
+          }
+        },
+        "id": "1978428582100938752",
+        "is_identity_verified": false,
+        "location": "连线世界",
+        "most_recent_tweet_id": "2122554176228208856",
+        "name": "翻越比利牛斯山8964",
+        "pinned_tweet_id": "2108061465764868395",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1978428582100938752/1785985961",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114602578537582592/D6jFRiMm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 589,
+          "following_count": 966,
+          "like_count": 14477,
+          "listed_count": 0,
+          "media_count": 182,
+          "tweet_count": 2075
+        },
+        "url": "https://t.co/dS4XF1rvHR",
+        "username": "q1anzhuo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

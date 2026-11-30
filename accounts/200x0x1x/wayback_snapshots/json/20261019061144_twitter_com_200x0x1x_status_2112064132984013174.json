@@ -1,0 +1,271 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2112000335078457582",
+    "created_at": "2026-10-19T06:11:44.000Z",
+    "display_text_range": [
+      12,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T07:11:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112064132984013174"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2110562151358504960",
+          "start": 0,
+          "username": "ashasw2015"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112064132984013174",
+    "in_reply_to_user_id": "2110562151358504960",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112000335078457582",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ashasw2015 小时候最爱看的骚爹回来了😌😌😌"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 35572,
+        "height": 1280,
+        "media_key": "13_2112000299103862784",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2112000299103862784/img/36zTyrU9IRODTB8W.jpg",
+        "public_metrics": {
+          "view_count": 6403
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2112000299103862784/vid/avc1/320x568/8qqQM-9MRsq6jLND.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2112000299103862784/vid/avc1/480x852/Z9EdDdGZ6kMFH03f.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2112000299103862784/vid/avc1/720x1280/cGaJrKfAcUKx-ByR.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2112000299103862784/pl/SrSVg221E_mnNGuX.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2112000335078457582",
+        "created_at": "2026-10-19T06:11:44.000Z",
+        "display_text_range": [
+          12,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T07:11:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112064132984013174"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2110562151358504960",
+              "start": 0,
+              "username": "ashasw2015"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112064132984013174",
+        "in_reply_to_user_id": "2110562151358504960",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112000335078457582",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ashasw2015 小时候最爱看的骚爹回来了😌😌😌"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2112000299103862784"
+          ]
+        },
+        "author_id": "2110562151358504960",
+        "conversation_id": "2112000335078457582",
+        "created_at": "2026-10-19T01:58:13.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T02:58:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112000335078457582"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/nCAnrKOX4f",
+              "end": 34,
+              "expanded_url": "https://x.com/ashasw2015/status/2112000335078457582/video/1",
+              "media_key": "13_2112000299103862784",
+              "start": 11,
+              "url": "https://t.co/nCAnrKOX4f"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112000335078457582",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2112000299103862784"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6,
+          "impression_count": 9414,
+          "like_count": 22,
+          "quote_count": 0,
+          "reply_count": 19,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "补档   用包皮打字 https://t.co/nCAnrKOX4f"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "神啊救救这婊子吧。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUPL07"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2112064132984013174",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110991119513538560/Oc_2atgw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2688,
+          "following_count": 684,
+          "like_count": 29324,
+          "listed_count": 10,
+          "media_count": 2582,
+          "tweet_count": 28646
+        },
+        "url": "https://t.co/OblpvUPL07",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-15T02:44:56.000Z",
+        "description": "孩子你骚不",
+        "id": "2110562151358504960",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112016495182311481",
+        "name": "毁脑痞爹",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2110562151358504960/1792032727",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110564346241904641/hqzi0QE4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 440,
+          "following_count": 90,
+          "like_count": 39,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 37
+        },
+        "url": "",
+        "username": "ashasw2015",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
