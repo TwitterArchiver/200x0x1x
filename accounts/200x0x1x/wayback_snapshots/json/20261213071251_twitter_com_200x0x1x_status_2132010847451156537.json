@@ -1,0 +1,275 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Science",
+          "id": "854692455005921281",
+          "name": "Science"
+        }
+      }
+    ],
+    "conversation_id": "2132010847451156537",
+    "created_at": "2026-12-13T07:12:51.000Z",
+    "display_text_range": [
+      0,
+      108
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-13T08:12:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132010847451156537"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "873644596768714752",
+          "start": 3,
+          "username": "atavratzlatan"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132010847451156537",
+    "lang": "tr",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 112
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131630744313221407",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @atavratzlatan: biz de lavuklar kanserin tedavisini bulacak diye bekliyoruz şunların uğraştığı işlere bak"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Science",
+              "id": "854692455005921281",
+              "name": "Science"
+            }
+          }
+        ],
+        "conversation_id": "2132010847451156537",
+        "created_at": "2026-12-13T07:12:51.000Z",
+        "display_text_range": [
+          0,
+          108
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T08:12:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132010847451156537"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "873644596768714752",
+              "start": 3,
+              "username": "atavratzlatan"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132010847451156537",
+        "lang": "tr",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 112
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131630744313221407",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @atavratzlatan: biz de lavuklar kanserin tedavisini bulacak diye bekliyoruz şunların uğraştığı işlere bak"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "873644596768714752",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Science",
+              "id": "854692455005921281",
+              "name": "Science"
+            }
+          }
+        ],
+        "conversation_id": "2131630744313221407",
+        "created_at": "2026-12-12T06:02:27.000Z",
+        "display_text_range": [
+          0,
+          89
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T07:02:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131630744313221407"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/bpthaber/statu…",
+              "end": 113,
+              "expanded_url": "https://twitter.com/bpthaber/status/2131626820080484836",
+              "start": 90,
+              "url": "https://t.co/ntRjf6tTbe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131630744313221407",
+        "lang": "tr",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 115,
+          "impression_count": 110694,
+          "like_count": 11883,
+          "quote_count": 0,
+          "reply_count": 26,
+          "retweet_count": 112
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131626820080484836",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "biz de lavuklar kanserin tedavisini bulacak diye bekliyoruz şunların uğraştığı işlere bak https://t.co/ntRjf6tTbe"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "原来是一个可爱的玉米症BPD女孩啊，就像纱世里一样努力活着呢。好棒好棒",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUQiPF"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2132010847451156537",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130635084390866944/wulScawn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3206,
+          "following_count": 729,
+          "like_count": 30812,
+          "listed_count": 13,
+          "media_count": 2614,
+          "tweet_count": 29704
+        },
+        "url": "https://t.co/OblpvUQiPF",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-06-10T20:54:38.000Z",
+        "description": "yoğun şekilde abartı teknolojisi kullanan bir futbol keyifçisi | this account has nothing to do with real persons and institutions | parody account",
+        "id": "873644596768714752",
+        "is_identity_verified": false,
+        "location": "Şişli",
+        "most_recent_tweet_id": "2132007160779325771",
+        "name": "zIatan zlatanoğlu",
+        "pinned_tweet_id": "1774412597346898423",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/873644596768714752/1668164918",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1610261950696493060/8IwmzCYo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 177231,
+          "following_count": 943,
+          "like_count": 55471,
+          "listed_count": 264,
+          "media_count": 57,
+          "tweet_count": 13542
+        },
+        "url": "",
+        "username": "atavratzlatan",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

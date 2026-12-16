@@ -1,0 +1,311 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2128746835674316952",
+    "created_at": "2026-12-04T11:17:52.000Z",
+    "display_text_range": [
+      11,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-04T12:17:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128811016524009661"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "971307928278925312",
+          "start": 0,
+          "username": "AlldogLoL"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "x.com/200x0x1x/statu…",
+          "end": 34,
+          "expanded_url": "https://x.com/200x0x1x/status/2128784523945234503",
+          "start": 11,
+          "url": "https://t.co/1d04SqJDPH"
+        },
+        {
+          "display_url": "x.com/200x0x1x/statu…",
+          "end": 58,
+          "expanded_url": "https://twitter.com/200x0x1x/status/2128784523945234503",
+          "start": 35,
+          "url": "https://t.co/UIin2uAXv6"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128811016524009661",
+    "in_reply_to_user_id": "971307928278925312",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128784523945234503",
+        "type": "quoted"
+      },
+      {
+        "id": "2128809088767459509",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@AlldogLoL https://t.co/1d04SqJDPH https://t.co/UIin2uAXv6"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2128746835674316952",
+        "created_at": "2026-12-04T11:17:52.000Z",
+        "display_text_range": [
+          11,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T12:17:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128811016524009661"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "971307928278925312",
+              "start": 0,
+              "username": "AlldogLoL"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/200x0x1x/statu…",
+              "end": 34,
+              "expanded_url": "https://x.com/200x0x1x/status/2128784523945234503",
+              "start": 11,
+              "url": "https://t.co/1d04SqJDPH"
+            },
+            {
+              "display_url": "x.com/200x0x1x/statu…",
+              "end": 58,
+              "expanded_url": "https://twitter.com/200x0x1x/status/2128784523945234503",
+              "start": 35,
+              "url": "https://t.co/UIin2uAXv6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128811016524009661",
+        "in_reply_to_user_id": "971307928278925312",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128784523945234503",
+            "type": "quoted"
+          },
+          {
+            "id": "2128809088767459509",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AlldogLoL https://t.co/1d04SqJDPH https://t.co/UIin2uAXv6"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "971307928278925312",
+        "conversation_id": "2128746835674316952",
+        "created_at": "2026-12-04T11:10:12.000Z",
+        "display_text_range": [
+          10,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T12:10:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128809088767459509"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1438420916518539267",
+              "start": 0,
+              "username": "200x0x1x"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128809088767459509",
+        "in_reply_to_user_id": "1438420916518539267",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 26,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128746835674316952",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@200x0x1x 傲慢不堪"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2128784523945234503",
+        "created_at": "2026-12-04T09:32:36.000Z",
+        "display_text_range": [
+          0,
+          76
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T10:32:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128784523945234503"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2128784523945234503",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 420,
+          "like_count": 13,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "白痴就好像：我听不懂任何形式的讽刺，我对你说的一切话都按照字面理解，我认为你和我是同等水平的白痴，并且你错了，接下来我要情绪化地攻击你，证明我比你更厉害"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "原来是一个可爱的玉米症BPD女孩啊，就像纱世里一样努力活着呢。好棒好棒",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUQiPF"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2128811016524009661",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127624513550700544/-770LjSp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3145,
+          "following_count": 728,
+          "like_count": 30549,
+          "listed_count": 13,
+          "media_count": 2613,
+          "tweet_count": 29547
+        },
+        "url": "https://t.co/OblpvUQiPF",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-03-07T08:53:50.000Z",
+        "description": "20↑",
+        "id": "971307928278925312",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128809088767459509",
+        "name": "犬勾",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/971307928278925312/1588831369",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098022907817721856/htjNCmbI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6,
+          "following_count": 190,
+          "like_count": 1076,
+          "listed_count": 2,
+          "media_count": 12,
+          "tweet_count": 95
+        },
+        "url": "",
+        "username": "AlldogLoL",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

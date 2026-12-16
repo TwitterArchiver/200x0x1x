@@ -1,0 +1,274 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2130634385087172914",
+    "created_at": "2026-12-09T13:21:01.000Z",
+    "display_text_range": [
+      17,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-09T14:21:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130653946960314589"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2061053073494020099",
+          "start": 0,
+          "username": "isLyzenNotRyzen"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130653946960314589",
+    "in_reply_to_user_id": "2061053073494020099",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130653412299854286",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@isLyzenNotRyzen 笑死了大小眼"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 365,
+        "media_key": "3_2130653406289338368",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZGZ-_1aIAADZ2j.jpg",
+        "width": 329
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2130634385087172914",
+        "created_at": "2026-12-09T13:21:01.000Z",
+        "display_text_range": [
+          17,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T14:21:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130653946960314589"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2061053073494020099",
+              "start": 0,
+              "username": "isLyzenNotRyzen"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130653946960314589",
+        "in_reply_to_user_id": "2061053073494020099",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130653412299854286",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@isLyzenNotRyzen 笑死了大小眼"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130653406289338368"
+          ]
+        },
+        "author_id": "2061053073494020099",
+        "conversation_id": "2130634385087172914",
+        "created_at": "2026-12-09T13:18:53.000Z",
+        "display_text_range": [
+          9,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T14:18:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130653412299854286"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1438420916518539267",
+              "start": 0,
+              "username": "200x0x1x"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/D0gdZbAiRh",
+              "end": 33,
+              "expanded_url": "https://x.com/isLyzenNotRyzen/status/2130653412299854286/photo/1",
+              "media_key": "3_2130653406289338368",
+              "start": 10,
+              "url": "https://t.co/D0gdZbAiRh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130653412299854286",
+        "in_reply_to_user_id": "1438420916518539267",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2130653406289338368"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130634385087172914",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@200x0x1x https://t.co/D0gdZbAiRh"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "原来是一个可爱的玉米症BPD女孩啊，就像纱世里一样努力活着呢。好棒好棒",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUQiPF"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2130653946960314589",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130635084390866944/wulScawn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3191,
+          "following_count": 734,
+          "like_count": 30722,
+          "listed_count": 13,
+          "media_count": 2614,
+          "tweet_count": 29659
+        },
+        "url": "https://t.co/OblpvUQiPF",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-31T11:54:26.000Z",
+        "description": "将戒时.飞舞学畜碎碎念不学纯念.我不敢说我很温良但是我很温良.大脑空空敏感脆弱小女孩.想要很多钱\n\n妻子大人/好狗狗乖狗狗/主人/妈咪/咬咬玩具/弄丢了我会马上死掉@Chronos_Rose",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 95,
+                "start": 82,
+                "username": "Chronos_Rose"
+              }
+            ]
+          }
+        },
+        "id": "2061053073494020099",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130653833512775946",
+        "name": "藥山九岐八",
+        "pinned_tweet_id": "2122781464144265290",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061055042153578497/PEiVH1DN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 118,
+          "following_count": 800,
+          "like_count": 6307,
+          "listed_count": 0,
+          "media_count": 35,
+          "tweet_count": 960
+        },
+        "url": "",
+        "username": "isLyzenNotRyzen",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

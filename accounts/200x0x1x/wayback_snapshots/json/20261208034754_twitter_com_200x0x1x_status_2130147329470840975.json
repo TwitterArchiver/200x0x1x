@@ -1,0 +1,359 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "16_2001370000674729984"
+      ],
+      "media_source_tweet_id": [
+        "2001370071227396101"
+      ]
+    },
+    "author_id": "1438420916518539267",
+    "conversation_id": "2130147329470840975",
+    "created_at": "2026-12-08T03:47:54.000Z",
+    "display_text_range": [
+      0,
+      110
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T04:47:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130147329470840975"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1801373742305828864",
+          "start": 3,
+          "username": "Kady_Yamada_"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/Q7T4P7TGbL",
+          "end": 110,
+          "expanded_url": "https://x.com/DR4YDEN/status/2001370071227396101/photo/1",
+          "media_key": "16_2001370000674729984",
+          "start": 87,
+          "url": "https://t.co/Q7T4P7TGbL"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130147329470840975",
+    "lang": "es",
+    "media_metadata": [
+      {
+        "media_key": "16_2001370000674729984"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 375
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129795600400949753",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Kady_Yamada_: Yo viendo como la persona al lado mío en la universidad se suicida \n\nhttps://t.co/Q7T4P7TGbL"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 640,
+        "media_key": "16_2001370000674729984",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/G8ZLaXJXMAAVwuj.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/G8ZLaXJXMAAVwuj.mp4"
+          }
+        ],
+        "width": 640
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2001370000674729984"
+          ],
+          "media_source_tweet_id": [
+            "2001370071227396101"
+          ]
+        },
+        "author_id": "1438420916518539267",
+        "conversation_id": "2130147329470840975",
+        "created_at": "2026-12-08T03:47:54.000Z",
+        "display_text_range": [
+          0,
+          110
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T04:47:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130147329470840975"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1801373742305828864",
+              "start": 3,
+              "username": "Kady_Yamada_"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Q7T4P7TGbL",
+              "end": 110,
+              "expanded_url": "https://x.com/DR4YDEN/status/2001370071227396101/photo/1",
+              "media_key": "16_2001370000674729984",
+              "start": 87,
+              "url": "https://t.co/Q7T4P7TGbL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130147329470840975",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "16_2001370000674729984"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 375
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129795600400949753",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Kady_Yamada_: Yo viendo como la persona al lado mío en la universidad se suicida \n\nhttps://t.co/Q7T4P7TGbL"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2001370000674729984"
+          ],
+          "media_source_tweet_id": [
+            "2001370071227396101"
+          ]
+        },
+        "author_id": "1801373742305828864",
+        "conversation_id": "2129795600400949753",
+        "created_at": "2026-12-07T04:30:15.000Z",
+        "display_text_range": [
+          0,
+          92
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T05:30:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129795600400949753"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Q7T4P7TGbL",
+              "end": 92,
+              "expanded_url": "https://x.com/DR4YDEN/status/2001370071227396101/photo/1",
+              "media_key": "16_2001370000674729984",
+              "start": 69,
+              "url": "https://t.co/Q7T4P7TGbL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129795600400949753",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "16_2001370000674729984"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 861,
+          "impression_count": 38606,
+          "like_count": 6703,
+          "quote_count": 9,
+          "reply_count": 20,
+          "retweet_count": 375
+        },
+        "reply_settings": "everyone",
+        "text": "Yo viendo como la persona al lado mío en la universidad se suicida \n\nhttps://t.co/Q7T4P7TGbL"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2001370000674729984"
+          ]
+        },
+        "author_id": "730169450058682368",
+        "conversation_id": "2001370071227396101",
+        "created_at": "2025-12-17T19:13:03.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2025-12-17T20:13:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2001370071227396101"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/RssF4iYLpZ",
+              "end": 37,
+              "expanded_url": "https://x.com/DR4YDEN/status/2001370071227396101/photo/1",
+              "media_key": "16_2001370000674729984",
+              "start": 14,
+              "url": "https://t.co/RssF4iYLpZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2001370071227396101",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "16_2001370000674729984"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1952,
+          "impression_count": 95983,
+          "like_count": 13132,
+          "quote_count": 8,
+          "reply_count": 13,
+          "retweet_count": 871
+        },
+        "reply_settings": "everyone",
+        "text": "This teto gif https://t.co/RssF4iYLpZ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "原来是一个可爱的玉米症BPD女孩啊，就像纱世里一样努力活着呢。好棒好棒",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUQiPF"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2130147329470840975",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127624513550700544/-770LjSp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3190,
+          "following_count": 735,
+          "like_count": 30697,
+          "listed_count": 13,
+          "media_count": 2614,
+          "tweet_count": 29637
+        },
+        "url": "https://t.co/OblpvUQiPF",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-13T21:59:30.000Z",
+        "description": "🖤KADY SIMULATION🖤 \n|she/her|LANG: 🇪🇸/🇬🇧/🇯🇵| MILF LOVER!!! 🩷💝💕💞💗💓💖|⛩️.",
+        "id": "1801373742305828864",
+        "is_identity_verified": false,
+        "location": "Transnistria",
+        "most_recent_tweet_id": "2130031922634211375",
+        "name": "𓆟⛩️🖤ケイディ🖤⛩️ 𓆟",
+        "pinned_tweet_id": "2024478198814142632",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1801373742305828864/1796180808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127962658225688576/afMwqFLU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 763,
+          "following_count": 631,
+          "like_count": 44505,
+          "listed_count": 2,
+          "media_count": 10101,
+          "tweet_count": 21721
+        },
+        "url": "",
+        "username": "Kady_Yamada_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

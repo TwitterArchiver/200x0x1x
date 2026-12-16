@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2129185541971382741",
+    "created_at": "2026-12-05T17:46:23.000Z",
+    "display_text_range": [
+      15,
+      57
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-05T18:46:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129271176325390643"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1681982674196463616",
+          "start": 0,
+          "username": "BardBurke5494"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129271176325390643",
+    "in_reply_to_user_id": "1681982674196463616",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129270129603354673",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@BardBurke5494 因为大部分齐拉黑主义者都是通过vmz才接触哲学的，他们首先是未粉其次才是齐拉黑主义者"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2129185541971382741",
+        "created_at": "2026-12-05T17:46:23.000Z",
+        "display_text_range": [
+          15,
+          57
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T18:46:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129271176325390643"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1681982674196463616",
+              "start": 0,
+              "username": "BardBurke5494"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129271176325390643",
+        "in_reply_to_user_id": "1681982674196463616",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129270129603354673",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@BardBurke5494 因为大部分齐拉黑主义者都是通过vmz才接触哲学的，他们首先是未粉其次才是齐拉黑主义者"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1681982674196463616",
+        "conversation_id": "2129185541971382741",
+        "created_at": "2026-12-05T17:42:13.000Z",
+        "display_text_range": [
+          10,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T18:42:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129270129603354673"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1438420916518539267",
+              "start": 0,
+              "username": "200x0x1x"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129270129603354673",
+        "in_reply_to_user_id": "1438420916518539267",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129185541971382741",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@200x0x1x 不知道能不能说是拜某个搞地下王国的哲人王所赐，齐拉黑信众都沾点儿他的味道怎么说"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "原来是一个可爱的玉米症BPD女孩啊，就像纱世里一样努力活着呢。好棒好棒",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUQiPF"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2129271176325390643",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127624513550700544/-770LjSp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3176,
+          "following_count": 729,
+          "like_count": 30606,
+          "listed_count": 13,
+          "media_count": 2614,
+          "tweet_count": 29594
+        },
+        "url": "https://t.co/OblpvUQiPF",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-20T11:01:34.000Z",
+        "description": "我蛮夷也。\n黑夜属于死者与青年，他们从不早睡\n符号无非“，。、？！”",
+        "id": "1681982674196463616",
+        "is_identity_verified": false,
+        "location": "Vice City 鲁西北蛮邦 渤海东夷国",
+        "most_recent_tweet_id": "2129270129603354673",
+        "name": "MyTeyvat Halloween",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1681982674196463616/1796053285",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113099016242159617/-1vBoRSp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 38,
+          "following_count": 307,
+          "like_count": 4912,
+          "listed_count": 0,
+          "media_count": 8,
+          "tweet_count": 492
+        },
+        "url": "",
+        "username": "BardBurke5494",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

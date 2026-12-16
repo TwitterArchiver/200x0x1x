@@ -1,0 +1,417 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2128223286337089536"
+      ],
+      "media_source_tweet_id": [
+        "2128223296009474524"
+      ]
+    },
+    "author_id": "1438420916518539267",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2129541469044392242",
+    "created_at": "2026-12-06T11:40:25.000Z",
+    "display_text_range": [
+      0,
+      74
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T12:40:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129541469044392242"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2087770655647236096",
+          "start": 3,
+          "username": "camithv_v"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/KV7FwEgAVY",
+          "end": 74,
+          "expanded_url": "https://x.com/_l3xapro/status/2128223296009474524/video/1",
+          "media_key": "13_2128223286337089536",
+          "start": 51,
+          "url": "https://t.co/KV7FwEgAVY"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129541469044392242",
+    "lang": "es",
+    "media_metadata": [
+      {
+        "media_key": "13_2128223286337089536"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 7273
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129266902249652313",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @camithv_v: 2027 VA A SER MI AÑO\"\n\nyo en enero: https://t.co/KV7FwEgAVY"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 17879,
+        "height": 270,
+        "media_key": "13_2128223286337089536",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2128223286337089536/img/Wvyg7u0s1-oak5pw.jpg",
+        "public_metrics": {
+          "view_count": 487439
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128223286337089536/vid/avc1/362x270/LWEV003OpTVzq6Mh.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2128223286337089536/pl/lpeGDG0EjLUTqJSa.m3u8?v=cfc"
+          }
+        ],
+        "width": 362
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2128223286337089536"
+          ],
+          "media_source_tweet_id": [
+            "2128223296009474524"
+          ]
+        },
+        "author_id": "1438420916518539267",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2129541469044392242",
+        "created_at": "2026-12-06T11:40:25.000Z",
+        "display_text_range": [
+          0,
+          74
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T12:40:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129541469044392242"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2087770655647236096",
+              "start": 3,
+              "username": "camithv_v"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/KV7FwEgAVY",
+              "end": 74,
+              "expanded_url": "https://x.com/_l3xapro/status/2128223296009474524/video/1",
+              "media_key": "13_2128223286337089536",
+              "start": 51,
+              "url": "https://t.co/KV7FwEgAVY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129541469044392242",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "13_2128223286337089536"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 7273
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129266902249652313",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @camithv_v: 2027 VA A SER MI AÑO\"\n\nyo en enero: https://t.co/KV7FwEgAVY"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2128223286337089536"
+          ],
+          "media_source_tweet_id": [
+            "2128223296009474524"
+          ]
+        },
+        "author_id": "2087770655647236096",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2129266902249652313",
+        "created_at": "2026-12-05T17:29:24.000Z",
+        "display_text_range": [
+          0,
+          59
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T18:29:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129266902249652313"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/KV7FwEgAVY",
+              "end": 59,
+              "expanded_url": "https://x.com/_l3xapro/status/2128223296009474524/video/1",
+              "media_key": "13_2128223286337089536",
+              "start": 36,
+              "url": "https://t.co/KV7FwEgAVY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129266902249652313",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "13_2128223286337089536"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1040,
+          "impression_count": 120116,
+          "like_count": 18368,
+          "quote_count": 65,
+          "reply_count": 38,
+          "retweet_count": 7273
+        },
+        "reply_settings": "everyone",
+        "text": "2027 VA A SER MI AÑO\"\n\nyo en enero: https://t.co/KV7FwEgAVY"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2128223286337089536"
+          ]
+        },
+        "author_id": "1916070857946107906",
+        "conversation_id": "2128223296009474524",
+        "created_at": "2026-12-02T20:22:28.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T21:22:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128223296009474524"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/0A33vo7zhw",
+              "end": 60,
+              "expanded_url": "https://x.com/_l3xapro/status/2128223296009474524/video/1",
+              "media_key": "13_2128223286337089536",
+              "start": 37,
+              "url": "https://t.co/0A33vo7zhw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128223296009474524",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2128223286337089536"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 486,
+          "impression_count": 870408,
+          "like_count": 2568,
+          "quote_count": 14,
+          "reply_count": 7,
+          "retweet_count": 634
+        },
+        "reply_settings": "everyone",
+        "text": "Everything's falling apart again ^_^ https://t.co/0A33vo7zhw"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "原来是一个可爱的玉米症BPD女孩啊，就像纱世里一样努力活着呢。好棒好棒",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUQiPF"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2129541469044392242",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127624513550700544/-770LjSp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3176,
+          "following_count": 729,
+          "like_count": 30617,
+          "listed_count": 13,
+          "media_count": 2614,
+          "tweet_count": 29607
+        },
+        "url": "https://t.co/OblpvUQiPF",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-13T05:19:05.000Z",
+        "description": "ㅤㅤ 𓂃𓍯 95 。𖦹 — 美 𝚟.\n\n (#thv)🌸",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 26,
+                "start": 22,
+                "tag": "thv"
+              }
+            ]
+          }
+        },
+        "id": "2087770655647236096",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129486321076801982",
+        "name": "cami^^ saw bts🌸",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2087770655647236096/1795727479",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126119381830598656/IKUO1s27_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1580,
+          "following_count": 503,
+          "like_count": 3371,
+          "listed_count": 6,
+          "media_count": 506,
+          "tweet_count": 2243
+        },
+        "url": "",
+        "username": "camithv_v",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,407 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2132073921268621312"
+      ],
+      "media_source_tweet_id": [
+        "2132073952952369202"
+      ]
+    },
+    "author_id": "1438420916518539267",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2132136451416691188",
+    "created_at": "2026-12-13T15:31:57.000Z",
+    "display_text_range": [
+      0,
+      54
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-13T16:31:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132136451416691188"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1759327874501263360",
+          "start": 3,
+          "username": "Guilherme191105"
+        },
+        {
+          "end": 30,
+          "id": "933056868288737280",
+          "start": 21,
+          "username": "renabows"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/9VxdzEvkez",
+          "end": 54,
+          "expanded_url": "https://x.com/Guilherme191105/status/2132073952952369202/video/1",
+          "media_key": "13_2132073921268621312",
+          "start": 31,
+          "url": "https://t.co/9VxdzEvkez"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132136451416691188",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "13_2132073921268621312"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132073952952369202",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Guilherme191105: @renabows https://t.co/9VxdzEvkez"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 4821,
+        "height": 720,
+        "media_key": "13_2132073921268621312",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2132073921268621312/img/ZRFoJSNO4zjTUAcX.jpg",
+        "public_metrics": {
+          "view_count": 2486
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 432000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2132073921268621312/vid/avc1/320x320/Dn4xrAH2eAs92bvh.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2132073921268621312/vid/avc1/540x540/fygp_WyLG0LvPuYd.mp4"
+          },
+          {
+            "bit_rate": 1280000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2132073921268621312/vid/avc1/720x720/B3X3VwcUO-IBNXo9.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2132073921268621312/pl/Ry2Cqj5YiuuFoQPJ.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2132073921268621312"
+          ],
+          "media_source_tweet_id": [
+            "2132073952952369202"
+          ]
+        },
+        "author_id": "1438420916518539267",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2132136451416691188",
+        "created_at": "2026-12-13T15:31:57.000Z",
+        "display_text_range": [
+          0,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T16:31:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132136451416691188"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1759327874501263360",
+              "start": 3,
+              "username": "Guilherme191105"
+            },
+            {
+              "end": 30,
+              "id": "933056868288737280",
+              "start": 21,
+              "username": "renabows"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/9VxdzEvkez",
+              "end": 54,
+              "expanded_url": "https://x.com/Guilherme191105/status/2132073952952369202/video/1",
+              "media_key": "13_2132073921268621312",
+              "start": 31,
+              "url": "https://t.co/9VxdzEvkez"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132136451416691188",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "13_2132073921268621312"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132073952952369202",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Guilherme191105: @renabows https://t.co/9VxdzEvkez"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2132073921268621312"
+          ]
+        },
+        "author_id": "1759327874501263360",
+        "conversation_id": "2131854628828410126",
+        "created_at": "2026-12-13T11:23:37.000Z",
+        "display_text_range": [
+          9,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T12:23:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132073952952369202"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "933056868288737280",
+              "start": 0,
+              "username": "renabows"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/9VxdzEvkez",
+              "end": 33,
+              "expanded_url": "https://x.com/Guilherme191105/status/2132073952952369202/video/1",
+              "media_key": "13_2132073921268621312",
+              "start": 10,
+              "url": "https://t.co/9VxdzEvkez"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132073952952369202",
+        "in_reply_to_user_id": "933056868288737280",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "13_2132073921268621312"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 4471,
+          "like_count": 28,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131854628828410126",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@renabows https://t.co/9VxdzEvkez"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "原来是一个可爱的玉米症BPD女孩啊，就像纱世里一样努力活着呢。好棒好棒",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUQiPF"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2132136451416691188",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130635084390866944/wulScawn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3206,
+          "following_count": 730,
+          "like_count": 30847,
+          "listed_count": 13,
+          "media_count": 2615,
+          "tweet_count": 29716
+        },
+        "url": "https://t.co/OblpvUQiPF",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-02-18T21:24:08.000Z",
+        "description": "🇧🇷 eu sou au(r)tista, tenho TDAH, sou inteligente em certas áreas e minha arte vai além de só desenhar",
+        "id": "1759327874501263360",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132130015303139579",
+        "name": "Guilherme Veiga (faço comissões)",
+        "pinned_tweet_id": "2059662220280107122",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117788815234347008/WXAx-8et_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 354,
+          "following_count": 438,
+          "like_count": 109845,
+          "listed_count": 1,
+          "media_count": 3808,
+          "tweet_count": 22352
+        },
+        "url": "",
+        "username": "Guilherme191105",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-11-21T19:37:47.000Z",
+        "description": "apenas um cara aew",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/c/renatows",
+                "end": 23,
+                "expanded_url": "https://www.youtube.com/c/renatows",
+                "start": 0,
+                "url": "https://t.co/hZELplyDi1"
+              }
+            ]
+          }
+        },
+        "id": "933056868288737280",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131854628828410126",
+        "name": "renatows",
+        "pinned_tweet_id": "1452270601092145153",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/933056868288737280/1673827887",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041901027432034304/bC-RYOQg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 22572,
+          "following_count": 929,
+          "like_count": 6558,
+          "listed_count": 4,
+          "media_count": 1386,
+          "tweet_count": 6659
+        },
+        "url": "https://t.co/hZELplyDi1",
+        "username": "renabows",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

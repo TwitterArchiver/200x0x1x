@@ -1,0 +1,256 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2129973369735143859",
+    "created_at": "2026-12-07T16:16:38.000Z",
+    "display_text_range": [
+      0,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-07T17:16:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2129973369735143859"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/rataqueque/sta…",
+          "end": 51,
+          "expanded_url": "https://twitter.com/rataqueque/status/2129459628039602347",
+          "start": 28,
+          "url": "https://t.co/Ng4ZJ0mfWR"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129973369735143859",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129459628039602347",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我每天就这样呀，随便踩几个字母，忽然之间所有人勃然大怒 https://t.co/Ng4ZJ0mfWR"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 124,
+        "media_key": "16_2129459617147076608",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HY1cPUuXQAAdEMs.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HY1cPUuXQAAdEMs.mp4"
+          }
+        ],
+        "width": 220
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2129973369735143859",
+        "created_at": "2026-12-07T16:16:38.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T17:16:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129973369735143859"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/rataqueque/sta…",
+              "end": 51,
+              "expanded_url": "https://twitter.com/rataqueque/status/2129459628039602347",
+              "start": 28,
+              "url": "https://t.co/Ng4ZJ0mfWR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129973369735143859",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129459628039602347",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我每天就这样呀，随便踩几个字母，忽然之间所有人勃然大怒 https://t.co/Ng4ZJ0mfWR"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2129459617147076608"
+          ]
+        },
+        "author_id": "1828134486380269568",
+        "conversation_id": "2129459628039602347",
+        "created_at": "2026-12-06T06:15:13.000Z",
+        "display_text_range": [
+          0,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T07:15:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129459628039602347"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Z76TDK2GyP",
+              "end": 45,
+              "expanded_url": "https://x.com/rataqueque/status/2129459628039602347/photo/1",
+              "media_key": "16_2129459617147076608",
+              "start": 22,
+              "url": "https://t.co/Z76TDK2GyP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129459628039602347",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "16_2129459617147076608"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 119,
+          "impression_count": 9848,
+          "like_count": 1461,
+          "quote_count": 7,
+          "reply_count": 4,
+          "retweet_count": 419
+        },
+        "reply_settings": "everyone",
+        "text": "así escribo mis tuits https://t.co/Z76TDK2GyP"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "原来是一个可爱的玉米症BPD女孩啊，就像纱世里一样努力活着呢。好棒好棒",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUQiPF"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2129973369735143859",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127624513550700544/-770LjSp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3188,
+          "following_count": 735,
+          "like_count": 30685,
+          "listed_count": 13,
+          "media_count": 2614,
+          "tweet_count": 29635
+        },
+        "url": "https://t.co/OblpvUQiPF",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-26T18:17:02.000Z",
+        "description": "Ahora tengo que decirte una cosa: ese P-chan, o como se llame, es una mala persona.",
+        "id": "1828134486380269568",
+        "is_identity_verified": false,
+        "location": "pien posting",
+        "most_recent_tweet_id": "2129956772739727424",
+        "name": "🧀",
+        "pinned_tweet_id": "2064827542159413708",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1828134486380269568/1795749034",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126140836945534976/17F4mAII_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 466,
+          "following_count": 62,
+          "like_count": 46051,
+          "listed_count": 1,
+          "media_count": 452,
+          "tweet_count": 4495
+        },
+        "url": "",
+        "username": "rataqueque",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,255 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2130179038757224584",
+    "created_at": "2026-12-08T05:53:54.000Z",
+    "display_text_range": [
+      0,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T06:53:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2130179038757224584"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/chianyom/statu…",
+          "end": 36,
+          "expanded_url": "https://twitter.com/chianyom/status/2129871361501958643",
+          "start": 13,
+          "url": "https://t.co/NccnHxFfew"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130179038757224584",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129871361501958643",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "等我当上国家主席了就这样 https://t.co/NccnHxFfew"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 368,
+        "media_key": "16_2129871343902715904",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HY7Ss-aa8AAzMpP.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HY7Ss-aa8AAzMpP.mp4"
+          }
+        ],
+        "width": 496
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2130179038757224584",
+        "created_at": "2026-12-08T05:53:54.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T06:53:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130179038757224584"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/chianyom/statu…",
+              "end": 36,
+              "expanded_url": "https://twitter.com/chianyom/status/2129871361501958643",
+              "start": 13,
+              "url": "https://t.co/NccnHxFfew"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130179038757224584",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129871361501958643",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "等我当上国家主席了就这样 https://t.co/NccnHxFfew"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2129871343902715904"
+          ]
+        },
+        "author_id": "1871762765398130688",
+        "conversation_id": "2129871361501958643",
+        "created_at": "2026-12-07T09:31:18.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T10:31:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129871361501958643"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/53Qu1m6s5J",
+              "end": 29,
+              "expanded_url": "https://x.com/ChianYom/status/2129871361501958643/photo/1",
+              "media_key": "16_2129871343902715904",
+              "start": 6,
+              "url": "https://t.co/53Qu1m6s5J"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129871361501958643",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "16_2129871343902715904"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 208,
+          "impression_count": 33161,
+          "like_count": 1687,
+          "quote_count": 5,
+          "reply_count": 6,
+          "retweet_count": 163
+        },
+        "reply_settings": "everyone",
+        "text": "尽情膜拜吧 https://t.co/53Qu1m6s5J"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "原来是一个可爱的玉米症BPD女孩啊，就像纱世里一样努力活着呢。好棒好棒",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUQiPF"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2130179038757224584",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127624513550700544/-770LjSp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3189,
+          "following_count": 735,
+          "like_count": 30704,
+          "listed_count": 13,
+          "media_count": 2614,
+          "tweet_count": 29642
+        },
+        "url": "https://t.co/OblpvUQiPF",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-25T03:40:17.000Z",
+        "description": "美股丨BanGDream丨足球丨生活分享丨声优",
+        "id": "1871762765398130688",
+        "is_identity_verified": false,
+        "location": "Kobe City Chuo Ward, Hyogo",
+        "most_recent_tweet_id": "2130170253728788759",
+        "name": "高松燈",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1871762765398130688/1796490952",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129242839297253376/bJRRA5tl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1530,
+          "following_count": 1408,
+          "like_count": 554,
+          "listed_count": 1,
+          "media_count": 144,
+          "tweet_count": 688
+        },
+        "url": "",
+        "username": "ChianYom",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

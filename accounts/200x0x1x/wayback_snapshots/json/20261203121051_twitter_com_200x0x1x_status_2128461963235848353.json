@@ -1,0 +1,125 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2128461963235848353",
+    "created_at": "2026-12-03T12:10:51.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T13:10:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2128461963235848353"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2128461963235848353",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {},
+      "text": "我感觉普鲁斯特对斯万和奥黛特全部的爱情叙述，都是为了奏鸣曲小乐句的最后一次重复做的铺垫。在他们之间发生的一切都是小乐句最后一次演奏的先行预兆；他们的一言一行都被一段将在未来被演奏的旋律事先安排了，一切都在更早的时候被预言，而小乐句只是对这些征兆的总结、回收。或许可以说小乐句是文本中唯一的主体…"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "我感觉普鲁斯特对斯万和奥黛特全部的爱情叙述，都是为了奏鸣曲小乐句的最后一次重复做的铺垫。在他们之间发生的一切都是小乐句最后一次演奏的先行预兆；他们的一言一行都被一段将在未来被演奏的旋律事先安排了，一切都在更早的时候被预言，而小乐句只是对这些征兆的总结、回收。或许可以说小乐句是文本"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2128461963235848353",
+        "created_at": "2026-12-03T12:10:51.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T13:10:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128461963235848353"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2128461963235848353",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "我感觉普鲁斯特对斯万和奥黛特全部的爱情叙述，都是为了奏鸣曲小乐句的最后一次重复做的铺垫。在他们之间发生的一切都是小乐句最后一次演奏的先行预兆；他们的一言一行都被一段将在未来被演奏的旋律事先安排了，一切都在更早的时候被预言，而小乐句只是对这些征兆的总结、回收。或许可以说小乐句是文本中唯一的主体…"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我感觉普鲁斯特对斯万和奥黛特全部的爱情叙述，都是为了奏鸣曲小乐句的最后一次重复做的铺垫。在他们之间发生的一切都是小乐句最后一次演奏的先行预兆；他们的一言一行都被一段将在未来被演奏的旋律事先安排了，一切都在更早的时候被预言，而小乐句只是对这些征兆的总结、回收。或许可以说小乐句是文本"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "原来是一个可爱的玉米症BPD女孩啊，就像纱世里一样努力活着呢。好棒好棒",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUQiPF"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2128461963235848353",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127624513550700544/-770LjSp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3139,
+          "following_count": 727,
+          "like_count": 30526,
+          "listed_count": 13,
+          "media_count": 2612,
+          "tweet_count": 29521
+        },
+        "url": "https://t.co/OblpvUQiPF",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

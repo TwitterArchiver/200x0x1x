@@ -1,0 +1,384 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2126710830905643441",
+    "created_at": "2026-11-29T07:51:02.000Z",
+    "display_text_range": [
+      23,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T08:51:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126947025459790042"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1728241891765043200",
+          "start": 0,
+          "username": "tokitotowa"
+        },
+        {
+          "end": 22,
+          "id": "2087450430649544704",
+          "start": 12,
+          "username": "isouko125"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126947025459790042",
+    "in_reply_to_user_id": "1728241891765043200",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126944270166966610",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@tokitotowa @isouko125 nerd"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2126710830905643441",
+        "created_at": "2026-11-29T07:51:02.000Z",
+        "display_text_range": [
+          23,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T08:51:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126947025459790042"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1728241891765043200",
+              "start": 0,
+              "username": "tokitotowa"
+            },
+            {
+              "end": 22,
+              "id": "2087450430649544704",
+              "start": 12,
+              "username": "isouko125"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126947025459790042",
+        "in_reply_to_user_id": "1728241891765043200",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126944270166966610",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@tokitotowa @isouko125 nerd"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1728241891765043200",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Philosophy",
+              "id": "1047111740322865153",
+              "name": "Philosophy"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Philosophy",
+              "id": "1047111740322865153",
+              "name": "Philosophy"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1278093262406815744",
+              "name": "Fields of study"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1334945143208611841",
+              "name": "GL"
+            }
+          },
+          {
+            "domain": {
+              "description": "A genre for books, like Fiction",
+              "id": "85",
+              "name": "Book Genre"
+            },
+            "entity": {
+              "description": "Comics",
+              "id": "847521144173350912",
+              "name": "Comics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544274442051584",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Comics",
+              "id": "847521144173350912",
+              "name": "Comics"
+            }
+          }
+        ],
+        "conversation_id": "2126710830905643441",
+        "created_at": "2026-11-29T07:40:05.000Z",
+        "display_text_range": [
+          21,
+          94
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T08:40:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126944270166966610"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1438420916518539267",
+              "start": 0,
+              "username": "200x0x1x"
+            },
+            {
+              "end": 20,
+              "id": "2087450430649544704",
+              "start": 10,
+              "username": "isouko125"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126944270166966610",
+        "in_reply_to_user_id": "1438420916518539267",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 12,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126710830905643441",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@200x0x1x @isouko125 这个感觉无法比较吧，如果是某个时间段的日本百合漫画思想和某个时间段的西方哲学思想比较感觉才有意义，或者是具体的作者和哲学家比较，直接比较有点太杂了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "原来是一个可爱的玉米症BPD女孩啊，就像纱世里一样努力活着呢。好棒好棒",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUQiPF"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2126947025459790042",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126211609320456192/V6eMxmvF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3082,
+          "following_count": 721,
+          "like_count": 30380,
+          "listed_count": 13,
+          "media_count": 2610,
+          "tweet_count": 29432
+        },
+        "url": "https://t.co/OblpvUQiPF",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-11-25T02:39:22.000Z",
+        "description": "ADHDの病み垢です。独り愚痴を言いたい。 友達が欲しいです",
+        "id": "1728241891765043200",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126944270166966610",
+        "name": "トキトワ　愚痴垢",
+        "pinned_tweet_id": "1771267010380382406",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2018696839420350464/LpXyAFLs_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 288,
+          "following_count": 456,
+          "like_count": 4916,
+          "listed_count": 0,
+          "media_count": 118,
+          "tweet_count": 1069
+        },
+        "url": "",
+        "username": "tokitotowa",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-12T08:07:29.000Z",
+        "description": "永遠に幻想の中で溺れている大号@shirochankawa1\n双相精分焦虑asd/无性别/泛性恋/碎碎念/尼特/电波系/病弱/💊恋痛症/黑深残/啥都沾点/oc/二次元/消肿比/同类互fo喵/古早/亚文化/oc梦/妄想症/cptsd/外星人\nqq群854686674，\n日本語/English/한국어，这里是郁郁子二代目",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 30,
+                "start": 15,
+                "username": "shirochankawa1"
+              }
+            ]
+          }
+        },
+        "id": "2087450430649544704",
+        "is_identity_verified": false,
+        "location": "理想乡",
+        "most_recent_tweet_id": "2126942541107134662",
+        "name": "鬱（低浮上",
+        "pinned_tweet_id": "2111834990531289431",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2087450430649544704/1792110437",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115174129318187008/FJtpp7Io_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 490,
+          "following_count": 315,
+          "like_count": 4638,
+          "listed_count": 1,
+          "media_count": 272,
+          "tweet_count": 1530
+        },
+        "url": "",
+        "username": "isouko125",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

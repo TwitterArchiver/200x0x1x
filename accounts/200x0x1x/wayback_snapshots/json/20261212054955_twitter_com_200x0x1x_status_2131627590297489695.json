@@ -1,0 +1,268 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2131627590297489695",
+    "created_at": "2026-12-12T05:49:55.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-12T06:49:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131627590297489695"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2061445654648389633",
+          "start": 3,
+          "username": "quixotic__20"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131627590297489695",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 12
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131488225881403753",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @quixotic__20: no I can't become 18 soon I haven't done anything useful with my life yet.. no friendships no talents no looks\nhttps://t.…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 262,
+        "media_key": "16_2131486410766970880",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HZSPmPVWcAAkfKM.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HZSPmPVWcAAkfKM.mp4"
+          }
+        ],
+        "width": 400
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2131627590297489695",
+        "created_at": "2026-12-12T05:49:55.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T06:49:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131627590297489695"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2061445654648389633",
+              "start": 3,
+              "username": "quixotic__20"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131627590297489695",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 12
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131488225881403753",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @quixotic__20: no I can't become 18 soon I haven't done anything useful with my life yet.. no friendships no talents no looks\nhttps://t.…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2131486410766970880"
+          ],
+          "media_source_tweet_id": [
+            "2131486422955917466"
+          ]
+        },
+        "author_id": "2061445654648389633",
+        "conversation_id": "2131488225881403753",
+        "created_at": "2026-12-11T20:36:08.000Z",
+        "display_text_range": [
+          0,
+          134
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T21:36:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131488225881403753"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/mHAwTEI9Zv",
+              "end": 134,
+              "expanded_url": "https://x.com/sabbath9732/status/2131486422955917466/photo/1",
+              "media_key": "16_2131486410766970880",
+              "start": 111,
+              "url": "https://t.co/mHAwTEI9Zv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131488225881403753",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "16_2131486410766970880"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6,
+          "impression_count": 1192,
+          "like_count": 103,
+          "quote_count": 1,
+          "reply_count": 8,
+          "retweet_count": 12
+        },
+        "reply_settings": "everyone",
+        "text": "no I can't become 18 soon I haven't done anything useful with my life yet.. no friendships no talents no looks\nhttps://t.co/mHAwTEI9Zv"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "原来是一个可爱的玉米症BPD女孩啊，就像纱世里一样努力活着呢。好棒好棒",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUQiPF"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2131627590297489695",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130635084390866944/wulScawn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3205,
+          "following_count": 731,
+          "like_count": 30786,
+          "listed_count": 13,
+          "media_count": 2614,
+          "tweet_count": 29697
+        },
+        "url": "https://t.co/OblpvUQiPF",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-01T13:53:52.000Z",
+        "description": "17 | ᦠ ┄  🩸🍽  𝚝𝚠𝚝\nᨳ🩷 ₊˚⊹ (old acc @quixotic_20 )",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 46,
+                "start": 34,
+                "username": "quixotic_20"
+              }
+            ]
+          }
+        },
+        "id": "2061445654648389633",
+        "is_identity_verified": false,
+        "location": "𝗚𝗠𝗧⁺⁰",
+        "most_recent_tweet_id": "2131514946764562687",
+        "name": "꒰ ᛝℛ𝔞𝔦𝔫ᛝ ꒱ྀི",
+        "pinned_tweet_id": "2111856903336669317",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2061445654648389633/1792854400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114063453501464576/5O5hbDjz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1683,
+          "following_count": 4322,
+          "like_count": 26538,
+          "listed_count": 16,
+          "media_count": 495,
+          "tweet_count": 5270
+        },
+        "url": "",
+        "username": "quixotic__20",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

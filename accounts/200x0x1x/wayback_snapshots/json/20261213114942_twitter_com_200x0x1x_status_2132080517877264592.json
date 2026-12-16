@@ -1,0 +1,218 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2132080517877264592",
+    "created_at": "2026-12-13T11:49:42.000Z",
+    "display_text_range": [
+      0,
+      2
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-13T12:49:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2132080517877264592"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/ashitakatko/st…",
+          "end": 26,
+          "expanded_url": "https://twitter.com/ashitakatko/status/2131774591898972211",
+          "start": 3,
+          "url": "https://t.co/muNphK9h7M"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132080517877264592",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131774591898972211",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "学习 https://t.co/muNphK9h7M"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2132080517877264592",
+        "created_at": "2026-12-13T11:49:42.000Z",
+        "display_text_range": [
+          0,
+          2
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T12:49:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132080517877264592"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/ashitakatko/st…",
+              "end": 26,
+              "expanded_url": "https://twitter.com/ashitakatko/status/2131774591898972211",
+              "start": 3,
+              "url": "https://t.co/muNphK9h7M"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132080517877264592",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131774591898972211",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "学习 https://t.co/muNphK9h7M"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2120579506167480320",
+        "conversation_id": "2131774591898972211",
+        "created_at": "2026-12-12T15:34:03.000Z",
+        "display_text_range": [
+          0,
+          150
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T16:34:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131774591898972211"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2131774591898972211",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 762,
+          "impression_count": 148782,
+          "like_count": 3375,
+          "quote_count": 16,
+          "reply_count": 57,
+          "retweet_count": 195
+        },
+        "reply_settings": "everyone",
+        "text": "翻译一下姆人的小众轻奢流行词\n\n皮肤饥渴症＝逼痒\n生理性喜欢＝馋男人身子\n金融性喜欢＝拜金\nnpd＝男的没惯着我\nincel＝骂女的了\n开发身体＝开淫趴\n配得感＝精致利己\n主体性＝自我中心\n大结果＝傍大款\n老式男友＝力工\n讨好型人格＝畏畏缩缩\n向上社交＝媚上欺下\n向下的自由不是自由＝锁紧裤裆待价而沽"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "原来是一个可爱的玉米症BPD女孩啊，就像纱世里一样努力活着呢。好棒好棒",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUQiPF"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2132080517877264592",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130635084390866944/wulScawn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3206,
+          "following_count": 729,
+          "like_count": 30819,
+          "listed_count": 13,
+          "media_count": 2614,
+          "tweet_count": 29704
+        },
+        "url": "https://t.co/OblpvUQiPF",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-11T18:08:47.000Z",
+        "description": "男同胞们不要人云亦云地跟风厌女，而是要经过深思熟虑，独立思考后，科学理性地厌女，要有理有据地厌，要发自内心，知行合一地厌，要像女性尊重男性一样尊重女性。",
+        "id": "2120579506167480320",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132068019325325784",
+        "name": "Ashitaka",
+        "pinned_tweet_id": "2120614656234721596",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2120579506167480320/1795868731",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120579592171712512/JEMjXhOC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 520,
+          "following_count": 13,
+          "like_count": 780,
+          "listed_count": 3,
+          "media_count": 87,
+          "tweet_count": 451
+        },
+        "url": "",
+        "username": "ashitakatko",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

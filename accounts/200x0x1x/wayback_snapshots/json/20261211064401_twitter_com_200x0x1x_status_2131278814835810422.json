@@ -1,0 +1,260 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2131204808959005116",
+    "created_at": "2026-12-11T06:44:01.000Z",
+    "display_text_range": [
+      17,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-11T07:44:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131278814835810422"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1614926957875195904",
+          "start": 0,
+          "username": "StararoundStar1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131278814835810422",
+    "in_reply_to_user_id": "1614926957875195904",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131204808959005116",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@StararoundStar1 😣😣😣"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3072,
+        "media_key": "3_2131204553261608961",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZOPP-TacAE6Zpk.jpg",
+        "width": 4096
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2131204808959005116",
+        "created_at": "2026-12-11T06:44:01.000Z",
+        "display_text_range": [
+          17,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T07:44:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131278814835810422"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1614926957875195904",
+              "start": 0,
+              "username": "StararoundStar1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131278814835810422",
+        "in_reply_to_user_id": "1614926957875195904",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131204808959005116",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@StararoundStar1 😣😣😣"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131204553261608961"
+          ]
+        },
+        "author_id": "1614926957875195904",
+        "conversation_id": "2131204808959005116",
+        "created_at": "2026-12-11T01:49:56.000Z",
+        "display_text_range": [
+          0,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T02:49:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131204808959005116"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/PiLUti7a8F",
+              "end": 54,
+              "expanded_url": "https://x.com/StararoundStar1/status/2131204808959005116/photo/1",
+              "media_key": "3_2131204553261608961",
+              "start": 31,
+              "url": "https://t.co/PiLUti7a8F"
+            },
+            {
+              "display_url": "x.com/200x0x1x/statu…",
+              "end": 78,
+              "expanded_url": "https://twitter.com/200x0x1x/status/1953061505559347634",
+              "start": 55,
+              "url": "https://t.co/cxx5Y19UVJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131204808959005116",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2131204553261608961"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 39,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1953061505559347634",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "去年暑假上海三号线站台。我当时跟你说暴雨夜的地铁很适合听盯鞋 https://t.co/PiLUti7a8F https://t.co/cxx5Y19UVJ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "原来是一个可爱的玉米症BPD女孩啊，就像纱世里一样努力活着呢。好棒好棒",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUQiPF"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2131278814835810422",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130635084390866944/wulScawn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3196,
+          "following_count": 732,
+          "like_count": 30760,
+          "listed_count": 13,
+          "media_count": 2614,
+          "tweet_count": 29677
+        },
+        "url": "https://t.co/OblpvUQiPF",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-01-16T10:06:35.000Z",
+        "description": "那些忽而现又有时隐而不见的飞",
+        "id": "1614926957875195904",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131204808959005116",
+        "name": "Solaris",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1614926957875195904/1794367914",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126621104907386880/3-VdpgLA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 43,
+          "following_count": 46,
+          "like_count": 180,
+          "listed_count": 0,
+          "media_count": 12,
+          "tweet_count": 33
+        },
+        "url": "",
+        "username": "StararoundStar1",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

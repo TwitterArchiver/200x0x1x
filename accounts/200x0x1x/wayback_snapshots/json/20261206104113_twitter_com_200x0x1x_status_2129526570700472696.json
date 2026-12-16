@@ -1,0 +1,261 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2129450362298085463",
+    "created_at": "2026-12-06T10:41:13.000Z",
+    "display_text_range": [
+      17,
+      46
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T11:41:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129526570700472696"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1614926957875195904",
+          "start": 0,
+          "username": "StararoundStar1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129526570700472696",
+    "in_reply_to_user_id": "1614926957875195904",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129450362298085463",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@StararoundStar1 妈妈摸背说像小恐龙，女儿都是妈妈的阿贝贝，这画面暖得不行。"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 291,
+        "media_key": "3_2129450351627767808",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY1Tz_-akAAj0k8.jpg",
+        "width": 382
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2129450362298085463",
+        "created_at": "2026-12-06T10:41:13.000Z",
+        "display_text_range": [
+          17,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T11:41:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129526570700472696"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1614926957875195904",
+              "start": 0,
+              "username": "StararoundStar1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129526570700472696",
+        "in_reply_to_user_id": "1614926957875195904",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129450362298085463",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@StararoundStar1 妈妈摸背说像小恐龙，女儿都是妈妈的阿贝贝，这画面暖得不行。"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129450351627767808"
+          ]
+        },
+        "author_id": "1614926957875195904",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2129450362298085463",
+        "created_at": "2026-12-06T05:38:24.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T06:38:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129450362298085463"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/0rFOmYeAE3",
+              "end": 68,
+              "expanded_url": "https://x.com/StararoundStar1/status/2129450362298085463/photo/1",
+              "media_key": "3_2129450351627767808",
+              "start": 45,
+              "url": "https://t.co/0rFOmYeAE3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129450362298085463",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2129450351627767808"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 142,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我躺在床上  我妈妈给我摸背的时候说我一直打哈欠张着嘴巴像小恐龙\n女儿都是妈妈的阿贝贝… https://t.co/0rFOmYeAE3"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "原来是一个可爱的玉米症BPD女孩啊，就像纱世里一样努力活着呢。好棒好棒",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUQiPF"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2129526570700472696",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127624513550700544/-770LjSp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3175,
+          "following_count": 729,
+          "like_count": 30608,
+          "listed_count": 13,
+          "media_count": 2614,
+          "tweet_count": 29601
+        },
+        "url": "https://t.co/OblpvUQiPF",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-01-16T10:06:35.000Z",
+        "description": "那些忽而现又有时隐而不见的飞",
+        "id": "1614926957875195904",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129450362298085463",
+        "name": "Solaris",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1614926957875195904/1794367914",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126621104907386880/3-VdpgLA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 34,
+          "following_count": 38,
+          "like_count": 166,
+          "listed_count": 0,
+          "media_count": 13,
+          "tweet_count": 35
+        },
+        "url": "",
+        "username": "StararoundStar1",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,228 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2129552534822146350",
+    "created_at": "2026-12-06T12:24:24.000Z",
+    "display_text_range": [
+      0,
+      95
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T13:24:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129552534822146350"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2019837448151326721",
+          "start": 3,
+          "username": "epif1n"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129552534822146350",
+    "lang": "es",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 2,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2036
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129019557180514759",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @epif1n: “te cortas porque estás triste verdad?”\nNo amigo, me corto porque me excita, perdón"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2129552534822146350",
+        "created_at": "2026-12-06T12:24:24.000Z",
+        "display_text_range": [
+          0,
+          95
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T13:24:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129552534822146350"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2019837448151326721",
+              "start": 3,
+              "username": "epif1n"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129552534822146350",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2036
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129019557180514759",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @epif1n: “te cortas porque estás triste verdad?”\nNo amigo, me corto porque me excita, perdón"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2019837448151326721",
+        "conversation_id": "2129019557180514759",
+        "created_at": "2026-12-05T01:06:32.000Z",
+        "display_text_range": [
+          0,
+          83
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T02:06:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129019557180514759"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2129019557180514759",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 306,
+          "impression_count": 45957,
+          "like_count": 6226,
+          "quote_count": 69,
+          "reply_count": 27,
+          "retweet_count": 2036
+        },
+        "reply_settings": "everyone",
+        "text": "“te cortas porque estás triste verdad?”\nNo amigo, me corto porque me excita, perdón"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "原来是一个可爱的玉米症BPD女孩啊，就像纱世里一样努力活着呢。好棒好棒",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUQiPF"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2129552534822146350",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127624513550700544/-770LjSp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3176,
+          "following_count": 730,
+          "like_count": 30627,
+          "listed_count": 13,
+          "media_count": 2614,
+          "tweet_count": 29612
+        },
+        "url": "https://t.co/OblpvUQiPF",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-06T18:19:33.000Z",
+        "description": "solo un llorón más \nig: @verrott6t",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 24,
+                "username": "verrott6t"
+              }
+            ]
+          }
+        },
+        "id": "2019837448151326721",
+        "is_identity_verified": false,
+        "location": "navaja",
+        "most_recent_tweet_id": "2129094391407034484",
+        "name": "Epif1n",
+        "pinned_tweet_id": "2123133900587442260",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2019837448151326721/1795624104",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127268314141392896/tt0M7eWr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 133,
+          "following_count": 83,
+          "like_count": 2778,
+          "listed_count": 0,
+          "media_count": 6,
+          "tweet_count": 277
+        },
+        "url": "",
+        "username": "epif1n",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

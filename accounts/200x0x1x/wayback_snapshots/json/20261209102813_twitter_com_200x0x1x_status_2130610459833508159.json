@@ -1,0 +1,293 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2130342149153870298",
+    "created_at": "2026-12-09T10:28:13.000Z",
+    "display_text_range": [
+      27,
+      32
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-09T11:28:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130610459833508159"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1804018929481981952",
+          "start": 0,
+          "username": "Extrustomach"
+        },
+        {
+          "end": 26,
+          "id": "1947259806009659392",
+          "start": 14,
+          "username": "imat3pain_9"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130610459833508159",
+    "in_reply_to_user_id": "1804018929481981952",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130609524386255336",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Extrustomach @imat3pain_9 爸爸的贝斯"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2130342149153870298",
+        "created_at": "2026-12-09T10:28:13.000Z",
+        "display_text_range": [
+          27,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T11:28:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130610459833508159"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1804018929481981952",
+              "start": 0,
+              "username": "Extrustomach"
+            },
+            {
+              "end": 26,
+              "id": "1947259806009659392",
+              "start": 14,
+              "username": "imat3pain_9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130610459833508159",
+        "in_reply_to_user_id": "1804018929481981952",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130609524386255336",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Extrustomach @imat3pain_9 爸爸的贝斯"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1804018929481981952",
+        "conversation_id": "2130342149153870298",
+        "created_at": "2026-12-09T10:24:30.000Z",
+        "display_text_range": [
+          13,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T11:24:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130609524386255336"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1947259806009659392",
+              "start": 0,
+              "username": "imat3pain_9"
+            },
+            {
+              "end": 22,
+              "id": "1438420916518539267",
+              "start": 13,
+              "username": "200x0x1x"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130609524386255336",
+        "in_reply_to_user_id": "1947259806009659392",
+        "lang": "qam",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130342149153870298",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@imat3pain_9 @200x0x1x"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "原来是一个可爱的玉米症BPD女孩啊，就像纱世里一样努力活着呢。好棒好棒",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUQiPF"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2130610459833508159",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127624513550700544/-770LjSp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3190,
+          "following_count": 734,
+          "like_count": 30718,
+          "listed_count": 13,
+          "media_count": 2614,
+          "tweet_count": 29656
+        },
+        "url": "https://t.co/OblpvUQiPF",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2024-06-21T05:11:02.000Z",
+        "description": "我看见这一代最杰出的头脑毁于翻译\n\n                                                                          原教旨地雷系/死人\n@Exthros_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 111,
+                "start": 102,
+                "username": "Exthros_"
+              }
+            ]
+          }
+        },
+        "id": "1804018929481981952",
+        "is_identity_verified": false,
+        "location": "Cloudflare",
+        "most_recent_tweet_id": "2130609524386255336",
+        "name": "gemini哭哭🥺",
+        "pinned_tweet_id": "1919684973126418640",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1804018929481981952/1756961148",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2006255535910445059/M_kdyH0c_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 470,
+          "following_count": 1198,
+          "like_count": 83919,
+          "listed_count": 1,
+          "media_count": 444,
+          "tweet_count": 11441
+        },
+        "url": "",
+        "username": "Extrustomach",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-21T11:38:25.000Z",
+        "description": "一个神经病单纯发泄吐槽的地方\n我是一个网蛆，我没人陪，我是一个网蛆，我没人倾诉，我是一个网蛆，我没人关心，我是一个网蛆，我没人在乎",
+        "id": "1947259806009659392",
+        "is_identity_verified": false,
+        "location": "熊喵喵",
+        "most_recent_tweet_id": "2130601403962023939",
+        "name": "4ever_Painfulmes",
+        "pinned_tweet_id": "2113318479705071663",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1947259806009659392/1795432422",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124826857405313024/5x42cQT7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 916,
+          "following_count": 24,
+          "like_count": 4616,
+          "listed_count": 1,
+          "media_count": 302,
+          "tweet_count": 2176
+        },
+        "url": "",
+        "username": "imat3pain_9",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

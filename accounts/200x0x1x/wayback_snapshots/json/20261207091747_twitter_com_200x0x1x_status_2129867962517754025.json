@@ -1,0 +1,192 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2129788597461270655",
+    "created_at": "2026-12-07T09:17:47.000Z",
+    "display_text_range": [
+      12,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-07T10:17:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129867962517754025"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2005165218570403840",
+          "start": 0,
+          "username": "ayanamiOv0"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129867962517754025",
+    "in_reply_to_user_id": "2005165218570403840",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129788597461270655",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ayanamiOv0 大脸盘"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2129788597461270655].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2129788597461270655",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2129788597461270655"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2129788597461270655",
+        "created_at": "2026-12-07T09:17:47.000Z",
+        "display_text_range": [
+          12,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T10:17:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129867962517754025"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2005165218570403840",
+              "start": 0,
+              "username": "ayanamiOv0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129867962517754025",
+        "in_reply_to_user_id": "2005165218570403840",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129788597461270655",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ayanamiOv0 大脸盘"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "原来是一个可爱的玉米症BPD女孩啊，就像纱世里一样努力活着呢。好棒好棒",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUQiPF"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2129867962517754025",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127624513550700544/-770LjSp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3185,
+          "following_count": 730,
+          "like_count": 30657,
+          "listed_count": 13,
+          "media_count": 2614,
+          "tweet_count": 29627
+        },
+        "url": "https://t.co/OblpvUQiPF",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-12-28T06:33:54.000Z",
+        "description": "选择性回fo\n我是ovo",
+        "id": "2005165218570403840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128788591577010455",
+        "name": "ovo",
+        "pinned_tweet_id": "2119722034129416244",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2005165218570403840/1770618043",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108522330674651136/kq2xcvCB_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 134,
+          "following_count": 98,
+          "like_count": 2989,
+          "listed_count": 3,
+          "media_count": 52,
+          "tweet_count": 507
+        },
+        "url": "",
+        "username": "ayanamiOv0",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

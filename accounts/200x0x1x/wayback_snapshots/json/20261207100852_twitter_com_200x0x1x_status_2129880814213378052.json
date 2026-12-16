@@ -1,0 +1,548 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2129700310763364352"
+      ],
+      "media_source_tweet_id": [
+        "2129700534630167034"
+      ]
+    },
+    "author_id": "1438420916518539267",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Television shows from around the world",
+          "id": "3",
+          "name": "TV Shows"
+        },
+        "entity": {
+          "id": "10046472497",
+          "name": "私がモテてどうすんだ"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+          "id": "130",
+          "name": "Multimedia Franchise"
+        },
+        "entity": {
+          "id": "1232762440460275712",
+          "name": "No Matter How I Look at It, It's You Guys' Fault I'm Not Popular!"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1074757527995277313",
+          "name": "Entertainment franchises"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1232762440460275712",
+          "name": "No Matter How I Look at It, It's You Guys' Fault I'm Not Popular!"
+        }
+      }
+    ],
+    "conversation_id": "2129880814213378052",
+    "created_at": "2026-12-07T10:08:52.000Z",
+    "display_text_range": [
+      0,
+      79
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-07T11:08:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129880814213378052"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 55,
+          "start": 34,
+          "tag": "私がモテないのはどう考えてもお前らが悪い"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2054007230349918209",
+          "start": 3,
+          "username": "sx4cide"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/1WsrNbxlwB",
+          "end": 79,
+          "expanded_url": "https://x.com/sx4cide/status/2129700534630167034/photo/1",
+          "media_key": "3_2129700310763364352",
+          "start": 56,
+          "url": "https://t.co/1WsrNbxlwB"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129880814213378052",
+    "lang": "tl",
+    "media_metadata": [
+      {
+        "media_key": "3_2129700310763364352"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 794
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129700534630167034",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @sx4cide: Tomoko Watamote Dump #私がモテないのはどう考えてもお前らが悪い https://t.co/1WsrNbxlwB"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2129700310763364352",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY43JiUW4AAWVrL.jpg",
+        "width": 1142
+      },
+      {
+        "height": 1972,
+        "media_key": "3_2129700420415016960",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY43P6zWUAA4dte.jpg",
+        "width": 1294
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2129700485074419713",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY43TrrWgAEPd6R.jpg",
+        "width": 1272
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129700310763364352"
+          ],
+          "media_source_tweet_id": [
+            "2129700534630167034"
+          ]
+        },
+        "author_id": "1438420916518539267",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "id": "10046472497",
+              "name": "私がモテてどうすんだ"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1232762440460275712",
+              "name": "No Matter How I Look at It, It's You Guys' Fault I'm Not Popular!"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1232762440460275712",
+              "name": "No Matter How I Look at It, It's You Guys' Fault I'm Not Popular!"
+            }
+          }
+        ],
+        "conversation_id": "2129880814213378052",
+        "created_at": "2026-12-07T10:08:52.000Z",
+        "display_text_range": [
+          0,
+          79
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T11:08:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129880814213378052"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 55,
+              "start": 34,
+              "tag": "私がモテないのはどう考えてもお前らが悪い"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2054007230349918209",
+              "start": 3,
+              "username": "sx4cide"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/1WsrNbxlwB",
+              "end": 79,
+              "expanded_url": "https://x.com/sx4cide/status/2129700534630167034/photo/1",
+              "media_key": "3_2129700310763364352",
+              "start": 56,
+              "url": "https://t.co/1WsrNbxlwB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129880814213378052",
+        "lang": "tl",
+        "media_metadata": [
+          {
+            "media_key": "3_2129700310763364352"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 794
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129700534630167034",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @sx4cide: Tomoko Watamote Dump #私がモテないのはどう考えてもお前らが悪い https://t.co/1WsrNbxlwB"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129700310763364352",
+            "3_2129700420415016960",
+            "3_2129700485074419713"
+          ]
+        },
+        "author_id": "2054007230349918209",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "id": "10046472497",
+              "name": "私がモテてどうすんだ"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1232762440460275712",
+              "name": "No Matter How I Look at It, It's You Guys' Fault I'm Not Popular!"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1232762440460275712",
+              "name": "No Matter How I Look at It, It's You Guys' Fault I'm Not Popular!"
+            }
+          }
+        ],
+        "conversation_id": "2129700534630167034",
+        "created_at": "2026-12-06T22:12:30.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T23:12:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129700534630167034"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 42,
+              "start": 21,
+              "tag": "私がモテないのはどう考えてもお前らが悪い"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/1WsrNbxlwB",
+              "end": 66,
+              "expanded_url": "https://x.com/sx4cide/status/2129700534630167034/photo/1",
+              "media_key": "3_2129700310763364352",
+              "start": 43,
+              "url": "https://t.co/1WsrNbxlwB"
+            },
+            {
+              "display_url": "pic.x.com/1WsrNbxlwB",
+              "end": 66,
+              "expanded_url": "https://x.com/sx4cide/status/2129700534630167034/photo/2",
+              "media_key": "3_2129700420415016960",
+              "start": 43,
+              "url": "https://t.co/1WsrNbxlwB"
+            },
+            {
+              "display_url": "pic.x.com/1WsrNbxlwB",
+              "end": 66,
+              "expanded_url": "https://x.com/sx4cide/status/2129700534630167034/photo/3",
+              "media_key": "3_2129700485074419713",
+              "start": 43,
+              "url": "https://t.co/1WsrNbxlwB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129700534630167034",
+        "lang": "tl",
+        "media_metadata": [
+          {
+            "media_key": "3_2129700310763364352"
+          },
+          {
+            "media_key": "3_2129700420415016960"
+          },
+          {
+            "media_key": "3_2129700485074419713"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1564,
+          "impression_count": 38245,
+          "like_count": 7185,
+          "quote_count": 6,
+          "reply_count": 11,
+          "retweet_count": 794
+        },
+        "reply_settings": "everyone",
+        "text": "Tomoko Watamote Dump #私がモテないのはどう考えてもお前らが悪い https://t.co/1WsrNbxlwB"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "原来是一个可爱的玉米症BPD女孩啊，就像纱世里一样努力活着呢。好棒好棒",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUQiPF"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2129880814213378052",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127624513550700544/-770LjSp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3185,
+          "following_count": 731,
+          "like_count": 30660,
+          "listed_count": 13,
+          "media_count": 2614,
+          "tweet_count": 29628
+        },
+        "url": "https://t.co/OblpvUQiPF",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T01:14:33.000Z",
+        "description": "🎧🌸 She/Her ꒰ა⚰︎໒꒱ |  . Priv : @sx4vival\nISFP Sx4 EFVL RLOEI | DMs open ৎ𝄢",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 39,
+                "start": 30,
+                "username": "sx4vival"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ko-fi.com/sx4cide",
+                "end": 23,
+                "expanded_url": "https://ko-fi.com/sx4cide",
+                "start": 0,
+                "url": "https://t.co/zyJYjhhar7"
+              }
+            ]
+          }
+        },
+        "id": "2054007230349918209",
+        "is_identity_verified": false,
+        "location": "18",
+        "most_recent_tweet_id": "2129776753430122496",
+        "name": "꒰ . 🪽 。Riri ◟ `` ˖",
+        "pinned_tweet_id": "2124322571772436884",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054007230349918209/1794171786",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120255746902233088/DaJ0ve-G_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4907,
+          "following_count": 258,
+          "like_count": 22632,
+          "listed_count": 13,
+          "media_count": 91,
+          "tweet_count": 900
+        },
+        "url": "https://t.co/zyJYjhhar7",
+        "username": "sx4cide",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

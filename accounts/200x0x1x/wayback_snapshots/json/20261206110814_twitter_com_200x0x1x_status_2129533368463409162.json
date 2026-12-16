@@ -1,0 +1,480 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to  marketing and advertiser agencies, publishers of magazines, newspapers, blogs, books",
+          "id": "1557697121477832705",
+          "name": "Publisher & News Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "id": "1280550787207147521",
+          "name": "Arts & culture"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Books and literature",
+          "id": "847519659179954178",
+          "name": "Books"
+        }
+      },
+      {
+        "domain": {
+          "description": "A product taxonomy for labeling categories of products. ",
+          "id": "173",
+          "name": "Product Taxonomy"
+        },
+        "entity": {
+          "description": "Books and literature",
+          "id": "847519659179954178",
+          "name": "Books"
+        }
+      }
+    ],
+    "conversation_id": "2013202055356424345",
+    "created_at": "2026-12-06T11:08:14.000Z",
+    "display_text_range": [
+      11,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T12:08:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129533368463409162"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1724788638540861440",
+          "start": 0,
+          "username": "poping390"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129533368463409162",
+    "in_reply_to_user_id": "1724788638540861440",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2013202055356424345",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@poping390 那俄罗斯文学完蛋了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 500,
+        "media_key": "3_2013201542308868097",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/G_BUIuaWsAESAbp.jpg",
+        "width": 375
+      },
+      {
+        "height": 787,
+        "media_key": "3_2013201542313046017",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/G_BUIubWcAEzrUy.jpg",
+        "width": 720
+      },
+      {
+        "height": 768,
+        "media_key": "3_2013201542300438528",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/G_BUIuYWEAAkkrW.jpg",
+        "width": 1024
+      },
+      {
+        "height": 1017,
+        "media_key": "3_2013201542334099456",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/G_BUIugXsAA0oD-.jpg",
+        "width": 736
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to  marketing and advertiser agencies, publishers of magazines, newspapers, blogs, books",
+              "id": "1557697121477832705",
+              "name": "Publisher & News Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Books and literature",
+              "id": "847519659179954178",
+              "name": "Books"
+            }
+          },
+          {
+            "domain": {
+              "description": "A product taxonomy for labeling categories of products. ",
+              "id": "173",
+              "name": "Product Taxonomy"
+            },
+            "entity": {
+              "description": "Books and literature",
+              "id": "847519659179954178",
+              "name": "Books"
+            }
+          }
+        ],
+        "conversation_id": "2013202055356424345",
+        "created_at": "2026-12-06T11:08:14.000Z",
+        "display_text_range": [
+          11,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T12:08:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129533368463409162"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1724788638540861440",
+              "start": 0,
+              "username": "poping390"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129533368463409162",
+        "in_reply_to_user_id": "1724788638540861440",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2013202055356424345",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@poping390 那俄罗斯文学完蛋了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2013201542308868097",
+            "3_2013201542313046017",
+            "3_2013201542300438528",
+            "3_2013201542334099456"
+          ]
+        },
+        "author_id": "1724788638540861440",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "President of Russia Vladimir Putin",
+              "id": "864931126132985856",
+              "name": "Vladimir Putin"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "description": "President of Russia Vladimir Putin",
+              "id": "864931126132985856",
+              "name": "Vladimir Putin"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "President of Russia Vladimir Putin",
+              "id": "864931126132985856",
+              "name": "Vladimir Putin"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politician",
+              "id": "1070032753834438656",
+              "name": "Political figures"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1542094279727652864",
+              "name": "Russian political figures"
+            }
+          }
+        ],
+        "conversation_id": "2013202055356424345",
+        "created_at": "2026-01-19T10:49:08.000Z",
+        "display_text_range": [
+          0,
+          134
+        ],
+        "edit_controls": {
+          "editable_until": "2026-01-19T11:47:07.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2013201548818759839",
+          "2013202055356424345"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Cgp8siXCvn",
+              "end": 158,
+              "expanded_url": "https://x.com/poping390/status/2013202055356424345/photo/1",
+              "media_key": "3_2013201542308868097",
+              "start": 135,
+              "url": "https://t.co/Cgp8siXCvn"
+            },
+            {
+              "display_url": "pic.x.com/Cgp8siXCvn",
+              "end": 158,
+              "expanded_url": "https://x.com/poping390/status/2013202055356424345/photo/2",
+              "media_key": "3_2013201542313046017",
+              "start": 135,
+              "url": "https://t.co/Cgp8siXCvn"
+            },
+            {
+              "display_url": "pic.x.com/Cgp8siXCvn",
+              "end": 158,
+              "expanded_url": "https://x.com/poping390/status/2013202055356424345/photo/3",
+              "media_key": "3_2013201542300438528",
+              "start": 135,
+              "url": "https://t.co/Cgp8siXCvn"
+            },
+            {
+              "display_url": "pic.x.com/Cgp8siXCvn",
+              "end": 158,
+              "expanded_url": "https://x.com/poping390/status/2013202055356424345/photo/4",
+              "media_key": "3_2013201542334099456",
+              "start": 135,
+              "url": "https://t.co/Cgp8siXCvn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2013202055356424345",
+        "lang": "ko",
+        "media_metadata": [
+          {
+            "media_key": "3_2013201542308868097"
+          },
+          {
+            "media_key": "3_2013201542313046017"
+          },
+          {
+            "media_key": "3_2013201542300438528"
+          },
+          {
+            "media_key": "3_2013201542334099456"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 373,
+          "impression_count": 154149,
+          "like_count": 661,
+          "quote_count": 269,
+          "reply_count": 6,
+          "retweet_count": 110
+        },
+        "reply_settings": "everyone",
+        "text": "러시아 특유의 중2병 코어가 너무 좋다 \n\n이게 뭐냐면 러시아 문학에 나오는 \n가난한 소년이  불안한 삶을 끝내려 \n내일 모래 살자를  할것 같은 느낌의 코어다 \n\n푸틴에 의한 평생 최저시급의 삶 \n미래가 없어 보이는 모습이 구원콤을 건드림 https://t.co/Cgp8siXCvn"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "原来是一个可爱的玉米症BPD女孩啊，就像纱世里一样努力活着呢。好棒好棒",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUQiPF"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2129533368463409162",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127624513550700544/-770LjSp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3175,
+          "following_count": 729,
+          "like_count": 30610,
+          "listed_count": 13,
+          "media_count": 2614,
+          "tweet_count": 29604
+        },
+        "url": "https://t.co/OblpvUQiPF",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-11-15T13:57:25.000Z",
+        "description": "저는 미쳤구요 제정신이 아닙니다.\n미성년자는 저 구독 하지마세요",
+        "id": "1724788638540861440",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129518861959455057",
+        "name": "Бляня",
+        "pinned_tweet_id": "2105611856341815579",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098972223092719616/sqMf9CrQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17560,
+          "following_count": 160,
+          "like_count": 12352,
+          "listed_count": 9,
+          "media_count": 1584,
+          "tweet_count": 13774
+        },
+        "url": "",
+        "username": "poping390",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,346 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2132064380363923456"
+      ],
+      "media_source_tweet_id": [
+        "2132064517266067782"
+      ]
+    },
+    "author_id": "1438420916518539267",
+    "conversation_id": "2132174864132034832",
+    "created_at": "2026-12-13T18:04:36.000Z",
+    "display_text_range": [
+      0,
+      40
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-13T19:04:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132174864132034832"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1569793046447005696",
+          "start": 3,
+          "username": "nabegoroshi"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/bF4WilFx7m",
+          "end": 40,
+          "expanded_url": "https://x.com/nabegoroshi/status/2132064517266067782/video/1",
+          "media_key": "13_2132064380363923456",
+          "start": 17,
+          "url": "https://t.co/bF4WilFx7m"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132174864132034832",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "13_2132064380363923456"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 31
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132064517266067782",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @nabegoroshi: https://t.co/bF4WilFx7m"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 10007,
+        "height": 1080,
+        "media_key": "13_2132064380363923456",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2132064380363923456/img/GCQEzSqDebCnc3kq.jpg",
+        "public_metrics": {
+          "view_count": 1632
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 288000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2132064380363923456/vid/avc1/480x270/xQJBC1CHiaHzqApc.mp4?tag=14"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2132064380363923456/vid/avc1/640x360/SvpBPaiMuQhAsEWj.mp4?tag=14"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2132064380363923456/vid/avc1/1280x720/t0YhiHmr0EW1JtFW.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2132064380363923456/pl/IwRdj3mRBwFzADHe.m3u8?tag=14&v=cfc"
+          }
+        ],
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2132064380363923456"
+          ],
+          "media_source_tweet_id": [
+            "2132064517266067782"
+          ]
+        },
+        "author_id": "1438420916518539267",
+        "conversation_id": "2132174864132034832",
+        "created_at": "2026-12-13T18:04:36.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T19:04:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132174864132034832"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1569793046447005696",
+              "start": 3,
+              "username": "nabegoroshi"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/bF4WilFx7m",
+              "end": 40,
+              "expanded_url": "https://x.com/nabegoroshi/status/2132064517266067782/video/1",
+              "media_key": "13_2132064380363923456",
+              "start": 17,
+              "url": "https://t.co/bF4WilFx7m"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132174864132034832",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2132064380363923456"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 31
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132064517266067782",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @nabegoroshi: https://t.co/bF4WilFx7m"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2132064380363923456"
+          ]
+        },
+        "author_id": "1569793046447005696",
+        "conversation_id": "2132064517266067782",
+        "created_at": "2026-12-13T10:46:07.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T11:46:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132064517266067782"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/bF4WilFx7m",
+              "end": 23,
+              "expanded_url": "https://x.com/nabegoroshi/status/2132064517266067782/video/1",
+              "media_key": "13_2132064380363923456",
+              "start": 0,
+              "url": "https://t.co/bF4WilFx7m"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132064517266067782",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2132064380363923456"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 44,
+          "impression_count": 5135,
+          "like_count": 261,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 31
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/bF4WilFx7m"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "原来是一个可爱的玉米症BPD女孩啊，就像纱世里一样努力活着呢。好棒好棒",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUQiPF"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2132174864132034832",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130635084390866944/wulScawn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3204,
+          "following_count": 729,
+          "like_count": 30849,
+          "listed_count": 13,
+          "media_count": 2615,
+          "tweet_count": 29720
+        },
+        "url": "https://t.co/OblpvUQiPF",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-09-13T21:00:17.000Z",
+        "description": "イラストと漫画(@nurihami)\n【Skeb募集中】https://t.co/f8mvhEOoVJ",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 17,
+                "start": 8,
+                "username": "nurihami"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "skeb.jp/@nabegoroshi",
+                "end": 51,
+                "expanded_url": "https://skeb.jp/@nabegoroshi",
+                "start": 28,
+                "url": "https://t.co/f8mvhEOoVJ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "lit.link/nabegoroshi",
+                "end": 23,
+                "expanded_url": "https://lit.link/nabegoroshi",
+                "start": 0,
+                "url": "https://t.co/Vf74SZwP8W"
+              }
+            ]
+          }
+        },
+        "id": "1569793046447005696",
+        "is_identity_verified": false,
+        "location": "何かあればdmへ",
+        "most_recent_tweet_id": "2132128353637503322",
+        "name": "鍋564",
+        "pinned_tweet_id": "2132064517266067782",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1569793046447005696/1751976108",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061072137151291392/YethSN2i_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 16529,
+          "following_count": 26,
+          "like_count": 2324,
+          "listed_count": 89,
+          "media_count": 583,
+          "tweet_count": 1199
+        },
+        "url": "https://t.co/Vf74SZwP8W",
+        "username": "nabegoroshi",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

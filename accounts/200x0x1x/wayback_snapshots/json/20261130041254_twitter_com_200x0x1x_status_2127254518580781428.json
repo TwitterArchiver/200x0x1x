@@ -1,0 +1,367 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2126958655266341321",
+    "created_at": "2026-11-30T04:12:54.000Z",
+    "display_text_range": [
+      24,
+      104
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T05:12:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127254518580781428"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2013553953041235968",
+          "start": 0,
+          "username": "lxgy1024"
+        },
+        {
+          "end": 23,
+          "id": "164224930",
+          "start": 10,
+          "username": "MinakoOikawa"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127254518580781428",
+    "in_reply_to_user_id": "2013553953041235968",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126958655266341321",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@lxgy1024 @MinakoOikawa 为什么要自相残杀，为什么会变成这样\n终究认同无法战胜人性吗…………但是历史上曾有过吧\n宏大。。。叙。。事。。。已。。。。。死\n我。。。。。活不下去。。了。。。。"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 585,
+        "media_key": "3_2126957956478410752",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYR4_ggWIAAXjAF.png",
+        "width": 761
+      },
+      {
+        "height": 516,
+        "media_key": "3_2126957956507820032",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYR4_gnW4AAhWgQ.jpg",
+        "width": 1149
+      },
+      {
+        "height": 478,
+        "media_key": "3_2126957960999919616",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYR4_xWW4AAI-uQ.jpg",
+        "width": 1143
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2126958655266341321",
+        "created_at": "2026-11-30T04:12:54.000Z",
+        "display_text_range": [
+          24,
+          104
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T05:12:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127254518580781428"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2013553953041235968",
+              "start": 0,
+              "username": "lxgy1024"
+            },
+            {
+              "end": 23,
+              "id": "164224930",
+              "start": 10,
+              "username": "MinakoOikawa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127254518580781428",
+        "in_reply_to_user_id": "2013553953041235968",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126958655266341321",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@lxgy1024 @MinakoOikawa 为什么要自相残杀，为什么会变成这样\n终究认同无法战胜人性吗…………但是历史上曾有过吧\n宏大。。。叙。。事。。。已。。。。。死\n我。。。。。活不下去。。了。。。。"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126957956478410752",
+            "3_2126957956507820032",
+            "3_2126957960999919616"
+          ]
+        },
+        "author_id": "2013553953041235968",
+        "conversation_id": "2126958655266341321",
+        "created_at": "2026-11-29T08:37:15.000Z",
+        "display_text_range": [
+          0,
+          116
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T09:37:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126958655266341321"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 27,
+              "id": "164224930",
+              "start": 14,
+              "username": "MinakoOikawa"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/pSHi0ZAzUg",
+              "end": 140,
+              "expanded_url": "https://x.com/lxgy1024/status/2126958655266341321/photo/1",
+              "media_key": "3_2126957956478410752",
+              "start": 117,
+              "url": "https://t.co/pSHi0ZAzUg"
+            },
+            {
+              "display_url": "pic.x.com/pSHi0ZAzUg",
+              "end": 140,
+              "expanded_url": "https://x.com/lxgy1024/status/2126958655266341321/photo/2",
+              "media_key": "3_2126957956507820032",
+              "start": 117,
+              "url": "https://t.co/pSHi0ZAzUg"
+            },
+            {
+              "display_url": "pic.x.com/pSHi0ZAzUg",
+              "end": 140,
+              "expanded_url": "https://x.com/lxgy1024/status/2126958655266341321/photo/3",
+              "media_key": "3_2126957960999919616",
+              "start": 117,
+              "url": "https://t.co/pSHi0ZAzUg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126958655266341321",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126957956478410752"
+          },
+          {
+            "media_key": "3_2126957956507820032"
+          },
+          {
+            "media_key": "3_2126957960999919616"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7,
+          "impression_count": 16493,
+          "like_count": 26,
+          "quote_count": 8,
+          "reply_count": 23,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我觉得这个世界不该是这样的 @MinakoOikawa \n……很大的哭\n为什么要自相残杀，为什么会变成这样\n终究认同无法战胜人性吗…………但是历史上曾有过吧\n宏大。。。叙。。事。。。已。。。。。死\n我。。。。。活不下去。。了。。。。 https://t.co/pSHi0ZAzUg"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "原来是一个可爱的玉米症BPD女孩啊，就像纱世里一样努力活着呢。好棒好棒",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUQiPF"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2127254518580781428",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126211609320456192/V6eMxmvF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3086,
+          "following_count": 724,
+          "like_count": 30396,
+          "listed_count": 13,
+          "media_count": 2610,
+          "tweet_count": 29441
+        },
+        "url": "https://t.co/OblpvUQiPF",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-20T10:07:46.000Z",
+        "description": "より良い物語、私たちの最高のもの、全世界が出会うのを待っています。\n最喜欢的妹妹@sheepahead\nMTF ( maybe )，持证含糖，欢迎互fo \nOIer ( was )，坐标杭州，欢迎来面",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 51,
+                "start": 40,
+                "username": "sheepahead"
+              }
+            ]
+          }
+        },
+        "id": "2013553953041235968",
+        "is_identity_verified": false,
+        "location": "Shinjuku-ku, Tokyo",
+        "most_recent_tweet_id": "2127212607702757741",
+        "name": "赶月めいり",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2013553953041235968/1768961165",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2077384843563012096/I_j8ylkn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 373,
+          "following_count": 321,
+          "like_count": 1785,
+          "listed_count": 0,
+          "media_count": 52,
+          "tweet_count": 516
+        },
+        "url": "",
+        "username": "lxgy1024",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-07-08T10:19:29.000Z",
+        "description": "女神代行 / Prev. SWE @Google / 空手道應酬 /  OIer / Cosplay / My views / HRT since 2022.11.12",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 24,
+                "start": 17,
+                "username": "Google"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "shuizilong.com",
+                "end": 23,
+                "expanded_url": "http://www.shuizilong.com/",
+                "start": 0,
+                "url": "https://t.co/jcBGh2Sy3p"
+              }
+            ]
+          }
+        },
+        "id": "164224930",
+        "is_identity_verified": false,
+        "location": "Shanghai, China",
+        "most_recent_tweet_id": "2127154756212932932",
+        "name": "柯蕾特・アナスタシア",
+        "pinned_tweet_id": "2061913149675290987",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/164224930/1681246278",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127036615298371584/TVk9r9S1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 36744,
+          "following_count": 6644,
+          "like_count": 101620,
+          "listed_count": 166,
+          "media_count": 2944,
+          "tweet_count": 71509
+        },
+        "url": "https://t.co/jcBGh2Sy3p",
+        "username": "MinakoOikawa",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

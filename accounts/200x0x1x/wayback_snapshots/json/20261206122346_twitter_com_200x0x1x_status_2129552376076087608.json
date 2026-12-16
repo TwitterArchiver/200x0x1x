@@ -1,0 +1,342 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2129102517112123392"
+      ],
+      "media_source_tweet_id": [
+        "2129102587291107392"
+      ]
+    },
+    "author_id": "1438420916518539267",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2129552376076087608",
+    "created_at": "2026-12-06T12:23:46.000Z",
+    "display_text_range": [
+      0,
+      52
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T13:23:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129552376076087608"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2032436888334946304",
+          "start": 3,
+          "username": "guisuwer"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/Lrwsk1Lhln",
+          "end": 52,
+          "expanded_url": "https://x.com/guisuwer/status/2129102587291107392/video/1",
+          "media_key": "13_2129102517112123392",
+          "start": 29,
+          "url": "https://t.co/Lrwsk1Lhln"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129552376076087608",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2129102517112123392"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 492
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129102587291107392",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @guisuwer: 我在学校骂不过别人我就这样子 https://t.co/Lrwsk1Lhln"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 8433,
+        "height": 720,
+        "media_key": "13_2129102517112123392",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2129102517112123392/img/BaEvDdt5eJS0XcZW.jpg",
+        "public_metrics": {
+          "view_count": 34862
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 288000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2129102517112123392/vid/avc1/480x270/hSBHEhtp6tb02OY0.mp4?tag=14"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2129102517112123392/vid/avc1/640x360/IZ0OKv9EzKpM5N1J.mp4?tag=14"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2129102517112123392/vid/avc1/1280x720/33pwgeWhYZKE3nr4.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2129102517112123392/pl/GHOttyxfidnnMghd.m3u8?tag=14"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2129102517112123392"
+          ],
+          "media_source_tweet_id": [
+            "2129102587291107392"
+          ]
+        },
+        "author_id": "1438420916518539267",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2129552376076087608",
+        "created_at": "2026-12-06T12:23:46.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T13:23:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129552376076087608"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2032436888334946304",
+              "start": 3,
+              "username": "guisuwer"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Lrwsk1Lhln",
+              "end": 52,
+              "expanded_url": "https://x.com/guisuwer/status/2129102587291107392/video/1",
+              "media_key": "13_2129102517112123392",
+              "start": 29,
+              "url": "https://t.co/Lrwsk1Lhln"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129552376076087608",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2129102517112123392"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 492
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129102587291107392",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @guisuwer: 我在学校骂不过别人我就这样子 https://t.co/Lrwsk1Lhln"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2129102517112123392"
+          ]
+        },
+        "author_id": "2032436888334946304",
+        "conversation_id": "2129102587291107392",
+        "created_at": "2026-12-05T06:36:28.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T07:36:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129102587291107392"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Lrwsk1Lhln",
+              "end": 38,
+              "expanded_url": "https://x.com/guisuwer/status/2129102587291107392/video/1",
+              "media_key": "13_2129102517112123392",
+              "start": 15,
+              "url": "https://t.co/Lrwsk1Lhln"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129102587291107392",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2129102517112123392"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 631,
+          "impression_count": 73331,
+          "like_count": 3548,
+          "quote_count": 15,
+          "reply_count": 29,
+          "retweet_count": 492
+        },
+        "reply_settings": "everyone",
+        "text": "我在学校骂不过别人我就这样子 https://t.co/Lrwsk1Lhln"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "原来是一个可爱的玉米症BPD女孩啊，就像纱世里一样努力活着呢。好棒好棒",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUQiPF"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2129552376076087608",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127624513550700544/-770LjSp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3176,
+          "following_count": 730,
+          "like_count": 30626,
+          "listed_count": 13,
+          "media_count": 2614,
+          "tweet_count": 29611
+        },
+        "url": "https://t.co/OblpvUQiPF",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-13T12:41:49.000Z",
+        "description": "无性恋｜性别流动\n生产日期：2009.2.21\n亚文化小子\n不喜欢性行为，会感到心里不适和反胃\n一般性情友善，被惹怒了就会暴躁，欢迎所有朋友",
+        "id": "2032436888334946304",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129128534631448820",
+        "name": "NEGEV♠️🍥",
+        "pinned_tweet_id": "2083621309628723328",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2032436888334946304/1796216182",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128111016512978944/OctqF7ax_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 374,
+          "following_count": 110,
+          "like_count": 1358,
+          "listed_count": 0,
+          "media_count": 180,
+          "tweet_count": 544
+        },
+        "url": "",
+        "username": "guisuwer",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

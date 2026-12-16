@@ -1,0 +1,228 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2129550062867120341",
+    "created_at": "2026-12-06T12:14:34.000Z",
+    "display_text_range": [
+      0,
+      51
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T13:14:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129550062867120341"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1763646250149105664",
+          "start": 3,
+          "username": "wccsin"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129550062867120341",
+    "lang": "fr",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 19
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129356202245042441",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @wccsin: mon pied qui écrase ta bite si mignonne"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2129550062867120341",
+        "created_at": "2026-12-06T12:14:34.000Z",
+        "display_text_range": [
+          0,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T13:14:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129550062867120341"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1763646250149105664",
+              "start": 3,
+              "username": "wccsin"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129550062867120341",
+        "lang": "fr",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 19
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129356202245042441",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @wccsin: mon pied qui écrase ta bite si mignonne"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1763646250149105664",
+        "conversation_id": "2129356202245042441",
+        "created_at": "2026-12-05T23:24:14.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T00:24:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129356202245042441"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2129356202245042441",
+        "lang": "fr",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 23,
+          "impression_count": 7313,
+          "like_count": 294,
+          "quote_count": 3,
+          "reply_count": 10,
+          "retweet_count": 19
+        },
+        "reply_settings": "everyone",
+        "text": "mon pied qui écrase ta bite si mignonne"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "原来是一个可爱的玉米症BPD女孩啊，就像纱世里一样努力活着呢。好棒好棒",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUQiPF"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2129550062867120341",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127624513550700544/-770LjSp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3176,
+          "following_count": 729,
+          "like_count": 30621,
+          "listed_count": 13,
+          "media_count": 2614,
+          "tweet_count": 29609
+        },
+        "url": "https://t.co/OblpvUQiPF",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-03-01T19:23:39.000Z",
+        "description": "",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "paypal.me/sinvvv",
+                "end": 23,
+                "expanded_url": "https://www.paypal.me/sinvvv",
+                "start": 0,
+                "url": "https://t.co/M0RSDZawKi"
+              }
+            ]
+          }
+        },
+        "id": "1763646250149105664",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129358931336335493",
+        "name": "💉: ëëë",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127097079537262592/Ef6eQERQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 486,
+          "following_count": 16,
+          "like_count": 606,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 115
+        },
+        "url": "https://t.co/M0RSDZawKi",
+        "username": "wccsin",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

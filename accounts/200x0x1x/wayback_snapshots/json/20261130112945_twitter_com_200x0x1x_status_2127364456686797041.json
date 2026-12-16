@@ -1,0 +1,418 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1438420916518539267",
+    "conversation_id": "2127364456686797041",
+    "created_at": "2026-11-30T11:29:45.000Z",
+    "display_text_range": [
+      0,
+      3
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T12:29:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2127364456686797041"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/asano_inio/sta…",
+          "end": 27,
+          "expanded_url": "https://twitter.com/asano_inio/status/2127240581982351581",
+          "start": 4,
+          "url": "https://t.co/zSH6Jq0Q23"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127364456686797041",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127240581982351581",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我去呀 https://t.co/zSH6Jq0Q23"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2127238781137043456",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYV4Zp4bwAAKKzX.jpg",
+        "width": 3123
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2127238781136969728",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYV4Zp4aoAAud0q.jpg",
+        "width": 3096
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2127238781149532160",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYV4Zp7aUAAjjM2.jpg",
+        "width": 3106
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2127238781145395200",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYV4Zp6bMAAeR1s.jpg",
+        "width": 3087
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2127238781136986113",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYV4Zp4a4AEIJ__.jpg",
+        "width": 3127
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2127238781149593601",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYV4Zp7bQAEFlFx.jpg",
+        "width": 3123
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1438420916518539267",
+        "conversation_id": "2127364456686797041",
+        "created_at": "2026-11-30T11:29:45.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T12:29:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127364456686797041"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/asano_inio/sta…",
+              "end": 27,
+              "expanded_url": "https://twitter.com/asano_inio/status/2127240581982351581",
+              "start": 4,
+              "url": "https://t.co/zSH6Jq0Q23"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127364456686797041",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127240581982351581",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我去呀 https://t.co/zSH6Jq0Q23"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127238781137043456",
+            "3_2127238781136969728",
+            "3_2127238781149532160",
+            "3_2127238781145395200",
+            "3_2127238781136986113",
+            "3_2127238781149593601"
+          ]
+        },
+        "author_id": "304656256",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Inio Asano (浅野いにお)",
+              "id": "1088552203441172480",
+              "name": "Inio Asano (浅野いにお)"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          }
+        ],
+        "conversation_id": "2127240581982351581",
+        "created_at": "2026-11-30T03:17:31.000Z",
+        "display_text_range": [
+          0,
+          105
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T04:17:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127240581982351581"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "あなたの人生に生きるための、漫画を。ビッグコミックスペリオールが贈る新・青年漫画レーベル",
+              "display_url": "myu-superior.jp/#one-shot",
+              "end": 105,
+              "expanded_url": "https://myu-superior.jp/#one-shot",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2127234127493824512/MQVzaJil?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2127234127493824512/MQVzaJil?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 82,
+              "status": 200,
+              "title": "スペリオールμ（ミュー）",
+              "unwound_url": "https://myu-superior.jp/#one-shot",
+              "url": "https://t.co/qNy8m4VMeW"
+            },
+            {
+              "display_url": "pic.x.com/iiNjbIIkhG",
+              "end": 129,
+              "expanded_url": "https://x.com/asano_inio/status/2127240581982351581/photo/1",
+              "media_key": "3_2127238781137043456",
+              "start": 106,
+              "url": "https://t.co/iiNjbIIkhG"
+            },
+            {
+              "display_url": "pic.x.com/iiNjbIIkhG",
+              "end": 129,
+              "expanded_url": "https://x.com/asano_inio/status/2127240581982351581/photo/2",
+              "media_key": "3_2127238781136969728",
+              "start": 106,
+              "url": "https://t.co/iiNjbIIkhG"
+            },
+            {
+              "display_url": "pic.x.com/iiNjbIIkhG",
+              "end": 129,
+              "expanded_url": "https://x.com/asano_inio/status/2127240581982351581/photo/3",
+              "media_key": "3_2127238781149532160",
+              "start": 106,
+              "url": "https://t.co/iiNjbIIkhG"
+            },
+            {
+              "display_url": "pic.x.com/iiNjbIIkhG",
+              "end": 129,
+              "expanded_url": "https://x.com/asano_inio/status/2127240581982351581/photo/4",
+              "media_key": "3_2127238781145395200",
+              "start": 106,
+              "url": "https://t.co/iiNjbIIkhG"
+            },
+            {
+              "display_url": "pic.x.com/iiNjbIIkhG",
+              "end": 129,
+              "expanded_url": "https://x.com/asano_inio/status/2127240581982351581/photo/5",
+              "media_key": "3_2127238781136986113",
+              "start": 106,
+              "url": "https://t.co/iiNjbIIkhG"
+            },
+            {
+              "display_url": "pic.x.com/iiNjbIIkhG",
+              "end": 129,
+              "expanded_url": "https://x.com/asano_inio/status/2127240581982351581/photo/6",
+              "media_key": "3_2127238781149593601",
+              "start": 106,
+              "url": "https://t.co/iiNjbIIkhG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127240581982351581",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2127238781137043456"
+          },
+          {
+            "media_key": "3_2127238781136969728"
+          },
+          {
+            "media_key": "3_2127238781149532160"
+          },
+          {
+            "media_key": "3_2127238781145395200"
+          },
+          {
+            "media_key": "3_2127238781136986113"
+          },
+          {
+            "media_key": "3_2127238781149593601"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3719,
+          "impression_count": 629691,
+          "like_count": 8344,
+          "quote_count": 473,
+          "reply_count": 14,
+          "retweet_count": 1221
+        },
+        "reply_settings": "everyone",
+        "text": "新作短編『ぴうぱ』。今日から開始の「スペリオールμ」に掲載されてます。もちろん全ページ読めます。性的な表現が含まれるので苦手な方はご注意ください！\nスペリオールμ→https://t.co/qNy8m4VMeW https://t.co/iiNjbIIkhG"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-09-16T08:34:28.000Z",
+        "description": "原来是一个可爱的玉米症BPD女孩啊，就像纱世里一样努力活着呢。好棒好棒",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/200x0x1x",
+                "end": 23,
+                "expanded_url": "https://ngl.link/200x0x1x",
+                "start": 0,
+                "url": "https://t.co/OblpvUQiPF"
+              }
+            ]
+          }
+        },
+        "id": "1438420916518539267",
+        "is_identity_verified": false,
+        "location": "UChicago",
+        "most_recent_tweet_id": "2127364456686797041",
+        "name": "你们毁了一个萌系的女孩",
+        "pinned_tweet_id": "2088605362836647952",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1438420916518539267/1781583624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126211609320456192/V6eMxmvF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3088,
+          "following_count": 725,
+          "like_count": 30406,
+          "listed_count": 13,
+          "media_count": 2611,
+          "tweet_count": 29451
+        },
+        "url": "https://t.co/OblpvUQiPF",
+        "username": "200x0x1x",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-05-24T21:56:46.000Z",
+        "description": "漫画家。ビッグコミックスペリオールにて「MUJINA INTO THE DEEP」連載中。過去作に「デ（略）」「プ（略）」「ソ（略）」「う（略）」等。\nInstagram→https://t.co/mVRvGCNF9Q\nYouTube→https://t.co/Cu72IAXzBa",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "instagram.com/asano_inio/",
+                "end": 109,
+                "expanded_url": "http://instagram.com/asano_inio/",
+                "start": 86,
+                "url": "https://t.co/mVRvGCNF9Q"
+              },
+              {
+                "display_url": "youtube.com/c/InioAsano3",
+                "end": 141,
+                "expanded_url": "http://youtube.com/c/InioAsano3",
+                "start": 118,
+                "url": "https://t.co/Cu72IAXzBa"
+              }
+            ]
+          }
+        },
+        "id": "304656256",
+        "is_identity_verified": false,
+        "location": "東京都世田谷区地下１００階",
+        "most_recent_tweet_id": "2127348721998549419",
+        "name": "浅野いにお/Inio Asano",
+        "pinned_tweet_id": "1707170043287769252",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/304656256/1788177792",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1357704637134999555/a1oKoM5C_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 805172,
+          "following_count": 166,
+          "like_count": 7,
+          "listed_count": 2355,
+          "media_count": 734,
+          "tweet_count": 4588
+        },
+        "url": "",
+        "username": "asano_inio",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
